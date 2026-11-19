@@ -263,7 +263,7 @@ private Q_SLOTS:
     {
         Terminal terminal{12, 4};
         terminal.setColors(QColor(0xaa, 0xbb, 0xcc), QColor(0x11, 0x22, 0x33), {});
-        terminal.setDecorations(QColor(0, 255, 0), Qt::white, Qt::blue);
+        terminal.setDecorations(QColor(0, 255, 0), QColor(0, 0, 255), Qt::white, Qt::blue);
         terminal.feed("\x1b]10;#123456\x1b\\\x1b]11;#654321\x1b\\\x1b]12;#102030\x1b\\");
         terminal.setColors(QColor(0xaa, 0xbb, 0xcc), QColor(0x11, 0x22, 0x33), {});
         Frame frame;
@@ -271,6 +271,7 @@ private Q_SLOTS:
         QCOMPARE(frame.foreground, QColor(0x12, 0x34, 0x56));
         QCOMPARE(frame.background, QColor(0x65, 0x43, 0x21));
         QCOMPARE(frame.cursorColor, QColor(0x10, 0x20, 0x30));
+        QCOMPARE(frame.cursorTextColor, QColor(0, 0, 255));
         terminal.feed("\x1b]110\x1b\\\x1b]111\x1b\\\x1b]112\x1b\\\x1b[7;4:3;58:2::1:2:3mA");
         QVERIFY(terminal.snapshot(frame));
         QCOMPARE(frame.foreground, QColor(0xaa, 0xbb, 0xcc));
@@ -827,7 +828,7 @@ private Q_SLOTS:
         QCOMPARE(frame.rows[0][1].foreground, frame.rows[0][0].foreground);
         QVERIFY(frame.rows[0][1].flags & BoldFont);
         QVERIFY(frame.rows[0][2].foreground != frame.rows[0][1].foreground);
-        terminal.setDecorations(Qt::yellow, Qt::black, Qt::cyan);
+        terminal.setDecorations(Qt::yellow, QColor{}, Qt::black, Qt::cyan);
         terminal.feed("\x1b]17;#ff0000\x1b\\\x1b]19;#ffffff\x1b\\");
         QVERIFY(terminal.snapshot(frame));
         QCOMPARE(frame.selectionBackground, QColor(Qt::cyan));

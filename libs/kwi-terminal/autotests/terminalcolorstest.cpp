@@ -13,6 +13,8 @@
 #include <QTemporaryDir>
 #include <QTest>
 
+#include <optional>
+
 class TerminalColorsTest : public QObject
 {
     Q_OBJECT
@@ -22,6 +24,7 @@ public:
 
 private Q_SLOTS:
     void loadsKonsoleColors();
+    void loadsCursorColors();
 };
 
 // Color schemes load correctly without a GUI application.
@@ -41,6 +44,31 @@ void TerminalColorsTest::loadsKonsoleColors()
     QCOMPARE(palette->colors.foreground, QColor(17, 34, 51));
     QCOMPARE(palette->colors.background, QColor(0, 0, 0));
     QCOMPARE(palette->colors.ansi.at(1), qRgb(201, 34, 56));
+}
+
+// Cursor colors are optional and unset when the scheme has no cursor groups.
+void TerminalColorsTest::loadsCursorColors()
+{
+    QTemporaryDir directory;
+    QVERIFY(directory.isValid());
+    const auto load = [&directory](const QString &name, const QByteArray &contents) {
+        const QString path{directory.filePath(name)};
+        QFile file{path};
+        const bool written = file.open(QIODevice::WriteOnly) && file.write(contents) == contents.size();
+        file.close();
+        return written ? Kwi::loadTerminalPaletteFile(path, QPalette{}) : std::nullopt;
+    };
+    const QByteArray base{"[Foreground]\nColor=17,34,51\n[Background]\nColor=0,0,0\n"};
+
+    const auto withCursor = load(QStringLiteral("cursor.colorscheme"), base + "[Cursor]\nColor=255,136,0\n[CursorText]\nColor=0,17,34\n");
+    QVERIFY(withCursor);
+    QCOMPARE(withCursor->colors.cursor, QColor(255, 136, 0));
+    QCOMPARE(withCursor->colors.cursorText, QColor(0, 17, 34));
+
+    const auto withoutCursor = load(QStringLiteral("plain.colorscheme"), base);
+    QVERIFY(withoutCursor);
+    QVERIFY(!withoutCursor->colors.cursor.isValid());
+    QVERIFY(!withoutCursor->colors.cursorText.isValid());
 }
 
 QTEST_GUILESS_MAIN(TerminalColorsTest)

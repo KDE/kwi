@@ -49,7 +49,9 @@ public:
                                 const QVariantList &ansi,
                                 const QColor &boldForeground = {},
                                 bool createCopy = false,
-                                const QVariantMap &faintColors = {});
+                                const QVariantMap &faintColors = {},
+                                const QColor &cursor = {},
+                                const QColor &cursorText = {});
 
     Q_INVOKABLE void clearError();
 

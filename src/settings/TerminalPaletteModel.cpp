@@ -279,6 +279,8 @@ QVariantMap TerminalPaletteModel::schemeData(const QString &id) const
             {QStringLiteral("foreground"), palette->colors.foreground},
             {QStringLiteral("boldForeground"), palette->colors.boldForeground},
             {QStringLiteral("background"), palette->colors.background},
+            {QStringLiteral("cursor"), palette->colors.cursor},
+            {QStringLiteral("cursorText"), palette->colors.cursorText},
             {QStringLiteral("ansi"), ansi},
             {QStringLiteral("faintColors"), faintColors}};
 }
@@ -322,7 +324,9 @@ bool TerminalPaletteModel::saveScheme(const QString &id,
                                       const QVariantList &ansi,
                                       const QColor &boldForeground,
                                       bool createCopy,
-                                      const QVariantMap &faintColors)
+                                      const QVariantMap &faintColors,
+                                      const QColor &cursor,
+                                      const QColor &cursorText)
 {
     const QString trimmedName{name.trimmed()};
     QString savedId{createCopy ? QString{} : id};
@@ -346,8 +350,8 @@ bool TerminalPaletteModel::saveScheme(const QString &id,
         }
     }
 
-    if ((boldForeground.isValid() && boldForeground.alpha() != 255) || ansi.size() != 16
-        || std::any_of(colors.cbegin(), colors.cend(), [](const QColor &color) {
+    if ((boldForeground.isValid() && boldForeground.alpha() != 255) || ansi.size() != 16 || (cursor.isValid() && cursor.alpha() != 255)
+        || (cursorText.isValid() && cursorText.alpha() != 255) || std::any_of(colors.cbegin(), colors.cend(), [](const QColor &color) {
                return !color.isValid() || color.alpha() != 255;
            })) {
         setError(i18nc("@info", "Choose opaque text, background, and terminal colors."));
@@ -406,6 +410,8 @@ bool TerminalPaletteModel::saveScheme(const QString &id,
         }
     };
     writeOptionalColor(QStringLiteral("ForegroundIntense"), boldForeground);
+    writeOptionalColor(QStringLiteral("Cursor"), cursor);
+    writeOptionalColor(QStringLiteral("CursorText"), cursorText);
 
     for (const auto &[groupName, value] : faintColors.asKeyValueRange()) {
         writeOptionalColor(groupName + QStringLiteral("Faint"), value.value<QColor>());

@@ -156,7 +156,8 @@ public:
                    QColor boldForeground = {},
                    const std::optional<FaintColors> &faintColors = {});
     void setBoldRendering(bool useBoldFont, bool useBrightColors);
-    void setDecorations(QColor cursor, QColor selectionForeground, QColor selectionBackground);
+    // An invalid cursorText uses the cell background.
+    void setDecorations(QColor cursor, QColor cursorText, QColor selectionForeground, QColor selectionBackground);
     void setDefaultCursor(CursorStyle style, bool blinking);
     void setTerminfoName(QByteArrayView name);
     void setApplicationIdentity(QByteArrayView identity);

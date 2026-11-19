@@ -235,6 +235,10 @@ std::optional<TerminalPalette> loadTerminalPaletteFile(const QString &path, cons
         }
     }
 
+    if (!readOptionalColor(QStringLiteral("Cursor"), result.cursor) || !readOptionalColor(QStringLiteral("CursorText"), result.cursorText)) {
+        return std::nullopt;
+    }
+
     for (int index{0}; index < 16; ++index) {
         const QString group{QStringLiteral("Color%1%2").arg(index % 8).arg(index >= 8 ? QStringLiteral("Intense") : QString{})};
         const KConfigGroup colorGroup{&config, group};

@@ -497,6 +497,7 @@ public:
         frame.background = QColor::fromRgb(rgb(colors.background));
         frame.foreground = QColor::fromRgb(rgb(colors.foreground));
         frame.cursorColor = colors.cursor_has_value ? QColor::fromRgb(rgb(colors.cursor)) : QColor{};
+        frame.cursorTextColor = cursorTextColor;
         frame.selectionForeground = selectionForeground;
         frame.selectionBackground = selectionBackground;
         frame.cursor = cursor.viewport_has_value ? QPoint(cursor.viewport_x, cursor.viewport_y) : QPoint(-1, -1);
@@ -782,6 +783,7 @@ public:
     Frame frame;
     QColor boldForeground;
     std::optional<FaintColors> faintColors;
+    QColor cursorTextColor;
     QColor selectionForeground;
     QColor selectionBackground;
     bool useBoldFont{true};
@@ -1161,11 +1163,12 @@ void Terminal::setBoldRendering(bool useBoldFont, bool useBrightColors)
     d->invalidateFrame();
 }
 
-void Terminal::setDecorations(QColor cursor, QColor selectionForeground, QColor selectionBackground)
+void Terminal::setDecorations(QColor cursor, QColor cursorText, QColor selectionForeground, QColor selectionBackground)
 {
     d->assertThread();
     auto color = rgb(cursor);
     ghostty_terminal_set(d->terminal, GHOSTTY_TERMINAL_OPT_COLOR_CURSOR, cursor.isValid() ? &color : nullptr);
+    d->cursorTextColor = cursorText;
     d->selectionForeground = selectionForeground;
     d->selectionBackground = selectionBackground;
 

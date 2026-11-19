@@ -89,6 +89,7 @@ struct Frame {
     QColor foreground;
     QColor background;
     QColor cursorColor; // Invalid uses the cell foreground.
+    QColor cursorTextColor; // Invalid uses the cell background.
     QColor selectionForeground;
     QColor selectionBackground;
 

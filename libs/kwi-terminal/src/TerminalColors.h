@@ -20,6 +20,8 @@ struct TerminalColors {
     QColor foreground{};
     QColor boldForeground{}; // Unset uses the default foreground, including OSC 10.
     QColor background{};
+    QColor cursor{}; // Unset uses the cell foreground.
+    QColor cursorText{}; // Unset uses the cell background.
     QColor selectionForeground{};
     QColor selectionBackground{};
     QVector<QRgb> ansi{};

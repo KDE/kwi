@@ -25,6 +25,8 @@ Controls.Dialog {
     property color foregroundColor: "white"
     property color boldForegroundColor
     property color backgroundColor: "black"
+    property color cursorColor
+    property color cursorTextColor
     property var ansi: []
     property var faintColors: ({})
     readonly property var colorNames: [KI18n.i18nc("@label:color", "Black"), KI18n.i18nc("@label:color", "Red"), KI18n.i18nc("@label:color", "Green"), KI18n.i18nc("@label:color", "Yellow"), KI18n.i18nc("@label:color", "Blue"), KI18n.i18nc("@label:color", "Magenta"), KI18n.i18nc("@label:color", "Cyan"), KI18n.i18nc("@label:color", "White")]
@@ -170,6 +172,8 @@ Controls.Dialog {
         foregroundColor = scheme.foreground;
         boldForegroundColor = scheme.boldForeground;
         backgroundColor = scheme.background;
+        cursorColor = scheme.cursor;
+        cursorTextColor = scheme.cursorText;
         ansi = scheme.ansi;
         faintColors = scheme.faintColors;
         root.terminalPalettes.clearError();
@@ -201,7 +205,7 @@ Controls.Dialog {
 
     function save(): void {
         const copy = creatingCopy || !originalScheme.editable;
-        if (root.terminalPalettes.saveScheme(originalScheme.id, nameField.text, foregroundColor, backgroundColor, ansi, boldForegroundColor, copy, faintColors))
+        if (root.terminalPalettes.saveScheme(originalScheme.id, nameField.text, foregroundColor, backgroundColor, ansi, boldForegroundColor, copy, faintColors, cursorColor, cursorTextColor))
             accept();
     }
 
@@ -397,6 +401,26 @@ Controls.Dialog {
                     group: "Background"
                     colorName: KI18n.i18nc("@label:color", "Faint Background")
                     normalColor: root.backgroundColor
+                }
+
+                OptionalColorControl {
+                    Kirigami.FormData.label: KI18n.i18nc("@label:color", "Cursor:")
+                    colorId: "Cursor"
+                    colorName: KI18n.i18nc("@label:color", "Cursor")
+                    normalColor: root.foregroundColor
+                    customColor: root.cursorColor
+
+                    onAccepted: color => root.cursorColor = color
+                }
+
+                OptionalColorControl {
+                    Kirigami.FormData.label: KI18n.i18nc("@label:color", "Text under cursor:")
+                    colorId: "CursorText"
+                    colorName: KI18n.i18nc("@label:color", "Text Under Cursor")
+                    normalColor: root.backgroundColor
+                    customColor: root.cursorTextColor
+
+                    onAccepted: color => root.cursorTextColor = color
                 }
 
                 Kirigami.Separator {

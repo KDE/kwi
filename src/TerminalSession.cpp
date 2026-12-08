@@ -34,8 +34,15 @@ TerminalSession::TerminalSession(TerminalSettings *settings, TerminalPresets *pr
     connect(this, &Session::monitoringChanged, this, &TerminalSession::iconNameChanged);
     connect(this, &TerminalSession::attentionChanged, this, &TerminalSession::iconNameChanged);
     connect(&m_titleFormatter, &SessionTitleFormatter::textChanged, this, [this] {
-        if (m_customTitle.isEmpty()) {
+        if (m_customTitle.isEmpty() && (!m_pendingTitle || hasApplicationTitle())) {
+            m_pendingTitle.reset();
             Q_EMIT titleChanged();
+        }
+    });
+    connect(this, &Session::outputReceived, this, &TerminalSession::finishPendingTitle);
+    connect(this, &Session::stateChanged, this, [this] {
+        if (isFinished()) {
+            finishPendingTitle();
         }
     });
 
@@ -100,7 +107,27 @@ void TerminalSession::updatePreset(TerminalPreset preset)
 
 QString TerminalSession::title() const
 {
-    return m_customTitle.isEmpty() ? m_titleFormatter.text() : m_customTitle;
+    return m_customTitle.isEmpty() ? m_pendingTitle.value_or(m_titleFormatter.text()) : m_customTitle;
+}
+
+void TerminalSession::setInitialTitle(const QString &initialTitle)
+{
+    if (state() != State::NotStarted || !m_customTitle.isEmpty() || hasApplicationTitle()) {
+        return;
+    }
+
+    // Avoid flashing the launch title before the new shell supplies its own.
+    m_pendingTitle = initialTitle;
+
+    Q_EMIT titleChanged();
+}
+
+void TerminalSession::finishPendingTitle()
+{
+    if (m_pendingTitle) {
+        m_pendingTitle.reset();
+        Q_EMIT titleChanged();
+    }
 }
 
 QString TerminalSession::iconName() const
@@ -153,6 +180,7 @@ void TerminalSession::setCustomTitle(const QString &newTitle)
     }
 
     m_customTitle = cleaned;
+    m_pendingTitle.reset();
 
     Q_EMIT titleChanged();
 }

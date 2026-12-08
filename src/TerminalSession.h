@@ -10,6 +10,7 @@
 #include <QtQmlIntegration/qqmlintegration.h>
 #include <Session.h>
 #include <SessionTitleFormatter.h>
+#include <optional>
 
 Q_MOC_INCLUDE("settings/TerminalSettings.h")
 
@@ -39,6 +40,7 @@ public:
     [[nodiscard]] LaunchSettings launchSettings() const;
     bool setCurrentPreset(const QString &name);
     [[nodiscard]] QString title() const;
+    void setInitialTitle(const QString &initialTitle);
     [[nodiscard]] QString iconName() const;
     [[nodiscard]] QString customTitle() const;
     void setCustomTitle(const QString &newTitle);
@@ -60,12 +62,14 @@ private:
     void refreshPreset();
     void updatePreset(TerminalPreset preset);
     void updateTitleFormat();
+    void finishPendingTitle();
 
     TerminalSettings *m_settings;
     TerminalPresets *m_presets;
     TerminalPreset m_preset{};
     SessionTitleFormatter m_titleFormatter;
     QString m_customTitle;
+    std::optional<QString> m_pendingTitle;
     bool m_attention{false};
     bool m_unreadOutput{false};
     bool m_holdOpen{false};

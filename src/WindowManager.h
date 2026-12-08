@@ -16,16 +16,17 @@
 class QQuickWindow;
 class QQmlApplicationEngine;
 
-Q_MOC_INCLUDE("SessionModel.h")
-Q_MOC_INCLUDE("TerminalSession.h")
+Q_MOC_INCLUDE("TabModel.h")
+Q_MOC_INCLUDE("TerminalTab.h")
 
 namespace Kwi
 {
 class TerminalSettings;
 class TerminalPresets;
 class TerminalPaletteModel;
-class SessionModel;
+class TabModel;
 class TerminalSession;
+class TerminalTab;
 
 struct LaunchOptions {
     LaunchRequest launch;
@@ -41,7 +42,7 @@ class WindowManager final : public QObject
     Q_OBJECT
     QML_ELEMENT
     QML_UNCREATABLE("Window managers are provided by the application.")
-    Q_PROPERTY(Kwi::TerminalSession *draggedSession READ draggedSession NOTIFY draggedSessionChanged)
+    Q_PROPERTY(Kwi::TerminalTab *draggedTab READ draggedTab NOTIFY draggedTabChanged)
 
 public:
     WindowManager(TerminalSettings *settings, TerminalPresets *presets, TerminalPaletteModel *palettes, QObject *parent = nullptr);
@@ -49,31 +50,31 @@ public:
 
     QQuickWindow *launch(const LaunchOptions &options);
     [[nodiscard]] int count() const;
-    [[nodiscard]] SessionModel *sessions(const QQuickWindow *window) const;
+    [[nodiscard]] TabModel *sessions(const QQuickWindow *window) const;
 
-    [[nodiscard]] TerminalSession *draggedSession() const;
-    [[nodiscard]] Q_INVOKABLE QString beginTabDrag(Kwi::SessionModel *source, Kwi::TerminalSession *session);
+    [[nodiscard]] TerminalTab *draggedTab() const;
+    [[nodiscard]] Q_INVOKABLE QString beginTabDrag(Kwi::TabModel *source, Kwi::TerminalTab *tab);
     [[nodiscard]] Q_INVOKABLE bool acceptsTabDrag(const QString &token) const;
-    Q_INVOKABLE bool dropTab(const QString &token, Kwi::SessionModel *destination, int insertionIndex);
+    Q_INVOKABLE bool dropTab(const QString &token, Kwi::TabModel *destination, int insertionIndex);
     Q_INVOKABLE void finishTabDrag(const QString &token, int action);
 
 Q_SIGNALS:
-    void draggedSessionChanged();
+    void draggedTabChanged();
 
 private:
     class WindowContext;
     [[nodiscard]] WindowContext *createWindow();
     void initializeWindow(WindowContext *context);
-    [[nodiscard]] WindowContext *contextForSessions(const SessionModel *sessionModel) const;
+    [[nodiscard]] WindowContext *contextForSessions(const TabModel *sessionModel) const;
     void activate(WindowContext *context, bool fullscreen = false);
     void setActiveWindow(QQuickWindow *window);
-    void detach(WindowContext *source, TerminalSession *session);
+    void detach(WindowContext *source, TerminalTab *tab);
     void completeTabDrop(const QString &token);
     void clearTabDrag();
     void disposeWindow(WindowContext *context);
     void updateProgress();
     void requestQuit(WindowContext *context, bool force);
-    void cancelQuit(const SessionModel *source);
+    void cancelQuit(const TabModel *source);
     [[nodiscard]] QList<QPointer<TerminalSession>> sessionSnapshot() const;
 
     TerminalSettings *m_settings;
@@ -85,15 +86,15 @@ private:
     QVariantMap m_lastProgress{};
 
     QString m_dragToken{};
-    QPointer<SessionModel> m_dragSource{};
-    QPointer<TerminalSession> m_draggedSession{};
-    QPointer<SessionModel> m_dropDestination{};
-    QPointer<TerminalSession> m_dropBeforeSession{};
+    QPointer<TabModel> m_dragSource{};
+    QPointer<TerminalTab> m_draggedTab{};
+    QPointer<TabModel> m_dropDestination{};
+    QPointer<TerminalTab> m_dropBeforeTab{};
     bool m_dropAtEnd{false};
     bool m_dropRecorded{false};
     bool m_dragFinishing{false};
 
     quint64 m_quitRequestSerial{0};
-    QPointer<SessionModel> m_quitRequester{};
+    QPointer<TabModel> m_quitRequester{};
 };
 }

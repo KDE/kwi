@@ -3,7 +3,7 @@
 
 #include "DesktopIntegration.h"
 #include "OutputSaveJob.h"
-#include "SessionModel.h"
+#include "TabModel.h"
 #include "TerminalSession.h"
 
 #include <KIO/CommandLauncherJob>
@@ -47,23 +47,25 @@ constexpr qsizetype maximumNotificationLength{8192};
 constexpr qint64 notificationIntervalMs{2000};
 }
 
-DesktopIntegration::DesktopIntegration(SessionModel *sessions, Mode mode, QObject *parent)
+DesktopIntegration::DesktopIntegration(TabModel *sessions, Mode mode, QObject *parent)
     : QObject{parent}
     , m_sessions{sessions}
     , m_sessionFocused{mode == Mode::Standalone}
 {
-    connect(sessions, &SessionModel::sessionAdded, this, &DesktopIntegration::watchSession);
+    connect(sessions, &TabModel::sessionAdded, this, &DesktopIntegration::watchSession);
 
-    for (int i{0}; i < sessions->count(); ++i) {
-        watchSession(sessions->data(sessions->index(i), SessionModel::SessionRole).value<TerminalSession *>());
+    const auto snapshot = sessions->sessionSnapshot();
+
+    for (const auto &session : snapshot) {
+        watchSession(session);
     }
 
-    connect(sessions, &SessionModel::sessionRemoved, this, &DesktopIntegration::dismissNotification);
-    connect(sessions, &SessionModel::sessionRemoved, this, [this](TerminalSession *session) {
+    connect(sessions, &TabModel::sessionRemoved, this, &DesktopIntegration::dismissNotification);
+    connect(sessions, &TabModel::sessionRemoved, this, [this](TerminalSession *session) {
         disconnect(session, nullptr, this, nullptr);
     });
 
-    connect(sessions, &SessionModel::currentIndexChanged, this, &DesktopIntegration::dismissCurrentNotification);
+    connect(sessions, &TabModel::currentSessionChanged, this, &DesktopIntegration::dismissCurrentNotification);
 }
 
 void DesktopIntegration::watchSession(TerminalSession *session)
@@ -349,7 +351,7 @@ void DesktopIntegration::activateSession(TerminalSession *session, const QString
         return;
     }
 
-    m_sessions->setCurrentIndex(index);
+    m_sessions->activateSession(session);
     m_window->setWindowStates(m_window->windowStates() & ~Qt::WindowMinimized);
     m_window->setVisible(true);
 

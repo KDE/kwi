@@ -31,7 +31,7 @@ class QWidget;
 namespace Kwi
 {
 class DesktopIntegration;
-class SessionModel;
+class TabModel;
 class TerminalPresets;
 class TerminalSession;
 class TerminalSettings;
@@ -123,7 +123,7 @@ private:
 
     TerminalSettings *m_settings;
     TerminalPresets *m_presets;
-    SessionModel *m_sessions;
+    TabModel *m_sessions;
     DesktopIntegration *m_desktop;
     QTabWidget *m_tabs;
     std::unique_ptr<KXMLGUIClient> m_terminalClient;

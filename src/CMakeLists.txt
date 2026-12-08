@@ -3,7 +3,8 @@
 
 add_library(kwi-core STATIC
     TerminalSession.cpp
-    SessionModel.cpp
+    TabModel.cpp
+    TerminalTab.cpp PaneNode.cpp
     RunningCommandCheck.cpp
     DesktopIntegration.cpp
     settings/TerminalSettings.cpp settings/SettingsConstraints_p.h

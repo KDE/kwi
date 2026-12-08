@@ -17,7 +17,8 @@ Controls.TabButton {
     id: control
 
     required property int index
-    required property TerminalSession session
+    required property TerminalTab tab
+    readonly property TerminalSession session: tab.currentSession
     property real outerPadding: 0
     property bool showStatusIcons: true
     property bool draggable: false
@@ -68,7 +69,7 @@ Controls.TabButton {
     // Reserve progress space even when hidden to keep the tab height stable.
     implicitHeight: Math.max(implicitBackgroundHeight, implicitContentHeight + topPadding + bottomPadding, titleLabel.implicitHeight + 2 * (progress.height + progress.frameMargin) + Kirigami.Units.smallSpacing / 2) + outerPadding
     Accessible.role: Accessible.PageTab
-    Accessible.name: session.attention ? KI18n.i18nc("@info:accessibility", "%1, needs attention", session.title) : session.hasUnreadOutput ? KI18n.i18nc("@info:accessibility", "%1, new output", session.title) : session.title
+    Accessible.name: tab.attention ? KI18n.i18nc("@info:accessibility", "%1, needs attention", tab.title) : tab.hasUnreadOutput ? KI18n.i18nc("@info:accessibility", "%1, new output", tab.title) : tab.title
     Accessible.description: progressDescription
     Accessible.selected: checked
 
@@ -105,13 +106,13 @@ Controls.TabButton {
 
                 objectName: "terminalTabLabel" + control.index
                 Layout.fillWidth: true
-                text: control.session.title
+                text: control.tab.title
                 font: control.font
                 textFormat: Text.PlainText
                 elide: Text.ElideRight
 
                 states: State {
-                    when: control.session.hasUnreadOutput
+                    when: control.tab.hasUnreadOutput
                     PropertyChanges {
                         // HACK: Use a 50/50 blend of normal and active text colors. This works
                         // around many (especially light) color schemes not providing pleasing
@@ -130,7 +131,7 @@ Controls.TabButton {
                 objectName: "closeTerminalTab" + control.index
                 Kirigami.MnemonicData.enabled: false
 
-                readonly property string closeLabel: KI18n.i18nc("@action:button", "Close %1", control.session.title)
+                readonly property string closeLabel: KI18n.i18nc("@action:button", "Close %1", control.tab.title)
 
                 Layout.alignment: Qt.AlignVCenter
                 selected: control.checked
@@ -166,7 +167,7 @@ Controls.TabButton {
         to: 100
         value: Math.max(0, control.session.progressPercent)
         indeterminate: control.hasProgress && (control.session.progressState === Terminal.Session.Indeterminate || (control.session.progressPercent < 0 && control.session.progressState !== Terminal.Session.Paused))
-        Accessible.name: control.session.title
+        Accessible.name: control.tab.title
         Accessible.description: control.progressDescription
         palette.highlight: control.session.progressState === Terminal.Session.Error ? control.Kirigami.Theme.negativeTextColor : control.session.progressState === Terminal.Session.Paused ? control.Kirigami.Theme.neutralTextColor : control.Kirigami.Theme.highlightColor
 
@@ -246,7 +247,7 @@ Controls.TabButton {
 
     Controls.ToolTip {
         objectName: "terminalTabToolTip" + control.index
-        text: TextFormatting.plainTextToHtml(control.session.title + (control.progressDescription.length > 0 ? "\n" + control.progressDescription : "") + (control.monitoringDescription.length > 0 ? "\n" + control.monitoringDescription : ""))
+        text: TextFormatting.plainTextToHtml(control.tab.title + (control.progressDescription.length > 0 ? "\n" + control.progressDescription : "") + (control.monitoringDescription.length > 0 ? "\n" + control.monitoringDescription : ""))
         visible: control.hovered && !closeButton.hovered && (titleLabel.truncated || control.progressDescription.length > 0 || control.monitoringDescription.length > 0)
         delay: Kirigami.Units.toolTipDelay
     }

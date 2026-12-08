@@ -2,8 +2,8 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "DesktopIntegration.h"
-#include "SessionModel.h"
 #include "SettingsTestSupport.h"
+#include "TabModel.h"
 #include "TerminalSession.h"
 #include "TerminalView.h"
 #include "WindowManager.h"
@@ -297,7 +297,7 @@ void ApplicationTest::detachPreservesSession()
     options.newTab = true;
     QCOMPARE(fixture.windows.launch(options), first.data());
     QCOMPARE(source->count(), 2);
-    source->detachSession(0);
+    source->detachTab(0);
     QTRY_COMPARE(fixture.windows.count(), 2);
     QCOMPARE(source->count(), 1);
     QQuickWindow *detached{nullptr};

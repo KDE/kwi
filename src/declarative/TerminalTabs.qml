@@ -13,7 +13,7 @@ import org.kde.kwi
 RowLayout {
     id: root
 
-    required property SessionModel sessions
+    required property TabModel sessions
     property WindowManager dragController: null
     property int position: Controls.TabBar.Header
     property real outerPadding: 0
@@ -41,7 +41,7 @@ RowLayout {
     readonly property real occupiedRight: occupiedLeft + view.contentWidth
 
     signal activated(int index)
-    signal contextRequested(TerminalSession session)
+    signal contextRequested(TerminalTab tab)
     signal renameRequested(int index)
     signal newTabRequested
 
@@ -91,15 +91,15 @@ RowLayout {
             preview = null;
         }
 
-        function start(button: Item, session: TerminalSession, hotSpot: point, scenePosition: point): void {
-            const token = root.dragController.beginTabDrag(root.sessions, session);
+        function start(button: Item, terminalTab: TerminalTab, hotSpot: point, scenePosition: point): void {
+            const token = root.dragController.beginTabDrag(root.sessions, terminalTab);
 
             if (token.length === 0)
                 return;
 
             dragHelper.token = token;
             dragHelper.hotSpot = hotSpot;
-            tab = button;
+            dragHelper.tab = button;
             move(scenePosition);
         }
 
@@ -319,10 +319,10 @@ RowLayout {
                 }
 
                 onClicked: root.activated(index)
-                onCloseRequested: root.sessions.closeSession(index)
-                onContextRequested: root.contextRequested(session)
+                onCloseRequested: root.sessions.closeTab(index)
+                onContextRequested: root.contextRequested(tab)
                 onRenameRequested: root.renameRequested(index)
-                onDragRequested: (hotSpot, scenePosition) => dragHelper.start(tabButton, session, hotSpot, scenePosition)
+                onDragRequested: (hotSpot, scenePosition) => dragHelper.start(tabButton, tab, hotSpot, scenePosition)
                 onDragMoved: scenePosition => dragHelper.move(scenePosition)
                 onDragReleased: accepted => dragHelper.release(tabButton, accepted)
                 onNavigationRequested: key => tabBar.navigateKey(key)

@@ -20,7 +20,7 @@ class QWindow;
 
 namespace Kwi
 {
-class SessionModel;
+class TabModel;
 class TerminalSession;
 
 class DesktopIntegration final : public QObject
@@ -40,7 +40,7 @@ public:
         Embedded
     };
 
-    explicit DesktopIntegration(SessionModel *sessions, Mode mode = Mode::Standalone, QObject *parent = nullptr);
+    explicit DesktopIntegration(TabModel *sessions, Mode mode = Mode::Standalone, QObject *parent = nullptr);
 
     void setWindow(QWindow *window);
     [[nodiscard]] bool windowBlocked() const;
@@ -68,7 +68,7 @@ private:
     void setError(const QString &error);
     void launchHostCommand(const QString &program, const QStringList &arguments);
 
-    SessionModel *m_sessions;
+    TabModel *m_sessions;
     QPointer<QWindow> m_window{};
     QHash<TerminalSession *, QPointer<KNotification>> m_notifications{};
     QElapsedTimer m_lastNotification{};

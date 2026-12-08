@@ -63,7 +63,7 @@ private:
     void setError(const QString &error);
 
     TerminalSettings *m_settings;
-    QVariantList m_entries{};
+    mutable QVariantList m_entries{};
     QString m_error{};
 };
 }

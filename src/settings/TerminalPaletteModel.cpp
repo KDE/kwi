@@ -22,7 +22,7 @@
 #include <QVariant>
 #include <algorithm>
 #include <memory>
-#include <utility>
+#include <optional>
 
 namespace Kwi
 {
@@ -59,21 +59,21 @@ TerminalPaletteModel::TerminalPaletteModel(TerminalSettings *settings, QObject *
     connect(watcher, &KDirWatch::created, this, &TerminalPaletteModel::refresh);
     connect(watcher, &KDirWatch::deleted, this, &TerminalPaletteModel::refresh);
     connect(settings, &TerminalSettings::colorSchemeChanged, this, &TerminalPaletteModel::changed);
-
-    refresh();
 }
 
-QVariantList TerminalPaletteModel::entries() const
+void TerminalPaletteModel::refresh()
 {
-    return m_entries;
+    m_entries.clear();
+    Q_EMIT changed();
 }
 
 int TerminalPaletteModel::indexOfScheme(QStringView id) const
 {
     const auto selectedId = canonicalTerminalPaletteId(id);
+    const auto schemes = entries();
 
-    for (qsizetype index{0}; index < m_entries.size(); ++index) {
-        if (m_entries[index].toMap().value(QStringLiteral("id")).toString() == selectedId) {
+    for (qsizetype index{0}; index < schemes.size(); ++index) {
+        if (schemes[index].toMap().value(QStringLiteral("id")).toString() == selectedId) {
             return index;
         }
     }
@@ -88,7 +88,7 @@ int TerminalPaletteModel::currentIndex() const
 
 bool TerminalPaletteModel::canRemoveCurrent() const
 {
-    return m_entries.value(currentIndex()).toMap().value(QStringLiteral("editable")).toBool();
+    return entries().value(currentIndex()).toMap().value(QStringLiteral("editable")).toBool();
 }
 
 bool TerminalPaletteModel::canEditCurrent() const
@@ -101,8 +101,12 @@ QString TerminalPaletteModel::errorString() const
     return m_error;
 }
 
-void TerminalPaletteModel::refresh()
+QVariantList TerminalPaletteModel::entries() const
 {
+    if (!m_entries.isEmpty()) {
+        return m_entries;
+    }
+
     m_entries = {
         QVariantMap{{QStringLiteral("id"), QStringLiteral("system")},
                     {QStringLiteral("name"), i18nc("@item:inlistbox", "System")},
@@ -159,7 +163,7 @@ void TerminalPaletteModel::refresh()
         return QString::localeAwareCompare(left.toMap().value(QStringLiteral("name")).toString(), right.toMap().value(QStringLiteral("name")).toString()) < 0;
     });
 
-    Q_EMIT changed();
+    return m_entries;
 }
 
 bool TerminalPaletteModel::importScheme(const QUrl &url)
@@ -245,7 +249,7 @@ QVariantMap TerminalPaletteModel::schemeData(const QString &id) const
         return {};
     }
 
-    const auto entry = m_entries.value(indexOfScheme(id)).toMap();
+    const auto entry = entries().value(indexOfScheme(id)).toMap();
     QVariantList ansi{};
     ansi.reserve(palette->colors.ansi.size());
 
@@ -281,7 +285,8 @@ QVariantMap TerminalPaletteModel::schemeData(const QString &id) const
 
 QString TerminalPaletteModel::editingName(const QString &id, bool createCopy) const
 {
-    const auto scheme = m_entries.value(indexOfScheme(id)).toMap();
+    const auto schemes = entries();
+    const auto scheme = schemes.value(indexOfScheme(id)).toMap();
 
     if (scheme.isEmpty()) {
         return {};
@@ -294,8 +299,8 @@ QString TerminalPaletteModel::editingName(const QString &id, bool createCopy) co
     }
 
     const QString base{createCopy ? i18nc("@item color scheme", "Copy of %1", original) : i18nc("@item color scheme", "%1 (Modified)", original)};
-    const auto exists = [this](const QString &name) {
-        return std::any_of(m_entries.cbegin(), m_entries.cend(), [&name](const QVariant &entry) {
+    const auto exists = [&schemes](const QString &name) {
+        return std::ranges::any_of(schemes, [&name](const QVariant &entry) {
             return entry.toMap().value(QStringLiteral("name")).toString().compare(name, Qt::CaseInsensitive) == 0;
         });
     };
@@ -435,7 +440,9 @@ bool TerminalPaletteModel::validateName(const QString &id, const QString &name)
         return false;
     }
 
-    if (std::ranges::any_of(std::as_const(m_entries), [&id, &name](const QVariant &entry) {
+    const auto schemes = entries();
+
+    if (std::ranges::any_of(schemes, [&id, &name](const QVariant &entry) {
             const auto values = entry.toMap();
 
             return values.value(QStringLiteral("editable")).toBool() && values.value(QStringLiteral("id")).toString() != id

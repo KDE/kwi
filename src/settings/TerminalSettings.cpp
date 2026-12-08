@@ -18,7 +18,6 @@
 
 #include <algorithm>
 #include <cmath>
-#include <utility>
 
 namespace Kwi
 {
@@ -49,14 +48,18 @@ bool parseFontOptions(QStringView options, QFont *font = nullptr)
 
     return valid;
 }
+
+bool isFixedWidthFamily(const QString &family)
+{
+    return family == QFontDatabase::systemFont(QFontDatabase::FixedFont).family() || QFontDatabase::isFixedPitch(family);
+}
 }
 
 TerminalSettings::TerminalSettings(QObject *parent)
     : TerminalPreferences{KSharedConfig::openConfig(QStringLiteral("kwiterminalrc"), KConfig::NoGlobals), parent}
 {
-    refreshFixedWidthFonts();
     qGuiApp->installEventFilter(this);
-    connect(qGuiApp, &QGuiApplication::fontDatabaseChanged, this, &TerminalSettings::refreshFixedWidthFonts);
+    connect(qGuiApp, &QGuiApplication::fontDatabaseChanged, this, &TerminalSettings::invalidateFixedWidthFonts);
 
     const auto changeSignals = {&TerminalPreferences::useSystemFontChanged,
                                 &TerminalPreferences::fontFamilyChanged,
@@ -138,7 +141,7 @@ QString TerminalSettings::fontFamily() const
 {
     const QString family{TerminalPreferences::fontFamily()};
 
-    return useSystemFont() || !m_fixedWidthFonts.contains(family) ? QFontDatabase::systemFont(QFontDatabase::FixedFont).family() : family;
+    return useSystemFont() || !isFixedWidthFamily(family) ? QFontDatabase::systemFont(QFontDatabase::FixedFont).family() : family;
 }
 
 qreal TerminalSettings::fontPointSize() const
@@ -237,6 +240,24 @@ void TerminalSettings::setRemoteTitleFormat(const QString &value)
 
 QStringList TerminalSettings::fixedWidthFonts() const
 {
+    if (!m_fixedWidthFonts.isEmpty()) {
+        return m_fixedWidthFonts;
+    }
+
+    const auto families = QFontDatabase::families();
+
+    for (const QString &family : families) {
+        if (QFontDatabase::isFixedPitch(family)) {
+            m_fixedWidthFonts.append(family);
+        }
+    }
+
+    const QString systemFamily{QFontDatabase::systemFont(QFontDatabase::FixedFont).family()};
+
+    if (!m_fixedWidthFonts.contains(systemFamily)) {
+        m_fixedWidthFonts.prepend(systemFamily);
+    }
+
     return m_fixedWidthFonts;
 }
 
@@ -248,7 +269,7 @@ void TerminalSettings::setUseSystemFont(bool value)
 
     if (!value) {
         // Save the system font on first opt-out, then preserve the user's font across toggles.
-        if (!m_fixedWidthFonts.contains(TerminalPreferences::fontFamily())) {
+        if (!isFixedWidthFamily(TerminalPreferences::fontFamily())) {
             TerminalPreferences::setFontFamily(fontFamily());
         }
 
@@ -265,7 +286,7 @@ void TerminalSettings::setUseSystemFont(bool value)
 
 void TerminalSettings::setFontFamily(const QString &value)
 {
-    if (!m_fixedWidthFonts.contains(value) || isFontFamilyImmutable() || (useSystemFont() && isUseSystemFontImmutable())) {
+    if (!isFixedWidthFamily(value) || isFontFamilyImmutable() || (useSystemFont() && isUseSystemFontImmutable())) {
         return;
     }
 
@@ -283,36 +304,16 @@ void TerminalSettings::setFontPointSize(qreal value)
     setUseSystemFont(false);
 }
 
-void TerminalSettings::refreshFixedWidthFonts()
+void TerminalSettings::invalidateFixedWidthFonts()
 {
-    QStringList fixedFonts{};
-    const auto families = QFontDatabase::families();
-
-    for (const QString &family : families) {
-        if (QFontDatabase::isFixedPitch(family)) {
-            fixedFonts.append(family);
-        }
-    }
-
-    const QString systemFamily{QFontDatabase::systemFont(QFontDatabase::FixedFont).family()};
-
-    if (!fixedFonts.contains(systemFamily)) {
-        fixedFonts.prepend(systemFamily);
-    }
-
-    if (fixedFonts != m_fixedWidthFonts) {
-        m_fixedWidthFonts = std::move(fixedFonts);
-
-        Q_EMIT fixedWidthFontsChanged();
-    }
+    m_fixedWidthFonts.clear();
+    Q_EMIT fixedWidthFontsChanged();
 }
 
 bool TerminalSettings::eventFilter(QObject *object, QEvent *event)
 {
     if (object == qGuiApp && (event->type() == QEvent::ApplicationFontChange || event->type() == QEvent::ThemeChange)) {
-        refreshFixedWidthFonts();
-
-        Q_EMIT fontFamilyChanged();
+        invalidateFixedWidthFonts();
         Q_EMIT fontPointSizeChanged();
     }
 

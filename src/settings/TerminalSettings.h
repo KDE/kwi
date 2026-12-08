@@ -81,12 +81,12 @@ protected:
     void usrRead() override;
 
 private:
-    void refreshFixedWidthFonts();
+    void invalidateFixedWidthFonts();
     [[nodiscard]] bool canResetGroup(const QString &name) const;
     void resetGroupDefaults(const QString &name);
 
     KConfigWatcher::Ptr m_watcher{};
-    QStringList m_fixedWidthFonts{};
+    mutable QStringList m_fixedWidthFonts{};
 };
 
 }

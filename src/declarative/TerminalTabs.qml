@@ -172,8 +172,10 @@ RowLayout {
         background: null
         Layout.fillWidth: true
         Layout.fillHeight: true
-        Layout.topMargin: position === Controls.TabBar.Header ? root.outerPadding : -root.outerPadding
-        Layout.bottomMargin: -Layout.topMargin
+        // Keep the outer inset from being rounded to a whole logical pixel.
+        Layout.preferredHeight: Math.ceil(implicitHeight - root.outerPadding) + root.outerPadding
+        Layout.topMargin: position === Controls.TabBar.Footer ? -root.outerPadding : 0
+        Layout.bottomMargin: position === Controls.TabBar.Header ? -root.outerPadding : 0
         clip: true
         position: root.position
         currentIndex: root.sessions.currentIndex
@@ -189,6 +191,23 @@ RowLayout {
         // Fill the toolbar height without making implicitHeight depend on actual height.
         implicitHeight: Math.max(implicitBackgroundHeight + topInset + bottomInset, contentItem.implicitHeight + topPadding + bottomPadding)
         contentHeight: availableHeight
+
+        // Use Qt's clip rounding for the outer margin.
+        Item {
+            parent: tabBar
+            width: parent.width
+            height: root.outerPadding
+            y: root.position === Controls.TabBar.Header ? 0 : parent.height - height
+            z: 2
+            clip: true
+
+            Rectangle {
+                y: -parent.y
+                width: tabBar.width
+                height: tabBar.height
+                color: root.Kirigami.Theme.backgroundColor
+            }
+        }
 
         readonly property real tabWidth: Math.max(Kirigami.Units.gridUnit * 4, Math.min(Kirigami.Units.gridUnit * 14, width / Math.max(1, count)))
 
@@ -251,6 +270,10 @@ RowLayout {
 
                 width: tabBar.tabWidth
                 height: tabBar.availableHeight
+                outerPadding: root.outerPadding
+                // Keep the native background height exact at fractional scales.
+                topInset: root.position === Controls.TabBar.Header ? height - root.height : 0
+                bottomInset: root.position === Controls.TabBar.Footer ? root.outerPadding : 0
                 showStatusIcons: root.showStatusIcons
                 checked: index === root.sessions.currentIndex
                 draggable: root.dragController !== null

@@ -18,6 +18,7 @@ Controls.TabButton {
 
     required property int index
     required property TerminalSession session
+    property real outerPadding: 0
     property bool showStatusIcons: true
     property bool draggable: false
     property bool dragging: false
@@ -60,9 +61,12 @@ Controls.TabButton {
     rightPadding: leftPadding
     topPadding: Kirigami.Units.smallSpacing
     bottomPadding: Kirigami.Units.smallSpacing
+    // HACK: Desktop's tab background uses anchors instead of control insets.
+    background.anchors.topMargin: topInset
+    background.anchors.bottomMargin: bottomInset
     implicitWidth: Math.max(implicitBackgroundWidth + leftInset + rightInset, implicitContentWidth + leftPadding + rightPadding)
     // Reserve progress space even when hidden to keep the tab height stable.
-    implicitHeight: Math.max(implicitBackgroundHeight + topInset + bottomInset, implicitContentHeight + topPadding + bottomPadding, titleLabel.implicitHeight + 2 * (progress.height + progress.frameMargin) + Kirigami.Units.smallSpacing / 2)
+    implicitHeight: Math.max(implicitBackgroundHeight, implicitContentHeight + topPadding + bottomPadding, titleLabel.implicitHeight + 2 * (progress.height + progress.frameMargin) + Kirigami.Units.smallSpacing / 2) + outerPadding
     Accessible.role: Accessible.PageTab
     Accessible.name: session.attention ? KI18n.i18nc("@info:accessibility", "%1, needs attention", session.title) : session.hasUnreadOutput ? KI18n.i18nc("@info:accessibility", "%1, new output", session.title) : session.title
     Accessible.description: progressDescription
@@ -75,63 +79,73 @@ Controls.TabButton {
         }
     }
 
-    contentItem: RowLayout {
-        spacing: Kirigami.Units.smallSpacing
+    contentItem: Item {
+        implicitWidth: tabContents.implicitWidth
+        implicitHeight: tabContents.implicitHeight
 
-        Kirigami.Icon {
-            objectName: "terminalTabIcon" + control.index
-            visible: control.showStatusIcons && control.session.iconName.length > 0
-            Layout.preferredWidth: Kirigami.Units.iconSizes.small
-            Layout.preferredHeight: Kirigami.Units.iconSizes.small
-            source: control.session.iconName
-            Kirigami.Theme.textColor: titleLabel.color
-        }
+        RowLayout {
+            id: tabContents
 
-        Controls.Label {
-            id: titleLabel
+            y: control.topInset
+            width: parent.width
+            height: control.height - control.topInset - control.bottomInset - control.topPadding - control.bottomPadding
+            spacing: Kirigami.Units.smallSpacing
 
-            objectName: "terminalTabLabel" + control.index
-            Layout.fillWidth: true
-            text: control.session.title
-            font: control.font
-            textFormat: Text.PlainText
-            elide: Text.ElideRight
+            Kirigami.Icon {
+                objectName: "terminalTabIcon" + control.index
+                visible: control.showStatusIcons && control.session.iconName.length > 0
+                Layout.preferredWidth: Kirigami.Units.iconSizes.small
+                Layout.preferredHeight: Kirigami.Units.iconSizes.small
+                source: control.session.iconName
+                Kirigami.Theme.textColor: titleLabel.color
+            }
 
-            states: State {
-                when: control.session.hasUnreadOutput
-                PropertyChanges {
-                    // HACK: Use a 50/50 blend of normal and active text colors. This works
-                    // around many (especially light) color schemes not providing pleasing
-                    // contrast between `activeTextColor` and the background. It's not great
-                    // to let the color schemes get away with this, but it's pragmatic for
-                    // now. On the back of Union theming, we may revisit tab button theming
-                    // later on and perhaps move toward background effects.
-                    titleLabel.color: Qt.tint(titleLabel.Kirigami.Theme.textColor, Qt.alpha(titleLabel.Kirigami.Theme.activeTextColor, 0.5))
+            Controls.Label {
+                id: titleLabel
+
+                objectName: "terminalTabLabel" + control.index
+                Layout.fillWidth: true
+                text: control.session.title
+                font: control.font
+                textFormat: Text.PlainText
+                elide: Text.ElideRight
+
+                states: State {
+                    when: control.session.hasUnreadOutput
+                    PropertyChanges {
+                        // HACK: Use a 50/50 blend of normal and active text colors. This works
+                        // around many (especially light) color schemes not providing pleasing
+                        // contrast between `activeTextColor` and the background. It's not great
+                        // to let the color schemes get away with this, but it's pragmatic for
+                        // now. On the back of Union theming, we may revisit tab button theming
+                        // later on and perhaps move toward background effects.
+                        titleLabel.color: Qt.tint(titleLabel.Kirigami.Theme.textColor, Qt.alpha(titleLabel.Kirigami.Theme.activeTextColor, 0.5))
+                    }
                 }
             }
-        }
 
-        TabCloseButton {
-            id: closeButton
+            TabCloseButton {
+                id: closeButton
 
-            objectName: "closeTerminalTab" + control.index
-            Kirigami.MnemonicData.enabled: false
+                objectName: "closeTerminalTab" + control.index
+                Kirigami.MnemonicData.enabled: false
 
-            readonly property string closeLabel: KI18n.i18nc("@action:button", "Close %1", control.session.title)
+                readonly property string closeLabel: KI18n.i18nc("@action:button", "Close %1", control.session.title)
 
-            Layout.alignment: Qt.AlignVCenter
-            selected: control.checked
-            // Match QTabBar by leaving keyboard access to the Close Tab action.
-            focusPolicy: Qt.NoFocus
+                Layout.alignment: Qt.AlignVCenter
+                selected: control.checked
+                // Match QTabBar by leaving keyboard access to the Close Tab action.
+                focusPolicy: Qt.NoFocus
 
-            // A terminal title's ampersands must not create Qt button shortcuts.
-            text: closeLabel.replace(/&/g, "&&")
-            Accessible.name: closeLabel
-            onClicked: control.closeRequested()
+                // A terminal title's ampersands must not create Qt button shortcuts.
+                text: closeLabel.replace(/&/g, "&&")
+                Accessible.name: closeLabel
+                onClicked: control.closeRequested()
 
-            Controls.ToolTip.text: TextFormatting.plainTextToHtml(closeLabel)
-            Controls.ToolTip.visible: hovered
-            Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
+                Controls.ToolTip.text: TextFormatting.plainTextToHtml(closeLabel)
+                Controls.ToolTip.visible: hovered
+                Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
+            }
         }
     }
 

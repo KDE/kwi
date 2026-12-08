@@ -21,7 +21,11 @@ layout(std140, binding = 0) uniform Uniforms {
 } uniforms;
 
 vec2 pixelPosition(vec2 position) {
-    return floor(floor(position * 64.0 + 0.5) / 64.0 + 0.5);
+    vec2 subpixel = position * 64.0;
+    // Allow for float roundoff from transforms at 1/64-pixel rounding boundaries.
+    const float epsilon = 1.1920929e-7;
+    vec2 error = abs(subpixel) * (4.0 * epsilon);
+    return floor(floor(subpixel + 0.5 + error) / 64.0 + 0.5);
 }
 
 void main() {

@@ -53,7 +53,7 @@ FocusScope {
         onFocusRequested: content.activate()
         onCloseRequested: content.workspace.closePaneRequested(content.session)
         onMenuRequested: position => content.workspace.paneMenuRequested(header.mapToItem(content.workspace, position))
-        onDragRequested: (hotSpot, scenePosition) => content.workspace.dragPaneRequested(content.session, header, hotSpot, scenePosition)
+        onDragRequested: hotSpot => content.workspace.dragPaneRequested(content.session, header, hotSpot)
     }
 
     ColumnLayout {
@@ -103,5 +103,13 @@ FocusScope {
             content.workspace.contextMenuRequested(terminal, position);
         }
         onLinkActivated: url => content.workspace.linkActivated(url)
+    }
+
+    PaneDropArea {
+        anchors.fill: parent
+        enabled: content.workspace !== null && content.workspace.dropEnabled
+        windowManager: content.workspace ? content.workspace.windowManager : null
+        sessions: content.workspace ? content.workspace.sessions : null
+        session: content.session
     }
 }

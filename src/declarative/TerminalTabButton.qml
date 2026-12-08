@@ -16,14 +16,15 @@ Controls.TabButton {
 
     required property int index
     required property TerminalTab tab
-    readonly property TerminalSession session: tab.currentSession
-    readonly property string statusIcon: tab.attention ? "notifications" : session.iconName
+    readonly property TerminalSession session: tab?.currentSession ?? null
+    readonly property string title: tab?.title ?? ""
+    readonly property string statusIcon: tab?.attention ? "notifications" : (session?.iconName ?? "")
     property real outerPadding: 0
     property bool showStatusIcons: true
     property bool draggable: false
     property bool dragging: false
     readonly property bool dragGestureActive: tabDrag.active
-    readonly property string monitoringDescription: session.monitorActivity && session.monitorSilence ? KI18n.i18nc("@info:tooltip", "Monitoring activity and silence") : session.monitorActivity ? KI18n.i18nc("@info:tooltip", "Monitoring activity") : session.monitorSilence ? KI18n.i18nc("@info:tooltip", "Monitoring silence") : ""
+    readonly property string monitoringDescription: !session ? "" : session.monitorActivity && session.monitorSilence ? KI18n.i18nc("@info:tooltip", "Monitoring activity and silence") : session.monitorActivity ? KI18n.i18nc("@info:tooltip", "Monitoring activity") : session.monitorSilence ? KI18n.i18nc("@info:tooltip", "Monitoring silence") : ""
     readonly property alias progressDescription: progress.description
 
     signal closeRequested
@@ -51,7 +52,7 @@ Controls.TabButton {
     // Reserve progress space even when hidden to keep the tab height stable.
     implicitHeight: Math.max(implicitBackgroundHeight, implicitContentHeight + topPadding + bottomPadding, titleLabel.implicitHeight + 2 * (progress.height + progress.frameMargin) + Kirigami.Units.smallSpacing / 2) + outerPadding
     Accessible.role: Accessible.PageTab
-    Accessible.name: tab.attention ? KI18n.i18nc("@info:accessibility", "%1, needs attention", tab.title) : tab.hasUnreadOutput ? KI18n.i18nc("@info:accessibility", "%1, new output", tab.title) : tab.title
+    Accessible.name: tab?.attention ? KI18n.i18nc("@info:accessibility", "%1, needs attention", title) : tab?.hasUnreadOutput ? KI18n.i18nc("@info:accessibility", "%1, new output", title) : title
     Accessible.description: progressDescription
     Accessible.selected: checked
 
@@ -88,13 +89,13 @@ Controls.TabButton {
 
                 objectName: "terminalTabLabel" + control.index
                 Layout.fillWidth: true
-                text: control.tab.title
+                text: control.title
                 font: control.font
                 textFormat: Text.PlainText
                 elide: Text.ElideRight
 
                 states: State {
-                    when: control.tab.hasUnreadOutput
+                    when: control.tab?.hasUnreadOutput ?? false
                     PropertyChanges {
                         // HACK: Use a 50/50 blend of normal and active text colors. This works
                         // around many (especially light) color schemes not providing pleasing
@@ -113,7 +114,7 @@ Controls.TabButton {
                 objectName: "closeTerminalTab" + control.index
                 Kirigami.MnemonicData.enabled: false
 
-                readonly property string closeLabel: KI18n.i18nc("@action:button", "Close %1", control.tab.title)
+                readonly property string closeLabel: KI18n.i18nc("@action:button", "Close %1", control.title)
 
                 Layout.alignment: Qt.AlignVCenter
                 selected: control.checked
@@ -145,7 +146,7 @@ Controls.TabButton {
         anchors.rightMargin: control.rightPadding
         height: Kirigami.Units.smallSpacing
         session: control.session
-        Accessible.name: control.tab.title
+        Accessible.name: control.title
     }
 
     DragHandler {
@@ -194,7 +195,7 @@ Controls.TabButton {
 
     Controls.ToolTip {
         objectName: "terminalTabToolTip" + control.index
-        text: TextFormatting.plainTextToHtml(control.tab.title + (control.progressDescription.length > 0 ? "\n" + control.progressDescription : "") + (control.monitoringDescription.length > 0 ? "\n" + control.monitoringDescription : ""))
+        text: TextFormatting.plainTextToHtml(control.title + (control.progressDescription.length > 0 ? "\n" + control.progressDescription : "") + (control.monitoringDescription.length > 0 ? "\n" + control.monitoringDescription : ""))
         visible: control.hovered && !closeButton.hovered && (titleLabel.truncated || control.progressDescription.length > 0 || control.monitoringDescription.length > 0)
         delay: Kirigami.Units.toolTipDelay
     }

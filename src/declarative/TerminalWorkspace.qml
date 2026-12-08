@@ -13,6 +13,8 @@ FocusScope {
 
     required property TerminalTab tab
     required property WindowManager windowManager
+    required property TabModel sessions
+    property bool dropEnabled: true
     readonly property PaneContent activeContent: tab ? windowManager.paneContent(tab.paneForSession(tab.currentSession)) as PaneContent : null
     readonly property TerminalPane activePane: activeContent ? activeContent.terminalPane : null
     readonly property TerminalComponents.TerminalView terminal: activePane ? activePane.terminal : null
@@ -24,7 +26,7 @@ FocusScope {
     signal linkActivated(url url)
     signal closePaneRequested(TerminalSession session)
     signal paneMenuRequested(point position)
-    signal dragPaneRequested(TerminalSession session, Item headerItem, point hotSpot, point scenePosition)
+    signal dragPaneRequested(TerminalSession session, Item headerItem, point hotSpot)
 
     function holderFor(pane: PaneNode): Item {
         return pane && tab && tab.maximized && pane.session === tab.currentSession ? maximizedHolder : tree.holderFor(pane);

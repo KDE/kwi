@@ -48,7 +48,8 @@ class WindowManager final : public QObject
     Q_OBJECT
     QML_ELEMENT
     QML_UNCREATABLE("Window managers are provided by the application.")
-    Q_PROPERTY(Kwi::TerminalTab *draggedTab READ draggedTab NOTIFY draggedTabChanged)
+    Q_PROPERTY(Kwi::TerminalTab *draggedTab READ draggedTab NOTIFY dragChanged)
+    Q_PROPERTY(Kwi::PaneNode *draggedPane READ draggedPane NOTIFY dragChanged)
 
 public:
     WindowManager(TerminalSettings *settings, TerminalPresets *presets, TerminalPaletteModel *palettes, QObject *parent = nullptr);
@@ -61,13 +62,17 @@ public:
     Q_INVOKABLE void detachPane(Kwi::TabModel *source, Kwi::TerminalSession *session);
 
     [[nodiscard]] TerminalTab *draggedTab() const;
+    [[nodiscard]] PaneNode *draggedPane() const;
     [[nodiscard]] Q_INVOKABLE QString beginTabDrag(Kwi::TabModel *source, Kwi::TerminalTab *tab);
-    [[nodiscard]] Q_INVOKABLE bool acceptsTabDrag(const QString &token) const;
+    [[nodiscard]] Q_INVOKABLE QString beginPaneDrag(Kwi::TabModel *source, Kwi::TerminalSession *session);
+    [[nodiscard]] Q_INVOKABLE bool acceptsDrag(const QString &token) const;
+    [[nodiscard]] Q_INVOKABLE bool acceptsPaneDrop(const QString &token, Kwi::TabModel *destination, Kwi::TerminalSession *target) const;
     Q_INVOKABLE bool dropTab(const QString &token, Kwi::TabModel *destination, int insertionIndex);
-    Q_INVOKABLE void finishTabDrag(const QString &token, int action);
+    Q_INVOKABLE bool dropPane(const QString &token, Kwi::TabModel *destination, Kwi::TerminalSession *target, Qt::Edge edge);
+    Q_INVOKABLE void finishDrag(const QString &token, int action);
 
 Q_SIGNALS:
-    void draggedTabChanged();
+    void dragChanged();
 
 private:
     class WindowContext;
@@ -77,8 +82,9 @@ private:
     void activate(WindowContext *context, bool fullscreen = false);
     void setActiveWindow(QQuickWindow *window);
     void detach(WindowContext *source, TerminalTab *tab);
-    void completeTabDrop(const QString &token);
-    void clearTabDrag();
+    [[nodiscard]] QString beginDrag(TabModel *source, TerminalTab *tab, PaneNode *pane);
+    void completeDrop(const QString &token);
+    void clearDrag();
     void disposeWindow(WindowContext *context);
     void updateProgress();
     void requestQuit(WindowContext *context, bool force);
@@ -97,8 +103,14 @@ private:
     QString m_dragToken{};
     QPointer<TabModel> m_dragSource{};
     QPointer<TerminalTab> m_draggedTab{};
+    QPointer<PaneNode> m_draggedPane{};
+    // A destroyed leaf must not turn a pane drag into a whole-tab drag.
+    bool m_draggingPane{false};
     QPointer<TabModel> m_dropDestination{};
     QPointer<TerminalTab> m_dropBeforeTab{};
+    QPointer<TerminalTab> m_dropTargetTab{};
+    QPointer<PaneNode> m_dropTargetPane{};
+    Qt::Edge m_dropEdge{};
     bool m_dropAtEnd{false};
     bool m_dropRecorded{false};
     bool m_dragFinishing{false};

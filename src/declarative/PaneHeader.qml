@@ -16,11 +16,12 @@ Controls.ToolBar {
     required property TerminalSession session
     required property TerminalTab tab
     property bool active: false
+    readonly property bool dragGestureActive: paneDrag.active
 
     signal focusRequested
     signal closeRequested
     signal menuRequested(point position)
-    signal dragRequested(point hotSpot, point scenePosition)
+    signal dragRequested(point hotSpot)
 
     objectName: "paneHeader"
     implicitHeight: implicitContentHeight + topPadding + bottomPadding
@@ -86,6 +87,8 @@ Controls.ToolBar {
 
             HoverHandler {
                 id: titleHover
+
+                cursorShape: Qt.OpenHandCursor
             }
 
             Controls.ToolTip.text: TextFormatting.plainTextToHtml(root.session ? root.session.title : "")
@@ -109,13 +112,15 @@ Controls.ToolBar {
             }
 
             DragHandler {
+                id: paneDrag
+
                 target: null
                 acceptedButtons: Qt.LeftButton
 
                 onActiveChanged: {
                     if (active) {
                         root.focusRequested();
-                        root.dragRequested(root.mapFromItem(dragArea, centroid.pressPosition), centroid.scenePosition);
+                        root.dragRequested(root.mapFromItem(dragArea, centroid.pressPosition));
                     }
                 }
             }

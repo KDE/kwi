@@ -50,7 +50,6 @@ Kirigami.ApplicationWindow {
 
     required property WindowManager windowManager
     readonly property bool findVisible: workspace.activeContent && workspace.activeContent.searchVisible
-    readonly property TerminalWorkspace currentWorkspace: workspace
     readonly property TerminalComponents.TerminalView terminal: workspace.terminal
 
     // Qt 6.11 Action shortcuts in unopened MenuItems can trigger through modal dialogs.
@@ -971,6 +970,14 @@ Kirigami.ApplicationWindow {
         ]
     }
 
+    PaneDrag {
+        id: paneDrag
+
+        windowManager: root.windowManager
+        sessions: root.sessionModel
+        enabled: root.visible && root.terminalActionsEnabled
+    }
+
     pageStack.globalToolBar.style: Kirigami.ApplicationHeaderStyle.None
     pageStack.layers.Accessible.ignored: true
 
@@ -988,7 +995,7 @@ Kirigami.ApplicationWindow {
 
             onEntered: event => {
                 event.accepted = root.windowManager !== null
-                    && root.windowManager.acceptsTabDrag(event.getDataAsString("application/x-kwi-terminal-tab"))
+                    && root.windowManager.acceptsDrag(event.getDataAsString("application/x-kwi-terminal-tab"))
                     && root.sessionModel.indexOfTab(root.windowManager.draggedTab) < 0;
             }
 
@@ -1429,6 +1436,10 @@ Kirigami.ApplicationWindow {
                 anchors.bottom: root.tabBarVisible && root.appSettings.tabBarPosition === AppSettings.Bottom ? terminalToolBar.top : parent.bottom
                 tab: root.currentTab
                 windowManager: root.windowManager
+                sessions: root.sessionModel
+                dropEnabled: root.terminalActionsEnabled
+
+                onDragPaneRequested: (session, header, hotSpot) => paneDrag.start(session, header as PaneHeader, hotSpot)
 
                 onClosePaneRequested: session => root.sessionModel.closePane(session)
                 onPaneMenuRequested: position => paneMenu.popup(position.x, position.y)
@@ -1570,7 +1581,7 @@ Kirigami.ApplicationWindow {
         maximumWidth: Math.min(preferredWidth, absoluteMaximumWidth)
         closePolicy: Controls.Popup.CloseOnEscape
         dialogType: Kirigami.PromptDialog.Warning
-        title: scope === TabModel.Application ? KI18n.i18nc("@title:window", "Quit Kwi?") : scope === TabModel.Window ? KI18n.i18nc("@title:window", "Close All Terminals?") : KI18n.i18nc("@title:window", "Close Terminal?")
+        title: scope === TabModel.Application ? KI18n.i18nc("@title:window", "Quit Kwi?") : scope === TabModel.Window ? KI18n.i18nc("@title:window", "Close All Terminals?") : scope === TabModel.Tab ? KI18n.i18nc("@title:window", "Close Tab?") : KI18n.i18nc("@title:window", "Close Terminal?")
         footer: PromptDialogFooter {
             id: closeDialogFooter
 
@@ -1578,7 +1589,7 @@ Kirigami.ApplicationWindow {
             onRejected: closeDialog.reject()
 
             action: Kirigami.Action {
-                text: closeDialog.scope === TabModel.Application ? KI18n.i18nc("@action:button", "Quit Kwi") : closeDialog.scope === TabModel.Window || closeDialog.scope === TabModel.Tab ? KI18n.i18nc("@action:button", "Close All Terminals") : KI18n.i18nc("@action:button", "Close Terminal")
+                text: closeDialog.scope === TabModel.Application ? KI18n.i18nc("@action:button", "Quit Kwi") : closeDialog.scope === TabModel.Window ? KI18n.i18nc("@action:button", "Close All Terminals") : closeDialog.scope === TabModel.Tab ? KI18n.i18nc("@action:button", "Close Tab") : KI18n.i18nc("@action:button", "Close Terminal")
                 icon.name: "window-close"
 
                 onTriggered: closeDialog.accept()

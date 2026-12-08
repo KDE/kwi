@@ -268,21 +268,16 @@ void TabModel::unwatchSession(TerminalSession *session)
     Q_EMIT sessionRemoved(session);
 }
 
-bool TabModel::launchPane(TerminalSession *target, Qt::Edge edge, const LaunchRequest &request, const QString &presetName)
+bool TabModel::splitPane(Qt::Edge edge)
 {
-    auto *tab = tabForSession(target);
+    auto *tab = currentTab();
+    auto *target = currentSession();
 
     if (!tab || (edge != Qt::LeftEdge && edge != Qt::RightEdge && edge != Qt::TopEdge && edge != Qt::BottomEdge)) {
         return false;
     }
 
-    LaunchRequest launch{request};
-
-    if (launch.contextDirectory.isEmpty()) {
-        launch.contextDirectory = target->workingDirectory();
-    }
-
-    auto session = makeSession(m_settings, m_presets, launch, presetName.isEmpty() ? target->currentPresetName() : presetName);
+    auto session = makeSession(m_settings, m_presets, {.contextDirectory = target->workingDirectory()}, target->currentPresetName());
 
     if (!session || !tab->splitPane(target, session.get(), edge)) {
         return false;
@@ -292,11 +287,6 @@ bool TabModel::launchPane(TerminalSession *target, Qt::Edge edge, const LaunchRe
     setCurrentIndex(indexOfTab(tab));
 
     return true;
-}
-
-bool TabModel::splitPane(Qt::Edge edge)
-{
-    return launchPane(currentSession(), edge);
 }
 
 void TabModel::movePaneToTab(TerminalSession *session)

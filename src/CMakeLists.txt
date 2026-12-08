@@ -54,6 +54,8 @@ if(BUILD_APP)
         declarative/Main.qml
         declarative/TerminalWorkspace.qml
         declarative/PaneContent.qml
+        declarative/PaneDrag.qml
+        declarative/PaneDropArea.qml
         declarative/PaneTree.qml
         declarative/PaneHeader.qml
         declarative/PaneActions.qml

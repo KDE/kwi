@@ -83,7 +83,7 @@ RowLayout {
         Drag.onDragFinished: action => finish(action)
 
         function finish(action: int): void {
-            root.dragController.finishTabDrag(token, action);
+            root.dragController.finishDrag(token, action);
             token = "";
             tab = null;
             exporting = false;
@@ -303,6 +303,7 @@ RowLayout {
 
                         if ((event.supportedActions & Qt.CopyAction) !== 0
                             && !event.formats.includes("application/x-kwi-terminal-tab")
+                            && !event.formats.includes("application/x-kwi-terminal-pane")
                             && (event.hasText || event.hasUrls || event.formats.includes("application/vnd.portal.filetransfer"))) {
                             event.accept(Qt.CopyAction);
                         }
@@ -370,11 +371,33 @@ RowLayout {
             parent: root.view
             anchors.fill: parent
             z: 2
-            keys: ["application/x-kwi-terminal-tab"]
+            keys: ["application/x-kwi-terminal-tab", "application/x-kwi-terminal-pane"]
 
             readonly property real pointerX: dragHelper.local ? dragHelper.pointerPosition.x : drag.x
             readonly property bool reordering: containsDrag || dragHelper.local
             readonly property int insertionIndex: insertionAt(pointerX)
+            readonly property TerminalTab hoveredTab: {
+                if (!containsDrag)
+                    return null;
+
+                const x = drag.x + root.view.contentX;
+
+                for (let index = 0; index < root.count; ++index) {
+                    const button = tabBar.itemAt(index) as TerminalTabButton;
+
+                    if (button && x >= button.x && x < button.x + button.width)
+                        return button.tab;
+                }
+
+                return null;
+            }
+
+            onHoveredTabChanged: {
+                transferHoverTimer.stop();
+
+                if (hoveredTab && hoveredTab !== root.sessions.currentTab)
+                    transferHoverTimer.start();
+            }
 
             function insertionAt(position: real): int {
                 for (let index = 0; index < root.count; ++index) {
@@ -402,13 +425,16 @@ RowLayout {
             readonly property int scrollDirection: !reordering || !root.overflowing ? 0 : pointerX < Kirigami.Units.gridUnit ? -1 : pointerX > width - Kirigami.Units.gridUnit ? 1 : 0
 
             onEntered: event => {
-                event.accepted = root.dragController !== null && root.dragController.acceptsTabDrag(event.getDataAsString("application/x-kwi-terminal-tab"));
+                const token = event.getDataAsString(event.formats.includes("application/x-kwi-terminal-pane") ? "application/x-kwi-terminal-pane" : "application/x-kwi-terminal-tab");
+                event.accepted = root.dragController !== null && root.dragController.acceptsDrag(token);
             }
 
             onDropped: event => {
                 event.accepted = false;
 
-                if (root.dragController !== null && root.dragController.dropTab(event.getDataAsString("application/x-kwi-terminal-tab"), root.sessions, insertionAt(event.x)))
+                const token = event.getDataAsString(event.formats.includes("application/x-kwi-terminal-pane") ? "application/x-kwi-terminal-pane" : "application/x-kwi-terminal-tab");
+
+                if (root.dragController !== null && root.dragController.dropTab(token, root.sessions, insertionAt(event.x)))
                     event.accept(Qt.MoveAction);
             }
 
@@ -420,6 +446,19 @@ RowLayout {
                 width: Kirigami.Units.smallSpacing / 2
                 height: Math.max(0, parent.height - 2 * y)
                 color: Kirigami.Theme.highlightColor
+            }
+
+            Timer {
+                id: transferHoverTimer
+
+                interval: 800 // Matches the file/text tab hover delay above.
+
+                onTriggered: {
+                    const index = root.sessions.indexOfTab(tabDrop.hoveredTab);
+
+                    if (index >= 0)
+                        root.activated(index);
+                }
             }
 
             Timer {

@@ -44,7 +44,7 @@ namespace
 struct Vertex {
     float x, y, u, v;
     float r, g, b, a;
-    float cellX, cellY, cellWidth, cellHeight;
+    float rasterX, rasterY, variantWidth, variantHeight;
 };
 
 const QSGGeometry::AttributeSet &attributes()
@@ -369,7 +369,7 @@ public:
                 QColor color,
                 const QRectF &sampleBounds = QRectF(0, 0, 1, 1),
                 bool pixelAligned = true,
-                const QRectF &cell = {})
+                const QRectF &rasterRect = {})
     {
         if (!image.page || rect.isEmpty()) {
             return;
@@ -422,7 +422,7 @@ public:
         auto *quad = vertices.data() + offset;
 
         for (int i{0}; i < 4; ++i) {
-            const QPointF cellOffset{cell.isEmpty() ? QPointF() : points[i] - cell.topLeft()};
+            const QPointF rasterOffset{rasterRect.isEmpty() ? QPointF() : points[i] - rasterRect.topLeft()};
             quad[i] = Vertex{float(points[i].x()),
                              float(points[i].y()),
                              float(coords[i].x()),
@@ -431,10 +431,10 @@ public:
                              green,
                              blue,
                              alpha,
-                             float(cellOffset.x()),
-                             float(cellOffset.y()),
-                             float(cell.width()),
-                             float(cell.height())};
+                             float(rasterOffset.x()),
+                             float(rasterOffset.y()),
+                             image.hasSizeVariants ? float(rasterRect.width()) : 0,
+                             image.hasSizeVariants ? float(rasterRect.height()) : 0};
         }
     }
 
@@ -673,7 +673,7 @@ public:
                                 foreground(cell, column, rowCursorColumn, cells, image.format == GlyphImage::Format::Color),
                                 QRectF(0, 0, 1, 1),
                                 pixelAligned,
-                                image.hasSizeVariants ? rect : QRectF());
+                                rect);
             }
 
             left = right;

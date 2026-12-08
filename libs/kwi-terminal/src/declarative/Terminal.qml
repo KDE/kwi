@@ -176,10 +176,20 @@ FocusScope {
         // middle clicks, without setting ScrollBar.pressed.
         onPositionChanged: terminal.scrollTo(position)
 
-        Binding {
-            target: scrollbar
-            property: "position"
-            value: terminal.scrollPosition
+        onPressedChanged: {
+            if (!pressed) {
+                terminal.scrollTo(position);
+            }
+        }
+
+        Connections {
+            target: terminal
+
+            function onScrollChanged(): void {
+                if (!scrollbar.pressed) {
+                    scrollbar.position = terminal.scrollPosition;
+                }
+            }
         }
 
         WheelHandler {

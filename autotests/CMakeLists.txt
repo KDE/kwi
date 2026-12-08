@@ -12,7 +12,7 @@ function(kwi_add_application_test name)
     add_test(NAME ${name} COMMAND ${DBUS_RUN_SESSION_EXECUTABLE} -- $<TARGET_FILE:${name}>)
 endfunction()
 
-set(policy_tests launchsettingstest terminalpresetstest sessionmodeltest)
+set(policy_tests launchsettingstest terminalpresetstest sessionmodeltest terminaltabtest)
 foreach(test IN LISTS policy_tests)
     kwi_add_application_test(${test} kwi-core)
 endforeach()
@@ -21,18 +21,22 @@ set_tests_properties(${policy_tests} PROPERTIES TIMEOUT 60 ENVIRONMENT "QT_QPA_P
 set_tests_properties(launchsettingstest PROPERTIES LABELS "unit;launch")
 set_tests_properties(terminalpresetstest PROPERTIES LABELS "integration;settings")
 set_tests_properties(sessionmodeltest PROPERTIES LABELS "integration;application")
+set_tests_properties(terminaltabtest PROPERTIES LABELS "unit;application")
 
 if(BUILD_APP)
     add_executable(applicationtest applicationtest.cpp)
     target_link_libraries(applicationtest PRIVATE Qt6::Test kwi-ui Qt6::Widgets KirigamiApp KF6::I18nQml)
     target_compile_definitions(applicationtest PRIVATE QT_FORCE_ASSERTS)
     ecm_mark_as_test(applicationtest)
-    foreach(workflow IN ITEMS keyboardTabsAndSearch detachPreservesSession scrollBarVisibility duplicatePaletteKeepsFaintColors pastePreview)
+    foreach(workflow IN ITEMS keyboardTabsAndSearch keyboardPanes closePaneButton detachPreservesSession scrollBarVisibility duplicatePaletteKeepsFaintColors pastePreview)
         add_test(NAME application-${workflow}
             COMMAND ${DBUS_RUN_SESSION_EXECUTABLE} -- $<TARGET_FILE:applicationtest> ${workflow})
         set_tests_properties(application-${workflow} PROPERTIES
             TIMEOUT 60 LABELS "integration;application;gui" RESOURCE_LOCK kwi_gui)
     endforeach()
+
+    kwi_add_application_test(windowmanagertest kwi-ui Qt6::Widgets KirigamiApp KF6::I18nQml)
+    set_tests_properties(windowmanagertest PROPERTIES TIMEOUT 60 LABELS "integration;application;gui" RESOURCE_LOCK kwi_gui)
 
     kwi_add_application_test(clitest KF6::ConfigCore)
     target_compile_definitions(clitest PRIVATE KWI_EXECUTABLE_PATH="$<TARGET_FILE:kwi>")

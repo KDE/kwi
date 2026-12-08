@@ -5,6 +5,7 @@
 #include "SettingsTestSupport.h"
 #include "TabModel.h"
 #include "TerminalSession.h"
+#include "TerminalTab.h"
 #include "TerminalView.h"
 #include "WindowManager.h"
 #include "settings/TerminalPaletteModel.h"
@@ -24,6 +25,7 @@
 #include <QGuiApplication>
 #include <QMetaObject>
 #include <QObject>
+#include <QPointF>
 #include <QPointer>
 #include <QQuickItem>
 #include <QQuickView>
@@ -108,6 +110,9 @@ public:
 
 private Q_SLOTS:
     void keyboardTabsAndSearch();
+    void keyboardPanes();
+    void closePaneButton_data();
+    void closePaneButton();
     void detachPreservesSession();
     void scrollBarVisibility();
     void duplicatePaletteKeepsFaintColors();
@@ -275,6 +280,143 @@ void ApplicationTest::keyboardTabsAndSearch()
     QTRY_COMPARE(fixture.windows.count(), 0);
     QTRY_VERIFY(window.isNull());
     QTRY_VERIFY(first.isNull());
+}
+
+// Pane shortcuts route input and search to the focused terminal and don't interfere with other panes.
+void ApplicationTest::keyboardPanes()
+{
+    ApplicationFixture fixture;
+    QVERIFY(fixture.prepareShell());
+    fixture.settings.setConfirmCloseRunning(false);
+    QPointer<QQuickWindow> window{fixture.windows.launch(fixture.shell())};
+    QVERIFY(window);
+    QVERIFY(QTest::qWaitForWindowExposed(window));
+    window->requestActivate();
+    QVERIFY(QTest::qWaitForWindowActive(window));
+    auto *model = fixture.windows.sessions(window);
+    QVERIFY(model);
+    auto *tab = model->currentTab();
+    QPointer<TerminalSession> left{model->currentSession()};
+    QTRY_COMPARE(left->state(), Session::State::Running);
+    QTRY_VERIFY(qobject_cast<TerminalView *>(window->activeFocusItem()));
+    QPointer<TerminalView> leftView{qobject_cast<TerminalView *>(window->activeFocusItem())};
+    QCOMPARE(leftView->session(), left.data());
+
+    QTest::keyClick(window, Qt::Key_ParenLeft, Qt::ControlModifier);
+    QTRY_COMPARE(tab->paneCount(), 2);
+    QCOMPARE(model->count(), 1);
+    QPointer<TerminalSession> right{model->currentSession()};
+    QVERIFY(right != left);
+    QTRY_COMPARE(right->state(), Session::State::Running);
+    QTRY_VERIFY(qobject_cast<TerminalView *>(window->activeFocusItem()));
+    QPointer<TerminalView> rightView{qobject_cast<TerminalView *>(window->activeFocusItem())};
+    QCOMPARE(rightView->session(), right.data());
+    const auto rightPid = right->processId();
+    typeText(window, "printf '\\nRIGHT_ONLY\\n'");
+    QTest::keyClick(window, Qt::Key_Return);
+    QTRY_VERIFY(right->historyText().contains(QStringLiteral("\nRIGHT_ONLY\n")));
+    QVERIFY(!left->historyText().contains(QStringLiteral("RIGHT_ONLY")));
+
+    QTest::keyClick(window, Qt::Key_Left, Qt::ControlModifier | Qt::ShiftModifier);
+    QTRY_COMPARE(model->currentSession(), left.data());
+    QTRY_COMPARE(window->activeFocusItem(), leftView.data());
+    typeText(window, "printf '\\nLEFT_ONLY\\n'");
+    QTest::keyClick(window, Qt::Key_Return);
+    QTRY_VERIFY(left->historyText().contains(QStringLiteral("\nLEFT_ONLY\n")));
+    QVERIFY(!right->historyText().contains(QStringLiteral("LEFT_ONLY")));
+    QTest::keyClick(window, Qt::Key_F, Qt::ControlModifier | Qt::ShiftModifier);
+    QTRY_VERIFY(window->activeFocusItem() && window->activeFocusItem() != leftView.data());
+    typeText(window, "LEFT_ONLY");
+    QTest::keyClick(window, Qt::Key_Return);
+    QTRY_VERIFY(leftView->searchMatchCount() > 0);
+    QCOMPARE(rightView->searchMatchCount(), -1);
+    QTest::keyClick(window, Qt::Key_Escape);
+    QTRY_COMPARE(window->activeFocusItem(), leftView.data());
+
+    QTest::keyClick(window, Qt::Key_E, Qt::ControlModifier | Qt::ShiftModifier);
+    QTRY_VERIFY(tab->maximized());
+    QCOMPARE(tab->paneCount(), 2);
+    QCOMPARE(model->currentSession(), left.data());
+    QTRY_COMPARE(window->activeFocusItem(), leftView.data());
+    QTest::keyClick(window, Qt::Key_E, Qt::ControlModifier | Qt::ShiftModifier);
+    QTRY_VERIFY(!tab->maximized());
+    QTest::keyClick(window, Qt::Key_Right, Qt::ControlModifier | Qt::ShiftModifier);
+    QTRY_COMPARE(model->currentSession(), right.data());
+    QTRY_COMPARE(window->activeFocusItem(), rightView.data());
+    QTest::keyClick(window, Qt::Key_Left, Qt::ControlModifier | Qt::ShiftModifier);
+    QTRY_COMPARE(window->activeFocusItem(), leftView.data());
+
+    QTest::keyClick(window, Qt::Key_W, Qt::ControlModifier | Qt::ShiftModifier);
+    QTRY_VERIFY(left.isNull());
+    QCOMPARE(model->count(), 1);
+    QCOMPARE(tab->paneCount(), 1);
+    QCOMPARE(model->currentSession(), right.data());
+    QCOMPARE(right->processId(), rightPid);
+    QTRY_COMPARE(window->activeFocusItem(), rightView.data());
+    typeText(window, "printf '\\nAFTER_CLOSE\\n'");
+    QTest::keyClick(window, Qt::Key_Return);
+    QTRY_VERIFY(right->historyText().contains(QStringLiteral("\nAFTER_CLOSE\n")));
+    model->closeAll(true);
+    QTRY_COMPARE(fixture.windows.count(), 0);
+    QTRY_VERIFY(right.isNull());
+}
+
+// Closing a pane with its button keeps the other terminal and window open.
+void ApplicationTest::closePaneButton_data()
+{
+    QTest::addColumn<bool>("closeActive");
+    QTest::addColumn<bool>("confirmRunning");
+    QTest::newRow("active") << true << true;
+    QTest::newRow("inactive") << false << true;
+    QTest::newRow("active-without-confirmation") << true << false;
+    QTest::newRow("inactive-without-confirmation") << false << false;
+}
+
+void ApplicationTest::closePaneButton()
+{
+    QFETCH(bool, closeActive);
+    QFETCH(bool, confirmRunning);
+    ApplicationFixture fixture;
+    QVERIFY(fixture.prepareShell());
+    fixture.settings.setConfirmCloseRunning(confirmRunning);
+    QPointer<QQuickWindow> window{fixture.windows.launch(fixture.shell())};
+    QVERIFY(window);
+    QVERIFY(QTest::qWaitForWindowExposed(window));
+    window->requestActivate();
+    QVERIFY(QTest::qWaitForWindowActive(window));
+    auto *model = fixture.windows.sessions(window);
+    auto *tab = model->currentTab();
+    QPointer<TerminalSession> left{model->currentSession()};
+    QTRY_COMPARE(left->state(), Session::State::Running);
+    QTest::keyClick(window, Qt::Key_ParenLeft, Qt::ControlModifier);
+    QTRY_COMPARE(tab->paneCount(), 2);
+    QPointer<TerminalSession> right{model->currentSession()};
+    QTRY_COMPARE(right->state(), Session::State::Running);
+    QPointer<TerminalSession> closing{closeActive ? right : left};
+    QPointer<TerminalSession> survivor{closeActive ? left : right};
+    const auto pid = survivor->processId();
+    auto *content = fixture.windows.paneContent(tab->paneForSession(closing));
+    QVERIFY(content);
+    auto *button = findItem(content, u"paneCloseButton");
+    QVERIFY(button);
+    QTRY_VERIFY(button->isVisible() && button->width() > 0);
+    QTest::mouseClick(window, Qt::LeftButton, Qt::NoModifier, button->mapToScene(QPointF{button->width() / 2, button->height() / 2}).toPoint());
+    QVERIFY(window && window->isVisible());
+    QCOMPARE(fixture.windows.count(), 1);
+    QTRY_COMPARE(tab->paneCount(), 1);
+    QTRY_VERIFY(closing.isNull());
+    QCOMPARE(model->currentSession(), survivor.data());
+    QCOMPARE(survivor->processId(), pid);
+    QVERIFY(survivor->isActive());
+    QTRY_VERIFY(qobject_cast<TerminalView *>(window->activeFocusItem()));
+    QCOMPARE(qobject_cast<TerminalView *>(window->activeFocusItem())->session(), survivor.data());
+    typeText(window, "printf '\\nPANE_SURVIVED\\n'");
+    QTest::keyClick(window, Qt::Key_Return);
+    QTRY_VERIFY(survivor->historyText().contains(QStringLiteral("\nPANE_SURVIVED\n")));
+    model->closeAll(true);
+    QTRY_COMPARE(fixture.windows.count(), 0);
+    QTRY_VERIFY(window.isNull());
+    QTRY_VERIFY(survivor.isNull());
 }
 
 // A detached session keeps its process and history and accepts input after its original window closes.

@@ -14,6 +14,7 @@
 #include <QDir>
 #include <QGuiApplication>
 #include <QTimer>
+#include <QUuid>
 #include <algorithm>
 #include <iterator>
 #include <memory>
@@ -33,7 +34,8 @@ makeSession(TerminalSettings *settings, TerminalPresets *presets, const LaunchRe
     }
 
     // Capture the launch before observers can change presets or move the session.
-    const TerminalLaunch launch{resolveLaunch(session->launchSettings(), request)};
+    TerminalLaunch launch{resolveLaunch(session->launchSettings(), request)};
+    launch.environmentChanges.insert(QStringLiteral("KWI_SESSION_ID"), session->id().toString(QUuid::WithoutBraces));
     session->setHoldOpen(hold);
     QTimer::singleShot(0, session.get(), [target = session.get(), launch] {
         target->start(launch);
@@ -270,14 +272,20 @@ void TabModel::unwatchSession(TerminalSession *session)
 
 bool TabModel::splitPane(Qt::Edge edge)
 {
-    auto *tab = currentTab();
     auto *target = currentSession();
+
+    return target && splitPane(target, edge, {.contextDirectory = target->workingDirectory()});
+}
+
+bool TabModel::splitPane(TerminalSession *target, Qt::Edge edge, const LaunchRequest &request, const QString &presetName, bool hold)
+{
+    auto *tab = tabForSession(target);
 
     if (!tab || (edge != Qt::LeftEdge && edge != Qt::RightEdge && edge != Qt::TopEdge && edge != Qt::BottomEdge)) {
         return false;
     }
 
-    auto session = makeSession(m_settings, m_presets, {.contextDirectory = target->workingDirectory()}, target->currentPresetName());
+    auto session = makeSession(m_settings, m_presets, request, presetName.isEmpty() ? target->currentPresetName() : presetName, hold);
 
     if (!session || !tab->splitPane(target, session.get(), edge)) {
         return false;

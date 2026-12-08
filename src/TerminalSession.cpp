@@ -50,6 +50,11 @@ TerminalSession::TerminalSession(TerminalSettings *settings, TerminalPresets *pr
     m_titleFormatter.setSession(this);
 }
 
+QUuid TerminalSession::id() const
+{
+    return m_id;
+}
+
 TerminalSettings *TerminalSession::settings() const
 {
     return m_settings;

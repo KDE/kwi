@@ -135,7 +135,8 @@ Kirigami.ApplicationWindow {
     }
 
     function focusTerminal(): void {
-        workspace.focusCurrentPane();
+        if (root.terminalActionsEnabled)
+            workspace.focusCurrentPane();
     }
 
     function showFind(): void {
@@ -900,9 +901,7 @@ Kirigami.ApplicationWindow {
         target: root.desktopIntegration
 
         function onWindowBlockedChanged(): void {
-            if (root.terminalActionsEnabled) {
-                root.focusTerminal();
-            }
+            root.focusTerminal();
         }
     }
 
@@ -1457,7 +1456,7 @@ Kirigami.ApplicationWindow {
 
                 onLinkActivated: url => root.desktopIntegration.openUrl(url)
                 onTerminalChanged: {
-                    if (root.terminalActionsEnabled && !root.findVisible)
+                    if (!root.findVisible)
                         root.focusTerminal();
                 }
 
@@ -1626,11 +1625,11 @@ Kirigami.ApplicationWindow {
 
         onAboutToShow: doNotAskAgain = false
         onOpened: closeDialogFooter.focusCancel()
+        onClosed: root.focusTerminal()
         onAccepted: {
             const acceptedRequest = requestId;
             requestId = 0;
             root.sessionModel.confirmClose(acceptedRequest, doNotAskAgain);
-            root.focusTerminal();
         }
 
         onRejected: {
@@ -1640,8 +1639,6 @@ Kirigami.ApplicationWindow {
             if (rejectedRequest) {
                 root.sessionModel.cancelClose(rejectedRequest);
             }
-
-            root.focusTerminal();
         }
     }
 
@@ -1722,6 +1719,7 @@ Kirigami.ApplicationWindow {
 
         onAboutToShow: doNotAskAgain = false
         onOpened: pasteDialogFooter.focusCancel()
+        onClosed: root.focusTerminal()
         onAccepted: {
             if (targetSession && root.terminal && targetSession === root.terminal.session) {
                 if (doNotAskAgain) {
@@ -1734,13 +1732,11 @@ Kirigami.ApplicationWindow {
 
             pasteContent = "";
             targetSession = null;
-            root.focusTerminal();
         }
 
         onRejected: {
             pasteContent = "";
             targetSession = null;
-            root.focusTerminal();
         }
     }
 

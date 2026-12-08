@@ -51,6 +51,7 @@
 #include <QWidget>
 #include <QtGlobal>
 #include <algorithm>
+#include <optional>
 #include <unistd.h>
 #include <utility>
 
@@ -527,7 +528,8 @@ void Part::startShell(TerminalSession *session, const QString &directory)
         request.directory = directory;
     }
 
-    const auto launch = resolveLaunch(session->launchSettings(), request);
+    auto launch = resolveLaunch(session->launchSettings(), request);
+    launch.environmentChanges.insert(QStringLiteral("KWI_SESSION_ID"), std::nullopt);
     const auto pty = m_pendingPtys.take(session);
     page->terminal->setHostError({});
     session->start(launch, pty.fileDescriptor());
@@ -550,7 +552,8 @@ void Part::startProgram(const QString &program, const QStringList &arguments)
     // Konsole's published callers supply argv[0], unlike QProcess.
     auto request = m_launchRequests.value(session);
     request.command = QStringList{program} + (arguments.isEmpty() ? QStringList{} : arguments.mid(1));
-    const auto launch = resolveLaunch(session->launchSettings(), request);
+    auto launch = resolveLaunch(session->launchSettings(), request);
+    launch.environmentChanges.insert(QStringLiteral("KWI_SESSION_ID"), std::nullopt);
     const auto pty = m_pendingPtys.take(session);
     activeWidget()->setHostError({});
     session->start(launch, pty.fileDescriptor());

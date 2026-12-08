@@ -10,9 +10,11 @@
 #include <QObject>
 #include <QPointer>
 #include <QString>
+#include <QUuid>
 #include <QVariantMap>
 #include <QtQmlIntegration/qqmlintegration.h>
 #include <memory>
+#include <optional>
 
 class QQuickWindow;
 class QQuickItem;
@@ -35,9 +37,11 @@ class TerminalTab;
 class PaneNode;
 
 struct LaunchOptions {
-    LaunchRequest launch;
+    LaunchRequest launch{};
     QString presetName{};
     QString title{};
+    std::optional<Qt::Edge> splitEdge{};
+    QUuid targetId{};
     bool hold{false};
     bool newTab{false};
     bool fullscreen{false};

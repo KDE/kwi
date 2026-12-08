@@ -7,6 +7,7 @@
 #include "settings/TerminalPresets.h"
 
 #include <QString>
+#include <QUuid>
 #include <QtQmlIntegration/qqmlintegration.h>
 #include <Session.h>
 #include <SessionTitleFormatter.h>
@@ -34,6 +35,7 @@ class TerminalSession final : public Session
 public:
     explicit TerminalSession(TerminalSettings *settings, TerminalPresets *presets, QObject *parent = nullptr);
 
+    [[nodiscard]] QUuid id() const;
     [[nodiscard]] TerminalSettings *settings() const;
     [[nodiscard]] QString currentPresetName() const;
     [[nodiscard]] QString presetPath() const;
@@ -64,6 +66,7 @@ private:
     void updateTitleFormat();
     void finishPendingTitle();
 
+    const QUuid m_id{QUuid::createUuid()};
     TerminalSettings *m_settings;
     TerminalPresets *m_presets;
     TerminalPreset m_preset{};

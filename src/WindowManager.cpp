@@ -689,6 +689,32 @@ QQuickWindow *WindowManager::launch(const LaunchOptions &options)
         return nullptr;
     }
 
+    if (options.splitEdge) {
+        for (auto *candidate : std::as_const(m_windows)) {
+            const auto snapshot = candidate->sessions->sessionSnapshot();
+            const auto target = std::ranges::find_if(snapshot, [&options](const auto &session) {
+                return session && session->id() == options.targetId;
+            });
+
+            if (target == snapshot.cend()) {
+                continue;
+            }
+
+            if (!candidate->sessions->splitPane(*target, *options.splitEdge, options.launch, options.presetName, options.hold)) {
+                return nullptr;
+            }
+
+            activate(candidate);
+            QMetaObject::invokeMethod(candidate->window, "focusTerminal");
+
+            return candidate->window;
+        }
+
+        qWarning().noquote() << i18n("The target terminal pane is no longer available.");
+
+        return nullptr;
+    }
+
     WindowContext *context = nullptr;
 
     if (options.newTab && !m_windows.isEmpty()) {

@@ -73,6 +73,7 @@ public:
     [[nodiscard]] TerminalTab *takeTab(int index);
     [[nodiscard]] PaneNode *takePane(TerminalSession *session);
     bool adoptPane(PaneNode *pane, TerminalSession *target, Qt::Edge edge);
+    bool splitPane(TerminalSession *target, Qt::Edge edge, const LaunchRequest &request, const QString &presetName = {}, bool hold = false);
     Q_INVOKABLE bool splitPane(Qt::Edge edge);
     Q_INVOKABLE void movePaneToTab(Kwi::TerminalSession *session);
     Q_INVOKABLE void closePane(Kwi::TerminalSession *session);

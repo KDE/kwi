@@ -142,15 +142,31 @@ private Q_SLOTS:
         QVERIFY(replies.isEmpty());
     }
 
-    // The bold foreground override preserves explicit colors, inverse video and underline colors in exported cells.
+    void boldDefaultForegroundRespectsCellStyles_data()
+    {
+        QTest::addColumn<bool>("boldFont");
+        QTest::addColumn<bool>("brightColors");
+        QTest::newRow("font") << true << false;
+        QTest::newRow("colors") << false << true;
+        QTest::newRow("both") << true << true;
+        QTest::newRow("neither") << false << false;
+    }
+
+    // Bold rendering preferences preserve explicit colors and other cell styles.
     void boldDefaultForegroundRespectsCellStyles()
     {
+        QFETCH(bool, boldFont);
+        QFETCH(bool, brightColors);
         Terminal terminal{12, 2};
         const QColor foreground{12, 34, 56};
         const QColor background{3, 4, 5};
         const QColor bold{220, 210, 200};
-        const QVector<QRgb> palette{qRgb(1, 2, 3), qRgb(150, 20, 30)};
+        QVector<QRgb> palette(16, qRgb(1, 2, 3));
+        palette[1] = qRgb(150, 20, 30);
+        palette[9] = qRgb(240, 50, 60);
+        const auto expected = brightColors ? bold.rgb() : foreground.rgb();
         terminal.setColors(foreground, background, palette, bold);
+        terminal.setBoldRendering(boldFont, brightColors);
         QVERIFY(
             terminal.feed("N\x1b[1mB\x1b[31mA\x1b[38;2;12;34;56mR\x1b[39;7mI\x1b[27;2mF"
                           "\x1b[22;1;4mU\x1b[58;2;70;80;90mC\x1b[0mN\x1b[1;48;2;40;50;60mE\x1b[7mV\x1b[22;27;49mN"));
@@ -158,33 +174,56 @@ private Q_SLOTS:
         QVERIFY(terminal.snapshot(frame));
         const auto &row = frame.rows.at(0);
         QCOMPARE(row.at(0).foreground, foreground.rgb());
-        QCOMPARE(row.at(1).foreground, bold.rgb());
-        QVERIFY(row.at(1).flags & BoldFont);
+        QCOMPARE(row.at(1).foreground, expected);
+        QCOMPARE(bool(row.at(1).flags & BoldFont), boldFont);
         QCOMPARE(row.at(1).background, background.rgb());
         QVERIFY(row.at(1).defaultBackground);
-        QCOMPARE(row.at(2).foreground, palette.at(1)); // Bold does not promote ANSI colors.
+        QCOMPARE(row.at(2).foreground, palette.at(brightColors ? 9 : 1));
         QCOMPARE(row.at(3).foreground, foreground.rgb()); // Explicit RGB equal to the default is still explicit.
         QCOMPARE(row.at(4).foreground, background.rgb());
-        QCOMPARE(row.at(4).background, bold.rgb());
+        QCOMPARE(row.at(4).background, expected);
         QVERIFY(!row.at(4).defaultBackground);
-        QCOMPARE(row.at(5).foreground, bold.rgb());
+        QCOMPARE(row.at(5).foreground, expected);
         QVERIFY(row.at(5).flags & Faint);
-        QCOMPARE(row.at(6).foreground, bold.rgb());
-        QCOMPARE(row.at(6).underlineColor, bold.rgb());
-        QCOMPARE(row.at(7).foreground, bold.rgb());
+        QCOMPARE(row.at(6).foreground, expected);
+        QCOMPARE(row.at(6).underlineColor, expected);
+        QCOMPARE(row.at(7).foreground, expected);
         QCOMPARE(row.at(7).underlineColor, qRgb(70, 80, 90));
         QCOMPARE(row.at(8).foreground, foreground.rgb());
         QVERIFY(!(row.at(8).flags & BoldFont));
-        QCOMPARE(row.at(9).foreground, bold.rgb());
+        QCOMPARE(row.at(9).foreground, expected);
         QCOMPARE(row.at(9).background, qRgb(40, 50, 60));
         QVERIFY(!row.at(9).defaultBackground);
         QCOMPARE(row.at(10).foreground, qRgb(40, 50, 60));
-        QCOMPARE(row.at(10).background, bold.rgb());
+        QCOMPARE(row.at(10).background, expected);
         QVERIFY(!row.at(10).defaultBackground);
         QCOMPARE(row.at(11).foreground, foreground.rgb());
         QCOMPARE(row.at(11).background, background.rgb());
         QVERIFY(row.at(11).defaultBackground);
         QVERIFY(!(row.at(11).flags & BoldFont));
+
+        terminal.setBoldRendering(!boldFont, !brightColors);
+        QVERIFY(terminal.snapshot(frame));
+        QCOMPARE(frame.rows.at(0).at(1).foreground, brightColors ? foreground.rgb() : bold.rgb());
+        QCOMPARE(bool(frame.rows.at(0).at(1).flags & BoldFont), !boldFont);
+    }
+
+    // Bold text follows changes to the default foreground when no bold color is set.
+    void boldForegroundFollowsDefault()
+    {
+        Terminal terminal;
+        terminal.setColors(Qt::white, Qt::black, {}, Qt::red);
+        terminal.setBoldRendering(true, false);
+        QVERIFY(terminal.feed("\x1b[1mB\x1b]10;#123456\x1b\\"));
+        Frame frame;
+        QVERIFY(terminal.snapshot(frame));
+        QCOMPARE(frame.rows.at(0).at(0).foreground, qRgb(0x12, 0x34, 0x56));
+        terminal.setBoldRendering(true, true);
+        QVERIFY(terminal.snapshot(frame));
+        QCOMPARE(frame.rows.at(0).at(0).foreground, QColor(Qt::red).rgb());
+        terminal.setColors(Qt::white, Qt::black, {});
+        QVERIFY(terminal.snapshot(frame));
+        QCOMPARE(frame.rows.at(0).at(0).foreground, qRgb(0x12, 0x34, 0x56));
     }
 
     // Terminal output produces replies, title and bell signals, styled Unicode cells and retained primary-screen text.

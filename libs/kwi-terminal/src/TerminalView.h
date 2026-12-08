@@ -111,15 +111,16 @@ class KWI_TERMINAL_EXPORT TerminalView : public QQuickItem
      * \qmlproperty bool TerminalView::boldFontEnabled
      * Whether text marked bold uses a heavier font. The default is true.
      * This does not change the text color. \l boldIsBright controls whether
-     * bold text uses the bright ANSI palette.
+     * bold text uses bright colors.
      */
     Q_PROPERTY(bool boldFontEnabled READ boldFontEnabled WRITE setBoldFontEnabled NOTIFY appearanceChanged)
     /*!
      * \qmlproperty bool TerminalView::boldIsBright
-     * Whether bold text using ANSI palette entries 0 through 7 uses entries
-     * 8 through 15 instead. The default is false. Other palette entries and
-     * explicit RGB colors are unchanged. The scheme's bold default foreground
-     * color applies independently of this property and \l boldFontEnabled.
+     * Whether bold text uses bright colors. The default is false.
+     * When enabled, default-colored text uses the scheme's bold foreground,
+     * if specified, and ANSI palette entries 0 through 7 use entries 8 through
+     * 15 instead. Other palette entries and explicit RGB colors are unchanged.
+     * This is independent of \l boldFontEnabled.
      */
     Q_PROPERTY(bool boldIsBright READ boldIsBright WRITE setBoldIsBright NOTIFY appearanceChanged)
     /*!

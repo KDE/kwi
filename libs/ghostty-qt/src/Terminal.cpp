@@ -582,10 +582,10 @@ public:
                 const bool faintAttribute{bool(style.flags & GHOSTTY_STYLE_FLAG_FAINT)};
                 const bool useFaintColors{faintAttribute && faintColors.has_value()};
 
-                if (boldAttribute && !useFaintColors) {
+                if (boldAttribute && useBrightColors && !useFaintColors) {
                     if (style.fg_color.tag == GHOSTTY_STYLE_COLOR_NONE && boldForeground.isValid()) {
                         fg = rgb(boldForeground);
-                    } else if (useBrightColors && style.fg_color.tag == GHOSTTY_STYLE_COLOR_PALETTE && style.fg_color.value.palette < 8) {
+                    } else if (style.fg_color.tag == GHOSTTY_STYLE_COLOR_PALETTE && style.fg_color.value.palette < 8) {
                         fg = colors.palette[style.fg_color.value.palette + 8];
                     }
                 }

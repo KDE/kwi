@@ -4,6 +4,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
+import QtQuick as Quick
 import QtQuick.Controls as Controls
 import QtQuick.Dialogs as Dialogs
 import QtQuick.Layouts
@@ -22,7 +23,7 @@ Controls.Dialog {
     property var originalScheme
     property bool creatingCopy: false
     property color foregroundColor: "white"
-    property var boldForegroundColor
+    property color boldForegroundColor
     property color backgroundColor: "black"
     property var ansi: []
     property var faintColors: ({})
@@ -68,44 +69,56 @@ Controls.Dialog {
         }
     }
 
-    component FaintColorControl: RowLayout {
-        id: faintEntry
+    component OptionalColorControl: RowLayout {
+        id: optionalEntry
 
-        required property string group
+        required property string colorId
         required property string colorName
         required property color normalColor
-        readonly property bool inherited: root.faintColors[group] == null
+        required property color customColor
+        readonly property bool inherited: !customColor.valid
+
+        signal accepted(color color)
 
         Layout.maximumWidth: implicitWidth
         spacing: Kirigami.Units.smallSpacing
 
         PaletteColorButton {
-            objectName: "schemeFaint" + faintEntry.group + "Button"
+            objectName: "scheme" + optionalEntry.colorId + "Button"
             Layout.preferredWidth: colorForm.colorColumnWidth
-            color: root.faintColor(faintEntry.group, faintEntry.normalColor)
-            dialogTitle: faintEntry.colorName
-            usesNormalColor: faintEntry.inherited
+            color: optionalEntry.inherited ? optionalEntry.normalColor : optionalEntry.customColor
+            dialogTitle: optionalEntry.colorName
+            usesNormalColor: optionalEntry.inherited
             Accessible.name: dialogTitle
             Controls.ToolTip.text: KI18n.i18nc("@info:tooltip", "Uses the normal color")
             Controls.ToolTip.visible: hovered && usesNormalColor
             Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-            onAccepted: color => root.setFaintColor(faintEntry.group, color)
+            onAccepted: color => optionalEntry.accepted(color)
         }
 
         Controls.ToolButton {
-            objectName: "schemeResetFaint" + faintEntry.group + "Button"
-            text: KI18n.i18nc("@action:button %1 is a color name", "Use normal color for %1", faintEntry.colorName)
+            objectName: "schemeReset" + optionalEntry.colorId + "Button"
+            text: KI18n.i18nc("@action:button %1 is a color name", "Use normal color for %1", optionalEntry.colorName)
             icon.name: "edit-undo"
             display: Controls.AbstractButton.IconOnly
-            enabled: !faintEntry.inherited
+            enabled: !optionalEntry.inherited
             Controls.ToolTip.text: text
             Controls.ToolTip.visible: hovered
             Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
 
             onActiveFocusChanged: if (activeFocus) root.revealControl(this)
-            onClicked: root.setFaintColor(faintEntry.group, null)
+            onClicked: optionalEntry.accepted(new Quick.color())
         }
+    }
+
+    component FaintColorControl: OptionalColorControl {
+        required property string group
+
+        colorId: "Faint" + group
+        customColor: root.faintColors[group] ?? new Quick.color()
+
+        onAccepted: color => root.setFaintColor(group, color.valid ? color : null)
     }
 
     component AnsiColorRow: RowLayout {
@@ -282,6 +295,16 @@ Controls.Dialog {
                         elide: Text.ElideRight
                     }
 
+                    Controls.Label {
+                        objectName: "schemePreviewBold"
+                        Layout.fillWidth: true
+                        text: KI18n.i18nc("@info color scheme preview", "Bold text")
+                        color: root.boldForegroundColor.valid ? root.boldForegroundColor : root.foregroundColor
+                        font.family: root.appSettings.fontFamily
+                        font.bold: true
+                        elide: Text.ElideRight
+                    }
+
                     GridLayout {
                         Layout.fillWidth: true
                         columns: 8
@@ -336,6 +359,16 @@ Controls.Dialog {
                     Accessible.name: KI18n.i18nc("@label:color", "Text")
 
                     onAccepted: color => root.foregroundColor = color
+                }
+
+                OptionalColorControl {
+                    Kirigami.FormData.label: KI18n.i18nc("@label:color", "Bold text:")
+                    colorId: "BoldForeground"
+                    colorName: KI18n.i18nc("@label:color", "Bold Text")
+                    normalColor: root.foregroundColor
+                    customColor: root.boldForegroundColor
+
+                    onAccepted: color => root.boldForegroundColor = color
                 }
 
                 FaintColorControl {

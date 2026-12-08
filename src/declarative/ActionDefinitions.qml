@@ -22,7 +22,7 @@ AC.ActionCollectionManager {
         AC.ActionData { name: "auto_hide_tab_bar"; text: KI18n.i18nc("@action", "Hide Tab Bar for Single Tabs"); icon.name: "tab"; defaultShortcut: "Ctrl+Shift+M" }
         AC.ActionData { name: "fullscreen"; text: KI18n.i18nc("@action", "Full Screen"); icon.name: "view-fullscreen"; defaultShortcut: "Ctrl+Shift+F11" }
         AC.ActionData { name: "new_tab"; text: KI18n.i18nc("@action", "New Tab"); icon.name: "tab-new"; defaultShortcut: "Ctrl+Shift+T" }
-        AC.ActionData { name: "close_tab"; text: KI18n.i18nc("@action", "Close Tab"); icon.name: "tab-close"; defaultShortcut: "Ctrl+Shift+W" }
+        AC.ActionData { name: "close_tab"; text: KI18n.i18nc("@action", "Close Tab"); icon.name: "tab-close" }
         AC.ActionData { name: "rename_tab"; text: KI18n.i18nc("@action", "Rename Tab…"); icon.name: "edit-rename"; defaultShortcut: "Ctrl+Alt+S" }
         AC.ActionData { name: "next_tab"; text: KI18n.i18nc("@action", "Next Tab"); icon.name: "go-next"; defaultShortcut: "Shift+Right"; defaultAlternateShortcut: "Ctrl+PgDown" }
         AC.ActionData { name: "previous_tab"; text: KI18n.i18nc("@action", "Previous Tab"); icon.name: "go-previous"; defaultShortcut: "Shift+Left"; defaultAlternateShortcut: "Ctrl+PgUp" }
@@ -41,6 +41,29 @@ AC.ActionCollectionManager {
         AC.ActionData { name: "tab_7"; text: KI18n.i18nc("@action", "Switch to Tab %1", 7); icon.name: "tab"; defaultShortcut: "Alt+7" }
         AC.ActionData { name: "tab_8"; text: KI18n.i18nc("@action", "Switch to Tab %1", 8); icon.name: "tab"; defaultShortcut: "Alt+8" }
         AC.ActionData { name: "tab_9"; text: KI18n.i18nc("@action", "Switch to Tab %1", 9); icon.name: "tab"; defaultShortcut: "Alt+9" }
+    }
+
+    AC.ActionCollection {
+        name: "org.kde.kwi.panes"
+        text: KI18n.i18nc("@title:group", "Panes")
+
+        AC.ActionData { name: "split_right"; text: KI18n.i18nc("@action", "Split Right"); icon.name: "view-split-left-right"; defaultShortcut: "Ctrl+(" }
+        AC.ActionData { name: "split_below"; text: KI18n.i18nc("@action", "Split Below"); icon.name: "view-split-top-bottom"; defaultShortcut: "Ctrl+)" }
+        AC.ActionData { name: "close_pane"; text: KI18n.i18nc("@action", "Close Pane"); icon.name: "tab-close-other"; defaultShortcut: "Ctrl+Shift+W" }
+        AC.ActionData { name: "maximize_pane"; text: KI18n.i18nc("@action", "Maximize Pane"); icon.name: "view-fullscreen"; defaultShortcut: "Ctrl+Shift+E" }
+        AC.ActionData { name: "equalize_panes"; text: KI18n.i18nc("@action", "Equalize Panes"); icon.name: "view-grid"; defaultShortcut: "Ctrl+Shift+\\" }
+        AC.ActionData { name: "detach_pane"; text: KI18n.i18nc("@action", "Detach Pane"); icon.name: "window-new"; defaultShortcut: "Ctrl+Shift+H" }
+        AC.ActionData { name: "pane_to_tab"; text: KI18n.i18nc("@action", "Move Pane to New Tab"); icon.name: "tab-new" }
+        AC.ActionData { name: "next_pane"; text: KI18n.i18nc("@action", "Next Pane"); icon.name: "go-next"; defaultShortcut: "Ctrl+F11" }
+        AC.ActionData { name: "previous_pane"; text: KI18n.i18nc("@action", "Previous Pane"); icon.name: "go-previous" }
+        AC.ActionData { name: "focus_pane_left"; text: KI18n.i18nc("@action", "Focus Pane Left"); icon.name: "go-previous"; defaultShortcut: "Ctrl+Shift+Left" }
+        AC.ActionData { name: "focus_pane_right"; text: KI18n.i18nc("@action", "Focus Pane Right"); icon.name: "go-next"; defaultShortcut: "Ctrl+Shift+Right" }
+        AC.ActionData { name: "focus_pane_up"; text: KI18n.i18nc("@action", "Focus Pane Up"); icon.name: "go-up"; defaultShortcut: "Ctrl+Shift+Up" }
+        AC.ActionData { name: "focus_pane_down"; text: KI18n.i18nc("@action", "Focus Pane Down"); icon.name: "go-down"; defaultShortcut: "Ctrl+Shift+Down" }
+        AC.ActionData { name: "resize_pane_left"; text: KI18n.i18nc("@action", "Move Divider Left"); icon.name: "go-previous" }
+        AC.ActionData { name: "resize_pane_right"; text: KI18n.i18nc("@action", "Move Divider Right"); icon.name: "go-next" }
+        AC.ActionData { name: "resize_pane_up"; text: KI18n.i18nc("@action", "Move Divider Up"); icon.name: "go-up" }
+        AC.ActionData { name: "resize_pane_down"; text: KI18n.i18nc("@action", "Move Divider Down"); icon.name: "go-down" }
     }
 
     AC.ActionCollection {

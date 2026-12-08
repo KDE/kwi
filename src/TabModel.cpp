@@ -299,6 +299,20 @@ bool TabModel::splitPane(Qt::Edge edge)
     return launchPane(currentSession(), edge);
 }
 
+void TabModel::movePaneToTab(TerminalSession *session)
+{
+    auto *tab = tabForSession(session);
+
+    if (!tab || tab->paneCount() < 2) {
+        return;
+    }
+
+    const int index{indexOfTab(tab) + 1};
+    auto *newTab = new TerminalTab{nullptr};
+    newTab->insertPane(takePane(session), nullptr, Qt::RightEdge);
+    adoptTab(newTab, index);
+}
+
 void TabModel::newWindow()
 {
     const auto *current = currentSession();
@@ -662,8 +676,9 @@ void TabModel::removeSession(TerminalSession *session)
 
     unwatchSession(session);
     auto *pane = tab->takePane(session);
+    pane->setParent(this);
     session->setParent(this);
-    delete pane;
+    pane->deleteLater();
     closeProcesses({session});
 }
 

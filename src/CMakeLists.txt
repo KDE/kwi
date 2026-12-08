@@ -52,6 +52,12 @@ if(BUILD_APP)
     list(APPEND kwi_qml_files
         declarative/ActionDefinitions.qml
         declarative/Main.qml
+        declarative/TerminalWorkspace.qml
+        declarative/PaneContent.qml
+        declarative/PaneTree.qml
+        declarative/PaneHeader.qml
+        declarative/PaneActions.qml
+        declarative/SessionProgress.qml
         declarative/TabCloseButton.qml
         declarative/TerminalTabButton.qml
         declarative/TerminalTabs.qml
@@ -85,7 +91,7 @@ qt_add_qml_module(kwi-ui
     OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/qml/org/kde/kwi"
     CLASS_NAME KwiTerminalPlugin
     QML_FILES ${kwi_qml_files}
-    DEPENDENCIES org.kde.kwi.terminal
+    DEPENDENCIES TARGET kwi-terminal
     SOURCES ${kwi_ui_sources}
 )
 qt_generate_foreign_qml_types(kwi-core kwi-ui)

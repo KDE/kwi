@@ -3,6 +3,7 @@
 
 #include "WindowManager.h"
 #include "DesktopIntegration.h"
+#include "PaneNode.h"
 #include "RunningCommandCheck.h"
 #include "Session.h"
 #include "TabModel.h"
@@ -30,6 +31,7 @@
 #include <QMetaObject>
 #include <QQmlApplicationEngine>
 #include <QQmlComponent>
+#include <QQuickItem>
 #include <QQuickWindow>
 #include <QScreen>
 #include <QSize>
@@ -37,6 +39,7 @@
 #include <QTimer>
 #include <QUuid>
 #include <QVariant>
+#include <QtAlgorithms>
 #include <QtMath>
 #include <algorithm>
 #include <utility>
@@ -117,11 +120,49 @@ WindowManager::~WindowManager()
     while (!m_windows.isEmpty()) {
         delete m_windows.takeLast();
     }
+
+    qDeleteAll(m_paneContents);
+    m_paneContents.clear();
 }
 
 int WindowManager::count() const
 {
     return m_windows.size();
+}
+
+QQuickItem *WindowManager::paneContent(PaneNode *pane)
+{
+    if (!pane || !pane->session()) {
+        return nullptr;
+    }
+
+    if (auto *content = m_paneContents.value(pane)) {
+        return content;
+    }
+
+    QQmlComponent component{m_engine.get()};
+    component.loadFromModule(QStringLiteral("org.kde.kwi"), QStringLiteral("PaneContent"));
+    auto *object = component.createWithInitialProperties({
+        {QStringLiteral("pane"), QVariant::fromValue(pane)},
+        {QStringLiteral("session"), QVariant::fromValue(pane->session())},
+    });
+    auto *content = qobject_cast<QQuickItem *>(object);
+
+    if (!content) {
+        qWarning() << component.errors();
+        delete object;
+
+        return nullptr;
+    }
+
+    content->QObject::setParent(this);
+    m_paneContents.insert(pane, content);
+    connect(pane, &QObject::destroyed, this, [this, pane] {
+        // Remove bindings before the leaf destroys its session.
+        delete m_paneContents.take(pane);
+    });
+
+    return content;
 }
 
 TabModel *WindowManager::sessions(const QQuickWindow *window) const
@@ -290,7 +331,7 @@ WindowManager::WindowContext *WindowManager::createWindow()
         {QStringLiteral("terminalPalettes"), QVariant::fromValue(m_palettes)},
         {QStringLiteral("sessionModel"), QVariant::fromValue(context->sessions)},
         {QStringLiteral("desktopIntegration"), QVariant::fromValue(context->desktop)},
-        {QStringLiteral("tabDragController"), QVariant::fromValue(this)},
+        {QStringLiteral("windowManager"), QVariant::fromValue(this)},
     });
 
     context->window = qobject_cast<QQuickWindow *>(root);
@@ -638,5 +679,37 @@ void WindowManager::detach(WindowContext *source, TerminalTab *tab)
     destination->sessions->adoptTab(source->sessions->takeTab(index));
     initializeWindow(destination);
     activate(destination);
+    QMetaObject::invokeMethod(destination->window, "focusTerminal", Qt::QueuedConnection);
+}
+
+void WindowManager::detachPane(TabModel *source, TerminalSession *session)
+{
+    auto *sourceContext = contextForSessions(source);
+    auto *tab = sourceContext ? source->tabForSession(session) : nullptr;
+
+    if (!tab) {
+        return;
+    }
+
+    if (tab->paneCount() == 1) {
+        if (source->count() > 1) {
+            detach(sourceContext, tab);
+        }
+
+        return;
+    }
+
+    auto *destination = createWindow();
+
+    if (!destination) {
+        return;
+    }
+
+    auto *newTab = new TerminalTab{nullptr};
+    newTab->insertPane(source->takePane(session), nullptr, Qt::RightEdge);
+    destination->sessions->adoptTab(newTab);
+    initializeWindow(destination);
+    activate(destination);
+    QMetaObject::invokeMethod(destination->window, "focusTerminal", Qt::QueuedConnection);
 }
 }

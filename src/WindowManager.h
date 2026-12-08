@@ -5,6 +5,7 @@
 
 #include "settings/LaunchSettings.h"
 
+#include <QHash>
 #include <QList>
 #include <QObject>
 #include <QPointer>
@@ -14,10 +15,14 @@
 #include <memory>
 
 class QQuickWindow;
+class QQuickItem;
 class QQmlApplicationEngine;
 
 Q_MOC_INCLUDE("TabModel.h")
 Q_MOC_INCLUDE("TerminalTab.h")
+Q_MOC_INCLUDE("TerminalSession.h")
+Q_MOC_INCLUDE("PaneNode.h")
+Q_MOC_INCLUDE(<QQuickItem>)
 
 namespace Kwi
 {
@@ -27,6 +32,7 @@ class TerminalPaletteModel;
 class TabModel;
 class TerminalSession;
 class TerminalTab;
+class PaneNode;
 
 struct LaunchOptions {
     LaunchRequest launch;
@@ -51,6 +57,8 @@ public:
     QQuickWindow *launch(const LaunchOptions &options);
     [[nodiscard]] int count() const;
     [[nodiscard]] TabModel *sessions(const QQuickWindow *window) const;
+    [[nodiscard]] Q_INVOKABLE QQuickItem *paneContent(Kwi::PaneNode *pane);
+    Q_INVOKABLE void detachPane(Kwi::TabModel *source, Kwi::TerminalSession *session);
 
     [[nodiscard]] TerminalTab *draggedTab() const;
     [[nodiscard]] Q_INVOKABLE QString beginTabDrag(Kwi::TabModel *source, Kwi::TerminalTab *tab);
@@ -81,6 +89,7 @@ private:
     TerminalPresets *m_presets;
     TerminalPaletteModel *m_palettes;
     std::unique_ptr<QQmlApplicationEngine> m_engine;
+    QHash<PaneNode *, QQuickItem *> m_paneContents{};
     QList<WindowContext *> m_windows{};
     QPointer<QQuickWindow> m_activeWindow{};
     QVariantMap m_lastProgress{};

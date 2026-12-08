@@ -7,11 +7,9 @@
 import QtQuick
 import QtQuick.Controls as Controls
 import QtQuick.Layouts
-import QtQuick.Templates as T
 import org.kde.ki18n
 import org.kde.kirigami as Kirigami
 import org.kde.kwi
-import org.kde.kwi.terminal as Terminal
 
 Controls.TabButton {
     id: control
@@ -19,30 +17,14 @@ Controls.TabButton {
     required property int index
     required property TerminalTab tab
     readonly property TerminalSession session: tab.currentSession
+    readonly property string statusIcon: tab.attention ? "notifications" : session.iconName
     property real outerPadding: 0
     property bool showStatusIcons: true
     property bool draggable: false
     property bool dragging: false
     readonly property bool dragGestureActive: tabDrag.active
     readonly property string monitoringDescription: session.monitorActivity && session.monitorSilence ? KI18n.i18nc("@info:tooltip", "Monitoring activity and silence") : session.monitorActivity ? KI18n.i18nc("@info:tooltip", "Monitoring activity") : session.monitorSilence ? KI18n.i18nc("@info:tooltip", "Monitoring silence") : ""
-    readonly property bool hasProgress: !session.finished && session.progressState !== Terminal.Session.None
-    readonly property string progressDescription: {
-        if (!hasProgress)
-            return "";
-
-        switch (session.progressState) {
-        case Terminal.Session.Normal:
-            return session.progressPercent >= 0 ? KI18n.i18nc("@info:tooltip", "Progress: %1%", session.progressPercent) : KI18n.i18nc("@info:tooltip", "In progress");
-        case Terminal.Session.Error:
-            return session.progressPercent >= 0 ? KI18n.i18nc("@info:tooltip", "Error: %1%", session.progressPercent) : KI18n.i18nc("@info:tooltip", "Error");
-        case Terminal.Session.Indeterminate:
-            return KI18n.i18nc("@info:tooltip", "In progress");
-        case Terminal.Session.Paused:
-            return session.progressPercent >= 0 ? KI18n.i18nc("@info:tooltip", "Paused: %1%", session.progressPercent) : KI18n.i18nc("@info:tooltip", "Paused");
-        default:
-            return "";
-        }
-    }
+    readonly property alias progressDescription: progress.description
 
     signal closeRequested
     signal contextRequested
@@ -94,10 +76,10 @@ Controls.TabButton {
 
             Kirigami.Icon {
                 objectName: "terminalTabIcon" + control.index
-                visible: control.showStatusIcons && control.session.iconName.length > 0
+                visible: control.showStatusIcons && control.statusIcon.length > 0
                 Layout.preferredWidth: Kirigami.Units.iconSizes.small
                 Layout.preferredHeight: Kirigami.Units.iconSizes.small
-                source: control.session.iconName
+                source: control.statusIcon
                 Kirigami.Theme.textColor: titleLabel.color
             }
 
@@ -150,7 +132,7 @@ Controls.TabButton {
         }
     }
 
-    T.ProgressBar {
+    SessionProgress {
         id: progress
 
         readonly property real frameMargin: 2
@@ -162,43 +144,8 @@ Controls.TabButton {
         anchors.leftMargin: control.leftPadding
         anchors.rightMargin: control.rightPadding
         height: Kirigami.Units.smallSpacing
-        visible: control.hasProgress
-        from: 0
-        to: 100
-        value: Math.max(0, control.session.progressPercent)
-        indeterminate: control.hasProgress && (control.session.progressState === Terminal.Session.Indeterminate || (control.session.progressPercent < 0 && control.session.progressState !== Terminal.Session.Paused))
+        session: control.session
         Accessible.name: control.tab.title
-        Accessible.description: control.progressDescription
-        palette.highlight: control.session.progressState === Terminal.Session.Error ? control.Kirigami.Theme.negativeTextColor : control.session.progressState === Terminal.Session.Paused ? control.Kirigami.Theme.neutralTextColor : control.Kirigami.Theme.highlightColor
-
-        background: Rectangle {
-            color: progress.palette.highlight
-            opacity: 0.3
-        }
-
-        contentItem: Item {
-            id: progressContent
-
-            clip: progress.indeterminate
-            scale: progress.mirrored ? -1 : 1
-
-            Rectangle {
-                property real phase: 0
-
-                x: progress.indeterminate ? (progressContent.width + width) * phase - width : 0
-                width: progressContent.width * (progress.indeterminate ? 0.25 : progress.position)
-                height: progressContent.height
-                color: progress.palette.highlight
-
-                NumberAnimation on phase {
-                    from: 0
-                    to: 1
-                    duration: 1200
-                    loops: Animation.Infinite
-                    running: progress.visible && progress.indeterminate
-                }
-            }
-        }
     }
 
     DragHandler {

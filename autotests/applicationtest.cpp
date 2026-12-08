@@ -337,8 +337,8 @@ void ApplicationTest::scrollBarVisibility()
     auto *window = fixture.windows.launch(fixture.shell());
     QVERIFY(window);
     QVERIFY(QTest::qWaitForWindowExposed(window));
-    auto *view = window->findChild<TerminalView *>();
-    auto *bar = window->findChild<QQuickItem *>(QStringLiteral("terminalScrollBar"));
+    auto *view = window->property("terminal").value<TerminalView *>();
+    auto *bar = findItem(window->contentItem(), u"terminalScrollBar");
     QVERIFY(view && view->session() && bar);
     QTRY_VERIFY(bar->isVisible() && bar->width() > 0);
     const qreal barWidth = bar->width();

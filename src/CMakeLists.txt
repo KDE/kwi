@@ -14,7 +14,7 @@ add_library(kwi-core STATIC
     settings/TerminalPaletteModel.cpp
 )
 kconfig_add_kcfg_files(kwi-core GENERATE_MOC settings/TerminalPreferences.kcfgc)
-install(FILES settings/TerminalPreferences.kcfg DESTINATION ${KDE_INSTALL_KCFGDIR})
+install(FILES settings/kwi.kcfg DESTINATION ${KDE_INSTALL_KCFGDIR})
 target_include_directories(kwi-core PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}" "${CMAKE_CURRENT_BINARY_DIR}")
 target_link_libraries(kwi-core
     PUBLIC Qt6::Core Qt6::Gui Qt6::QmlIntegration KF6::ConfigCore KF6::ConfigGui

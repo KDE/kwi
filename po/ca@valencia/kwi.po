@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:15+0000\n"
+"POT-Creation-Date: 2026-12-09 01:11+0000\n"
 "PO-Revision-Date: 2026-11-23 10:59+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -978,103 +978,103 @@ msgctxt "@option:check"
 msgid "Require Ctrl when clicking links"
 msgstr "Requerix «Ctrl» quan es clique damunt dels enllaços"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Black"
 msgstr "Negre"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Red"
 msgstr "Roig"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Green"
 msgstr "Verd"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Yellow"
 msgstr "Groc"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Blue"
 msgstr "Blau"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Magenta"
 msgstr "Magenta"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Cyan"
 msgstr "Cian"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "White"
 msgstr "Blanc"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Black"
 msgstr "Blanc brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Red"
 msgstr "Roig brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Green"
 msgstr "Verd brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Yellow"
 msgstr "Groc brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Blue"
 msgstr "Blau brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Magenta"
 msgstr "Magenta brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Cyan"
 msgstr "Cian brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright White"
 msgstr "Blanc brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Bright Black"
@@ -1082,7 +1082,7 @@ msgctxt "@label:color"
 msgid "Faint Black"
 msgstr "Blanc brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Bright Red"
@@ -1090,7 +1090,7 @@ msgctxt "@label:color"
 msgid "Faint Red"
 msgstr "Roig brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Bright Green"
@@ -1098,7 +1098,7 @@ msgctxt "@label:color"
 msgid "Faint Green"
 msgstr "Verd brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Bright Yellow"
@@ -1106,7 +1106,7 @@ msgctxt "@label:color"
 msgid "Faint Yellow"
 msgstr "Groc brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Bright Blue"
@@ -1114,7 +1114,7 @@ msgctxt "@label:color"
 msgid "Faint Blue"
 msgstr "Blau brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Bright Magenta"
@@ -1122,7 +1122,7 @@ msgctxt "@label:color"
 msgid "Faint Magenta"
 msgstr "Magenta brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Bright Cyan"
@@ -1130,7 +1130,7 @@ msgctxt "@label:color"
 msgid "Faint Cyan"
 msgstr "Cian brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Bright White"
@@ -1138,7 +1138,7 @@ msgctxt "@label:color"
 msgid "Faint White"
 msgstr "Blanc brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:42
+#: src/declarative/settings/ColorSchemeEditor.qml:43
 #, fuzzy, kde-format
 #| msgctxt "@info:accessibility"
 #| msgid "Current color: %1. Opens a color chooser."
@@ -1146,31 +1146,31 @@ msgctxt "@info:accessibility"
 msgid "Uses the normal color, %1. Opens a color chooser."
 msgstr "Color actual: %1. Obri un selector de color."
 
-#: src/declarative/settings/ColorSchemeEditor.qml:43
+#: src/declarative/settings/ColorSchemeEditor.qml:44
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Current color: %1. Opens a color chooser."
 msgstr "Color actual: %1. Obri un selector de color."
 
-#: src/declarative/settings/ColorSchemeEditor.qml:89
+#: src/declarative/settings/ColorSchemeEditor.qml:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uses the normal color"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:98
+#: src/declarative/settings/ColorSchemeEditor.qml:102
 #, kde-format
 msgctxt "@action:button %1 is a color name"
 msgid "Use normal color for %1"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:117
+#: src/declarative/settings/ColorSchemeEditor.qml:130
 #, kde-format
 msgctxt "@label:color"
 msgid "%1:"
 msgstr "%1:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:221
+#: src/declarative/settings/ColorSchemeEditor.qml:234
 #: src/declarative/settings/PresetsSettings.qml:101
 #: src/declarative/settings/PresetsSettings.qml:440
 #, kde-format
@@ -1178,98 +1178,118 @@ msgctxt "@action:button"
 msgid "Save"
 msgstr "Guarda"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:229
+#: src/declarative/settings/ColorSchemeEditor.qml:242
 #, kde-format
 msgctxt "@title:window"
 msgid "Duplicate Color Scheme"
 msgstr "Duplicació d'esquema de colors"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:229
+#: src/declarative/settings/ColorSchemeEditor.qml:242
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Color Scheme"
 msgstr "Editeu l'esquema de colors"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:257
+#: src/declarative/settings/ColorSchemeEditor.qml:270
 #, kde-format
 msgctxt "@title:group"
 msgid "Preview"
 msgstr "Vista prèvia"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:268
+#: src/declarative/settings/ColorSchemeEditor.qml:281
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Color scheme preview"
 msgstr "Vista prèvia de l'esquema de colors"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:279
+#: src/declarative/settings/ColorSchemeEditor.qml:292
 #, kde-format
 msgctxt "@info color scheme preview. Keep the shell command syntax intact."
 msgid "user@host:~/Documents $ echo \"Hello, world\""
 msgstr "usuari@amfitrió:~/Documents $ echo \"Hola, món\""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:297
+#: src/declarative/settings/ColorSchemeEditor.qml:301
+#, kde-format
+msgctxt "@info color scheme preview"
+msgid "Bold text"
+msgstr ""
+
+#: src/declarative/settings/ColorSchemeEditor.qml:320
 #, kde-format
 msgctxt "@info short color sample"
 msgid "Aa"
 msgstr "Aa"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:322
+#: src/declarative/settings/ColorSchemeEditor.qml:345
 #: src/declarative/settings/PresetsSettings.qml:230
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Nom:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:332
+#: src/declarative/settings/ColorSchemeEditor.qml:355
 #, kde-format
 msgctxt "@label:color"
 msgid "Text:"
 msgstr "Text:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:335
+#: src/declarative/settings/ColorSchemeEditor.qml:358
 #, kde-format
 msgctxt "@title:window"
 msgid "Text Color"
 msgstr "Color del text"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:336
+#: src/declarative/settings/ColorSchemeEditor.qml:359
 #, kde-format
 msgctxt "@label:color"
 msgid "Text"
 msgstr "Text"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:342
+#: src/declarative/settings/ColorSchemeEditor.qml:365
+#, kde-format
+msgctxt "@label:color"
+msgid "Bold text:"
+msgstr ""
+
+#: src/declarative/settings/ColorSchemeEditor.qml:367
+#, fuzzy, kde-format
+#| msgctxt "@label:color"
+#| msgid "Text"
+msgctxt "@label:color"
+msgid "Bold Text"
+msgstr "Text"
+
+#: src/declarative/settings/ColorSchemeEditor.qml:375
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint text:"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:344
+#: src/declarative/settings/ColorSchemeEditor.qml:377
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Text"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:350
+#: src/declarative/settings/ColorSchemeEditor.qml:383
 #, kde-format
 msgctxt "@label:color"
 msgid "Background:"
 msgstr "Fons:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:353
+#: src/declarative/settings/ColorSchemeEditor.qml:386
 #, kde-format
 msgctxt "@title:window"
 msgid "Background Color"
 msgstr "Color del fons"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:354
+#: src/declarative/settings/ColorSchemeEditor.qml:387
 #, kde-format
 msgctxt "@label:color"
 msgid "Background"
 msgstr "Fons"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:360
+#: src/declarative/settings/ColorSchemeEditor.qml:393
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Background:"
@@ -1277,7 +1297,7 @@ msgctxt "@label:color"
 msgid "Faint background:"
 msgstr "Fons:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:362
+#: src/declarative/settings/ColorSchemeEditor.qml:395
 #, fuzzy, kde-format
 #| msgctxt "@label:color"
 #| msgid "Background"
@@ -1285,25 +1305,25 @@ msgctxt "@label:color"
 msgid "Faint Background"
 msgstr "Fons"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:367
+#: src/declarative/settings/ColorSchemeEditor.qml:400
 #, kde-format
 msgctxt "@title:group"
 msgid "Terminal Colors"
 msgstr "Colors del terminal"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:381
+#: src/declarative/settings/ColorSchemeEditor.qml:414
 #, kde-format
 msgctxt "@label:column"
 msgid "Normal"
 msgstr "Normal"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:389
+#: src/declarative/settings/ColorSchemeEditor.qml:422
 #, kde-format
 msgctxt "@label:column"
 msgid "Bright"
 msgstr "Brillant"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:397
+#: src/declarative/settings/ColorSchemeEditor.qml:430
 #, kde-format
 msgctxt "@label:column"
 msgid "Faint"
@@ -1778,74 +1798,74 @@ msgctxt "@action:button"
 msgid "Close Find Bar"
 msgstr "Tanca la barra de busca"
 
-#: src/declarative/TerminalTabButton.qml:25
+#: src/declarative/TerminalTabButton.qml:26
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity and silence"
 msgstr "Vigila l'activitat i el silenci"
 
-#: src/declarative/TerminalTabButton.qml:25
+#: src/declarative/TerminalTabButton.qml:26
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity"
 msgstr "Vigila l'activitat"
 
-#: src/declarative/TerminalTabButton.qml:25
+#: src/declarative/TerminalTabButton.qml:26
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring silence"
 msgstr "Vigila el silenci"
 
-#: src/declarative/TerminalTabButton.qml:33
+#: src/declarative/TerminalTabButton.qml:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Progress: %1%"
 msgstr "En curs: %1%"
 
-#: src/declarative/TerminalTabButton.qml:33
-#: src/declarative/TerminalTabButton.qml:37
+#: src/declarative/TerminalTabButton.qml:34
+#: src/declarative/TerminalTabButton.qml:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "In progress"
 msgstr "En curs"
 
-#: src/declarative/TerminalTabButton.qml:35
+#: src/declarative/TerminalTabButton.qml:36
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Error: %1%"
 msgstr "S'ha produït un error: %1%"
 
-#: src/declarative/TerminalTabButton.qml:35
+#: src/declarative/TerminalTabButton.qml:36
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Error"
 msgstr "S'ha produït un error"
 
-#: src/declarative/TerminalTabButton.qml:39
+#: src/declarative/TerminalTabButton.qml:40
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Paused: %1%"
 msgstr "En pausa: %1%"
 
-#: src/declarative/TerminalTabButton.qml:39
+#: src/declarative/TerminalTabButton.qml:40
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Paused"
 msgstr "En pausa"
 
-#: src/declarative/TerminalTabButton.qml:67
+#: src/declarative/TerminalTabButton.qml:71
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, needs attention"
 msgstr "%1, necessita atenció"
 
-#: src/declarative/TerminalTabButton.qml:67 src/kpart/Part.cpp:441
+#: src/declarative/TerminalTabButton.qml:71 src/kpart/Part.cpp:441
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, new output"
 msgstr "%1, eixida nova"
 
-#: src/declarative/TerminalTabButton.qml:120
+#: src/declarative/TerminalTabButton.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Close %1"
@@ -1857,7 +1877,7 @@ msgctxt "@action:button"
 msgid "Scroll Tabs Left"
 msgstr "Desplaça les pestanyes a l'esquerra"
 
-#: src/declarative/TerminalTabs.qml:428
+#: src/declarative/TerminalTabs.qml:451
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll Tabs Right"

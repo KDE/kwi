@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:15+0000\n"
-"PO-Revision-Date: 2026-12-07 18:08+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-12-09 01:11+0000\n"
+"PO-Revision-Date: 2026-12-08 17:50+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: schemas.cpp:1
 #, kde-format
@@ -971,181 +971,181 @@ msgctxt "@option:check"
 msgid "Require Ctrl when clicking links"
 msgstr "Vereis Ctrl bij klikken op koppelingen"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Black"
 msgstr "Zwart"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Red"
 msgstr "Rood"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Green"
 msgstr "Groen"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Yellow"
 msgstr "Geel"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Blue"
 msgstr "Blauw"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Magenta"
 msgstr "Magenta"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "Cyan"
 msgstr "Cyaan"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:29
+#: src/declarative/settings/ColorSchemeEditor.qml:30
 #, kde-format
 msgctxt "@label:color"
 msgid "White"
 msgstr "Wit"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Black"
 msgstr "Helder zwart"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Red"
 msgstr "Helderrood"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Green"
 msgstr "Heldergroen"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Yellow"
 msgstr "Helder geel"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Blue"
 msgstr "Helderblauw"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Magenta"
 msgstr "Helder magenta"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Cyan"
 msgstr "Helder cyaan"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:31
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright White"
 msgstr "Helder wit"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Black"
 msgstr "Zwak zwart"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Red"
 msgstr "Zwak rood"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Green"
 msgstr "Zwak groen"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Yellow"
 msgstr "Zwak geel"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Blue"
 msgstr "Zwak blauw"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Magenta"
 msgstr "Zwak magenta"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Cyan"
 msgstr "Zwak cyaan"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint White"
 msgstr "Zwak wit"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:42
+#: src/declarative/settings/ColorSchemeEditor.qml:43
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Uses the normal color, %1. Opens a color chooser."
 msgstr "Gebruikt de normale kleur, %1. Opent een kleurenkiezer."
 
-#: src/declarative/settings/ColorSchemeEditor.qml:43
+#: src/declarative/settings/ColorSchemeEditor.qml:44
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Current color: %1. Opens a color chooser."
 msgstr "Huidige kleur: %1. Opent de kleurenkiezer."
 
-#: src/declarative/settings/ColorSchemeEditor.qml:89
+#: src/declarative/settings/ColorSchemeEditor.qml:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uses the normal color"
 msgstr "Gebruikt de normale kleur"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:98
+#: src/declarative/settings/ColorSchemeEditor.qml:102
 #, kde-format
 msgctxt "@action:button %1 is a color name"
 msgid "Use normal color for %1"
 msgstr "Normale kleur voor %1 gebruiken"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:117
+#: src/declarative/settings/ColorSchemeEditor.qml:130
 #, kde-format
 msgctxt "@label:color"
 msgid "%1:"
 msgstr "%1:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:221
+#: src/declarative/settings/ColorSchemeEditor.qml:234
 #: src/declarative/settings/PresetsSettings.qml:101
 #: src/declarative/settings/PresetsSettings.qml:440
 #, kde-format
@@ -1153,128 +1153,152 @@ msgctxt "@action:button"
 msgid "Save"
 msgstr "Opslaan"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:229
+#: src/declarative/settings/ColorSchemeEditor.qml:242
 #, kde-format
 msgctxt "@title:window"
 msgid "Duplicate Color Scheme"
 msgstr "Kleurenschema dupliceren"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:229
+#: src/declarative/settings/ColorSchemeEditor.qml:242
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Color Scheme"
 msgstr "Kleurenschema bewerken"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:257
+#: src/declarative/settings/ColorSchemeEditor.qml:270
 #, kde-format
 msgctxt "@title:group"
 msgid "Preview"
 msgstr "Voorbeeld"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:268
+#: src/declarative/settings/ColorSchemeEditor.qml:281
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Color scheme preview"
 msgstr "Kleurenschemavoorbeeld"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:279
+#: src/declarative/settings/ColorSchemeEditor.qml:292
 #, kde-format
 msgctxt "@info color scheme preview. Keep the shell command syntax intact."
 msgid "user@host:~/Documents $ echo \"Hello, world\""
 msgstr "gebruiker@host:~/Documenten $ echo \"Hello, world\""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:297
+#: src/declarative/settings/ColorSchemeEditor.qml:301
+#, fuzzy, kde-format
+#| msgctxt "@label:listbox"
+#| msgid "Bold text:"
+msgctxt "@info color scheme preview"
+msgid "Bold text"
+msgstr "Vette tekst:"
+
+#: src/declarative/settings/ColorSchemeEditor.qml:320
 #, kde-format
 msgctxt "@info short color sample"
 msgid "Aa"
 msgstr "Aa"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:322
+#: src/declarative/settings/ColorSchemeEditor.qml:345
 #: src/declarative/settings/PresetsSettings.qml:230
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Naam:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:332
+#: src/declarative/settings/ColorSchemeEditor.qml:355
 #, kde-format
 msgctxt "@label:color"
 msgid "Text:"
 msgstr "Tekst:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:335
+#: src/declarative/settings/ColorSchemeEditor.qml:358
 #, kde-format
 msgctxt "@title:window"
 msgid "Text Color"
 msgstr "Tekstkleur"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:336
+#: src/declarative/settings/ColorSchemeEditor.qml:359
 #, kde-format
 msgctxt "@label:color"
 msgid "Text"
 msgstr "Tekst"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:342
+#: src/declarative/settings/ColorSchemeEditor.qml:365
+#, fuzzy, kde-format
+#| msgctxt "@label:listbox"
+#| msgid "Bold text:"
+msgctxt "@label:color"
+msgid "Bold text:"
+msgstr "Vette tekst:"
+
+#: src/declarative/settings/ColorSchemeEditor.qml:367
+#, fuzzy, kde-format
+#| msgctxt "@label:listbox"
+#| msgid "Bold text:"
+msgctxt "@label:color"
+msgid "Bold Text"
+msgstr "Vette tekst:"
+
+#: src/declarative/settings/ColorSchemeEditor.qml:375
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint text:"
 msgstr "Zwakke tekst:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:344
+#: src/declarative/settings/ColorSchemeEditor.qml:377
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Text"
 msgstr "Zwakke tekst"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:350
+#: src/declarative/settings/ColorSchemeEditor.qml:383
 #, kde-format
 msgctxt "@label:color"
 msgid "Background:"
 msgstr "Achtergrond:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:353
+#: src/declarative/settings/ColorSchemeEditor.qml:386
 #, kde-format
 msgctxt "@title:window"
 msgid "Background Color"
 msgstr "Achtergrondkleur"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:354
+#: src/declarative/settings/ColorSchemeEditor.qml:387
 #, kde-format
 msgctxt "@label:color"
 msgid "Background"
 msgstr "Achtergrond"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:360
+#: src/declarative/settings/ColorSchemeEditor.qml:393
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint background:"
 msgstr "Zwakke achtergrond:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:362
+#: src/declarative/settings/ColorSchemeEditor.qml:395
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Background"
 msgstr "Zwakke achtergrond"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:367
+#: src/declarative/settings/ColorSchemeEditor.qml:400
 #, kde-format
 msgctxt "@title:group"
 msgid "Terminal Colors"
 msgstr "Terminalkleuren"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:381
+#: src/declarative/settings/ColorSchemeEditor.qml:414
 #, kde-format
 msgctxt "@label:column"
 msgid "Normal"
 msgstr "Normaal"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:389
+#: src/declarative/settings/ColorSchemeEditor.qml:422
 #, kde-format
 msgctxt "@label:column"
 msgid "Bright"
 msgstr "Helder"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:397
+#: src/declarative/settings/ColorSchemeEditor.qml:430
 #, kde-format
 msgctxt "@label:column"
 msgid "Faint"
@@ -1748,74 +1772,74 @@ msgctxt "@action:button"
 msgid "Close Find Bar"
 msgstr "Zoekbalk sluiten"
 
-#: src/declarative/TerminalTabButton.qml:25
+#: src/declarative/TerminalTabButton.qml:26
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity and silence"
 msgstr "Activiteit en stilte worden gemonitord"
 
-#: src/declarative/TerminalTabButton.qml:25
+#: src/declarative/TerminalTabButton.qml:26
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity"
 msgstr "Activiteit worden gemonitord"
 
-#: src/declarative/TerminalTabButton.qml:25
+#: src/declarative/TerminalTabButton.qml:26
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring silence"
 msgstr "Stilte worden gemonitord"
 
-#: src/declarative/TerminalTabButton.qml:33
+#: src/declarative/TerminalTabButton.qml:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Progress: %1%"
 msgstr "Voortgang: %1%"
 
-#: src/declarative/TerminalTabButton.qml:33
-#: src/declarative/TerminalTabButton.qml:37
+#: src/declarative/TerminalTabButton.qml:34
+#: src/declarative/TerminalTabButton.qml:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "In progress"
 msgstr "In uitvoering"
 
-#: src/declarative/TerminalTabButton.qml:35
+#: src/declarative/TerminalTabButton.qml:36
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Error: %1%"
 msgstr "Fout: %1%"
 
-#: src/declarative/TerminalTabButton.qml:35
+#: src/declarative/TerminalTabButton.qml:36
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Error"
 msgstr "Fout"
 
-#: src/declarative/TerminalTabButton.qml:39
+#: src/declarative/TerminalTabButton.qml:40
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Paused: %1%"
 msgstr "Gepauzeerd: %1%"
 
-#: src/declarative/TerminalTabButton.qml:39
+#: src/declarative/TerminalTabButton.qml:40
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Paused"
 msgstr "Gepauzeerd"
 
-#: src/declarative/TerminalTabButton.qml:67
+#: src/declarative/TerminalTabButton.qml:71
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, needs attention"
 msgstr "%1, heeft aandacht nodig"
 
-#: src/declarative/TerminalTabButton.qml:67 src/kpart/Part.cpp:441
+#: src/declarative/TerminalTabButton.qml:71 src/kpart/Part.cpp:441
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, new output"
 msgstr "%1, nieuwe uitvoer"
 
-#: src/declarative/TerminalTabButton.qml:120
+#: src/declarative/TerminalTabButton.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Close %1"
@@ -1827,7 +1851,7 @@ msgctxt "@action:button"
 msgid "Scroll Tabs Left"
 msgstr "Tabbladen naar links schuiven"
 
-#: src/declarative/TerminalTabs.qml:428
+#: src/declarative/TerminalTabs.qml:451
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll Tabs Right"
@@ -2053,7 +2077,7 @@ msgstr "© 2026 medewerkers aan Kwi"
 #: src/main.cpp:90
 #, kde-format
 msgid "Ghostty"
-msgstr ""
+msgstr "Ghostty"
 
 #: src/main.cpp:91
 #, kde-format
@@ -2070,7 +2094,7 @@ msgstr "freekdekruijf@kde.nl"
 #: src/main.cpp:100
 #, kde-format
 msgid "Start in this directory."
-msgstr ""
+msgstr "Begin in deze map."
 
 #: src/main.cpp:100
 #, kde-format
@@ -2081,7 +2105,7 @@ msgstr "map"
 #: src/main.cpp:101
 #, kde-format
 msgid "Start with this terminal preset."
-msgstr ""
+msgstr "Begin met deze terminalvoorinstelling."
 
 #: src/main.cpp:101
 #, kde-format
@@ -2092,22 +2116,22 @@ msgstr "naam"
 #: src/main.cpp:102
 #, kde-format
 msgid "Keep the terminal open after its command exits."
-msgstr ""
+msgstr "Houd de terminal open nadat het commando erin is beëindigd."
 
 #: src/main.cpp:103
 #, kde-format
 msgid "Open a tab in the most recently active window."
-msgstr ""
+msgstr "Open een tabblad in het venster dat het laatst actief was."
 
 #: src/main.cpp:104
 #, kde-format
 msgid "Open the window in full screen."
-msgstr ""
+msgstr "Open het venster in volledig scherm."
 
 #: src/main.cpp:106
 #, kde-format
 msgid "Set the initial tab title."
-msgstr ""
+msgstr "Stel de initiële tabblad-titel in."
 
 #: src/main.cpp:106
 #, kde-format
@@ -2118,7 +2142,7 @@ msgstr "titel"
 #: src/main.cpp:107
 #, kde-format
 msgid "Run the specified program."
-msgstr ""
+msgstr "Voer het opgegeven programma uit."
 
 #: src/main.cpp:108
 #, kde-format
@@ -2129,18 +2153,18 @@ msgstr "programma"
 #: src/main.cpp:109
 #, kde-format
 msgid "Optional program and its arguments."
-msgstr ""
+msgstr "Optioneel programma en zijn argumenten."
 
 #: src/main.cpp:110
 #, kde-format
 msgctxt "@info:shell command-line syntax"
 msgid "[program [arguments…]]"
-msgstr ""
+msgstr "[programma [argumenten…]]"
 
 #: src/settings/LaunchSettings.cpp:53
 #, kde-format
 msgid "Too many environment variables."
-msgstr ""
+msgstr "Te veel omgevingsvariabelen."
 
 #: src/settings/LaunchSettings.cpp:63
 #, kde-format
@@ -2164,59 +2188,62 @@ msgstr ""
 #: src/settings/LaunchSettings.cpp:86
 #, kde-format
 msgid "The command is too long or contains a null character."
-msgstr ""
+msgstr "De opdracht is te lang of bevat een null-teken."
 
 #: src/settings/LaunchSettings.cpp:94
 #, kde-format
 msgid "Only a custom working directory can contain a path."
-msgstr ""
+msgstr "Alleen een aangepaste werkmap kan een pad bevatten."
 
 #: src/settings/LaunchSettings.cpp:100
 #, kde-format
 msgid "Choose an absolute path for the working directory."
-msgstr ""
+msgstr "Kies een absoluut pad voor de werkmap."
 
 #: src/settings/LaunchSettings.cpp:105
 #, kde-format
 msgid "Choose how the working directory is determined."
-msgstr ""
+msgstr "Kies hoe de werkmap wordt bepaald."
 
 #: src/settings/PresetEditor.cpp:146
 #, kde-format
 msgid ""
 "Use letters, numbers and underscores. The name must not start with a number."
 msgstr ""
+"Gebruik letters, cijfers en underscores. De naam mag niet met een cijfer "
+"beginnen."
 
 #: src/settings/PresetEditor.cpp:150
 #, kde-format
 msgid "Enter the value on a single line."
-msgstr ""
+msgstr "Voer de waarde op één regel in."
 
 #: src/settings/PresetEditor.cpp:156
 #, kde-format
 msgid "This variable is no longer available."
-msgstr ""
+msgstr "Deze variabele is niet langer beschikbaar."
 
 #: src/settings/PresetEditor.cpp:163
 #, kde-format
 msgid "A variable with this name already exists."
-msgstr ""
+msgstr "Er bestaat al een variabele met deze naam."
 
 #: src/settings/PresetEditor.cpp:243
 #, kde-format
 msgid "Save or discard the current preset changes first."
 msgstr ""
+"Sla de huidige wijzigingen in de voorinstelling eerst op of verwerp ze."
 
 #: src/settings/PresetEditor.cpp:247 src/settings/TerminalPresets.cpp:143
 #, kde-format
 msgid "The terminal preset is not available."
-msgstr ""
+msgstr "De terminalvoorinstelling is niet beschikbaar."
 
 #: src/settings/PresetEditor.cpp:273 src/settings/PresetEditor.cpp:282
 #, kde-format
 msgctxt "@item terminal preset"
 msgid "System Shell"
-msgstr ""
+msgstr "Systeem-shell"
 
 #: src/settings/PresetEditor.cpp:274
 #, kde-format
@@ -2242,17 +2269,21 @@ msgstr ""
 #: src/settings/PresetEditor.cpp:321 src/settings/TerminalPresets.cpp:352
 #, kde-format
 msgid "A terminal preset named %1 already exists."
-msgstr ""
+msgstr "Er bestaat al een terminalvoorinstelling met de naam %1."
 
 #: src/settings/PresetEditor.cpp:338
 #, kde-format
 msgid "The preset was saved, but could not be made the default: %1"
 msgstr ""
+"De voorinstelling is opgeslagen, maar kon niet als standaard worden "
+"ingesteld: %1"
 
 #: src/settings/PresetEditor.cpp:349 src/settings/TerminalPresets.cpp:321
 #, kde-format
 msgid "Only user-owned terminal presets can be removed."
 msgstr ""
+"Alleen door de gebruiker zelf aangemaakte terminalvoorinstellingen kunnen "
+"worden verwijderd."
 
 #: src/settings/TerminalPaletteModel.cpp:108
 #, kde-format
@@ -2264,38 +2295,40 @@ msgstr "Systeem"
 #, kde-format
 msgctxt "@info"
 msgid "Choose a local Konsole color scheme file."
-msgstr ""
+msgstr "Kies een lokaal kleurenschemabestand voor Konsole."
 
 #: src/settings/TerminalPaletteModel.cpp:176
 #, kde-format
 msgctxt "@info"
 msgid "The color scheme could not be read or is too large."
-msgstr ""
+msgstr "Het kleurenschema kon niet worden gelezen of is te groot."
 
 #: src/settings/TerminalPaletteModel.cpp:184
 #, kde-format
 msgctxt "@info"
 msgid "This file does not contain a valid terminal color scheme."
-msgstr ""
+msgstr "Dit bestand bevat geen geldig kleurenschema voor de terminal."
 
 #: src/settings/TerminalPaletteModel.cpp:196
 #: src/settings/TerminalPaletteModel.cpp:370
 #, kde-format
 msgctxt "@info"
 msgid "The color scheme directory could not be created."
-msgstr ""
+msgstr "De map voor kleurenschema's kon niet worden aangemaakt."
 
 #: src/settings/TerminalPaletteModel.cpp:206
 #, kde-format
 msgctxt "@info"
 msgid "The imported color scheme could not be saved."
-msgstr ""
+msgstr "Het geïmporteerde kleurenschema kon niet worden opgeslagen."
 
 #: src/settings/TerminalPaletteModel.cpp:224
 #, kde-format
 msgctxt "@info"
 msgid "Only color schemes imported or created in Kwi can be removed."
 msgstr ""
+"Alleen kleurenschema's die in Kwi zijn geïmporteerd of aangemaakt, kunnen "
+"worden verwijderd."
 
 #: src/settings/TerminalPaletteModel.cpp:296
 #, kde-format
@@ -2313,19 +2346,21 @@ msgstr "%1 (gewijzigd)"
 #, kde-format
 msgctxt "@info"
 msgid "Choose opaque text, background, and terminal colors."
-msgstr ""
+msgstr "Kies dekkende kleuren voor tekst, achtergrond en terminal."
 
 #: src/settings/TerminalPaletteModel.cpp:364
 #, kde-format
 msgctxt "@info"
 msgid "This color scheme cannot be overwritten. Create a new copy instead."
 msgstr ""
+"Dit kleurenschema kan niet worden overschreven. Maak in plaats daarvan een "
+"nieuwe kopie aan."
 
 #: src/settings/TerminalPaletteModel.cpp:415
 #, kde-format
 msgctxt "@info"
 msgid "The color scheme could not be saved."
-msgstr ""
+msgstr "Het kleurenschema kon niet worden opgeslagen."
 
 #: src/settings/TerminalPaletteModel.cpp:433
 #, kde-format
@@ -2333,64 +2368,73 @@ msgctxt "@info"
 msgid ""
 "Enter a color scheme name of 1 to 80 characters without control characters."
 msgstr ""
+"Voer een naam voor het kleurenschema in, bestaande uit 1 tot 80 tekens, "
+"zonder stuurtekens."
 
 #: src/settings/TerminalPaletteModel.cpp:444
 #, kde-format
 msgctxt "@info"
 msgid "A color scheme with this name already exists. Choose another name."
-msgstr ""
+msgstr "Er bestaat al een kleurenschema met deze naam. Kies een andere naam."
 
 #: src/settings/TerminalPresets.cpp:147
 #, kde-format
 msgid "The default terminal preset is managed by the system."
 msgstr ""
+"De standaard voorinstelling voor de terminal wordt door het systeem beheerd."
 
 #: src/settings/TerminalPresets.cpp:153
 #, kde-format
 msgid "The default terminal preset could not be saved."
 msgstr ""
+"De standaard voorinstelling voor de terminal kon niet worden opgeslagen."
 
 #: src/settings/TerminalPresets.cpp:182
 #, kde-format
 msgctxt "@item:inlistbox terminal preset"
 msgid "System Shell"
-msgstr ""
+msgstr "System Shell"
 
 #. i18n: System Shell is the reserved storage identifier and must remain untranslated.
 #: src/settings/TerminalPresets.cpp:260
 #, kde-format
 msgid "Choose a preset name of 1–80 characters other than System Shell."
 msgstr ""
+"Kies een naam voor de voorinstelling van 1–80 tekens, anders dan System "
+"Shell."
 
 #: src/settings/TerminalPresets.cpp:266
 #, kde-format
 msgid "Make a copy to customize an installed terminal preset."
 msgstr ""
+"Maak een kopie om een ​​geïnstalleerde terminalvoorinstelling aan te passen."
 
 #: src/settings/TerminalPresets.cpp:276
 #, kde-format
 msgid "The terminal preset directory could not be created."
-msgstr ""
+msgstr "De map voor terminalvoorinstellingen kon niet worden aangemaakt."
 
 #: src/settings/TerminalPresets.cpp:283 src/settings/TerminalPresets.cpp:307
 #, kde-format
 msgid "The terminal preset could not be saved."
-msgstr ""
+msgstr "De terminalvoorinstelling kon niet worden opgeslagen."
 
 #: src/settings/TerminalPresets.cpp:297
 #, kde-format
 msgid "Choose a unique name for a user-owned terminal preset."
 msgstr ""
+"Kies een unieke naam voor een door de gebruiker gedefinieerde "
+"terminalvoorinstelling."
 
 #: src/settings/TerminalPresets.cpp:342
 #, kde-format
 msgid "Choose a local Kwi terminal preset."
-msgstr ""
+msgstr "Kies een lokale Kwi-terminalvoorinstelling."
 
 #: src/settings/TerminalPresets.cpp:348
 #, kde-format
 msgid "This file is not a valid Kwi launch preset."
-msgstr ""
+msgstr "Dit bestand is geen geldige Kwi-opstartvoorinstelling."
 
 #: src/settings/TerminalSettings.cpp:165
 #, kde-format
@@ -2402,12 +2446,12 @@ msgstr "Shell"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Kwi Terminal"
-msgstr ""
+msgstr "Kwi Terminal configureren"
 
 #: src/ui/SettingsDialog.cpp:152
 #, kde-format
 msgid "Save changes before closing?"
-msgstr ""
+msgstr "Wijzigingen opslaan voor het sluiten?"
 
 #: src/ui/SettingsDialog.cpp:153
 #, kde-format
@@ -2434,12 +2478,12 @@ msgstr "Naar '%1' zoeken met"
 #: src/WindowManager.cpp:332
 #, kde-format
 msgid "Could not initialize terminal graphics: %1"
-msgstr ""
+msgstr "Kon de terminalgrafiek niet initialiseren: %1"
 
 #: src/WindowManager.cpp:555
 #, kde-format
 msgid "The terminal preset %1 is not available."
-msgstr ""
+msgstr "De terminalvoorinstellingw %1 is niet beschikbaar."
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Color scheme:"

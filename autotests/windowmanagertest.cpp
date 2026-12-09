@@ -576,10 +576,12 @@ void WindowManagerTest::splitLaunchOptions()
         QStringLiteral("Split task"),
         {.command = {QStringLiteral("/bin/false")}, .environment = {QStringLiteral("KWI_SESSION_ID=preset-value"), QStringLiteral("KWI_SPLIT_RECIPE=named")}}));
     const LaunchOptions options{
-        .launch = {.command = QStringList{QStringLiteral("/bin/sh"),
-                                          QStringLiteral("-c"),
-                                          QStringLiteral(
-                                              "printf 'ID=%s\\nDIRECTORY=%s\\nPRESET=%s\\nEND\\n' \"$KWI_SESSION_ID\" \"$PWD\" \"$KWI_SPLIT_RECIPE\"; exit 9")},
+        .launch = {.command =
+                       QStringList{
+                           QStringLiteral("/bin/sh"),
+                           QStringLiteral("-c"),
+                           QStringLiteral(
+                               "printf 'ID=%s\\nDIRECTORY=%s\\nPRESET=%s\\nEND\\n' \"$KWI_SESSION_ID\" \"$PWD\" \"$KWI_SPLIT_RECIPE\"; read -r ack; exit 9")},
                    .directory = directory.path()},
         .presetName = explicitPreset ? QStringLiteral("Split task") : QString{},
         .splitEdge = Qt::RightEdge,
@@ -588,6 +590,9 @@ void WindowManagerTest::splitLaunchOptions()
     QCOMPARE(fixture.manager.launch(options), window);
     auto *created = model->currentSession();
     QVERIFY(created != target);
+    // Receive the output before the child revokes its FreeBSD controlling TTY.
+    QTRY_VERIFY(created->historyText().contains(QStringLiteral("\nEND")));
+    QVERIFY(created->sendInput(QStringLiteral("\n")));
     QTRY_COMPARE(created->state(), Session::State::Exited);
     QCOMPARE(created->exitCode(), 9);
     QVERIFY(created->holdOpen());

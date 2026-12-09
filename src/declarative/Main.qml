@@ -976,6 +976,9 @@ Kirigami.ApplicationWindow {
                 id: terminalToolBar
 
                 objectName: "terminalToolBar"
+                // Keep the shared edge with the terminal on whole physical pixels.
+                height: Math.floor(implicitHeight * tabFrame.dpr) / tabFrame.dpr
+                clip: true
                 visible: root.tabBarVisible
                 anchors.left: parent.left
                 anchors.right: parent.right
@@ -1327,6 +1330,8 @@ Kirigami.ApplicationWindow {
             ColumnLayout {
                 id: terminalMessages
 
+                height: Math.floor(implicitHeight * tabFrame.dpr) / tabFrame.dpr
+                clip: true
                 anchors.left: parent.left
                 anchors.right: parent.right
                 anchors.top: root.tabBarVisible && root.appSettings.tabBarPosition === AppSettings.Top ? terminalToolBar.bottom : parent.top

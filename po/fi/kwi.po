@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:11+0000\n"
+"POT-Creation-Date: 2026-12-10 01:07+0000\n"
 "PO-Revision-Date: 2026-11-18 12:52+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -166,13 +166,13 @@ msgctxt "@action"
 msgid "Last Used Tabs (Reverse)"
 msgstr "Viimeksi käytetyt välilehdet (käänteinen)"
 
-#: src/declarative/ActionDefinitions.qml:31 src/kpart/Part.cpp:1021
+#: src/declarative/ActionDefinitions.qml:31 src/kpart/Part.cpp:1024
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr "Siirrä välilehteä vasemmalle"
 
-#: src/declarative/ActionDefinitions.qml:32 src/kpart/Part.cpp:1026
+#: src/declarative/ActionDefinitions.qml:32 src/kpart/Part.cpp:1029
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Right"
@@ -207,136 +207,259 @@ msgstr "Vaihda välilehteen %1"
 #: src/declarative/ActionDefinitions.qml:48
 #, kde-format
 msgctxt "@title:group"
+msgid "Panes"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:50
+#, fuzzy, kde-format
+#| msgid "Solarized Light"
+msgctxt "@action"
+msgid "Split Right"
+msgstr "Vaalea solarisoitu"
+
+#: src/declarative/ActionDefinitions.qml:51
+#, kde-format
+msgctxt "@action"
+msgid "Split Below"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:52
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Close Tab"
+msgctxt "@action"
+msgid "Close Pane"
+msgstr "Sulje välilehti"
+
+#: src/declarative/ActionDefinitions.qml:53
+#, kde-format
+msgctxt "@action"
+msgid "Maximize Pane"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:54
+#, kde-format
+msgctxt "@action"
+msgid "Equalize Panes"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:55
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Detach Tab"
+msgctxt "@action"
+msgid "Detach Pane"
+msgstr "Irrota välilehti"
+
+#: src/declarative/ActionDefinitions.qml:56
+#, kde-format
+msgctxt "@action"
+msgid "Move Pane to New Tab"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:57
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Next Tab"
+msgctxt "@action"
+msgid "Next Pane"
+msgstr "Seuraava välilehti"
+
+#: src/declarative/ActionDefinitions.qml:58
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Previous Tab"
+msgctxt "@action"
+msgid "Previous Pane"
+msgstr "Edellinen välilehti"
+
+#: src/declarative/ActionDefinitions.qml:59
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Left"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:60
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Right"
+msgctxt "@action"
+msgid "Focus Pane Right"
+msgstr "Siirrä välilehteä oikealle"
+
+#: src/declarative/ActionDefinitions.qml:61
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Up"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:62
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Down"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:63
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Left"
+msgctxt "@action"
+msgid "Move Divider Left"
+msgstr "Siirrä välilehteä vasemmalle"
+
+#: src/declarative/ActionDefinitions.qml:64
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Right"
+msgctxt "@action"
+msgid "Move Divider Right"
+msgstr "Siirrä välilehteä oikealle"
+
+#: src/declarative/ActionDefinitions.qml:65
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Up"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:66
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Down"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:71
+#, kde-format
+msgctxt "@title:group"
 msgid "Terminal"
 msgstr "Pääte"
 
-#: src/declarative/ActionDefinitions.qml:50
+#: src/declarative/ActionDefinitions.qml:73
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "Kopioi"
 
-#: src/declarative/ActionDefinitions.qml:51
+#: src/declarative/ActionDefinitions.qml:74
 #, kde-format
 msgctxt "@action"
 msgid "Paste"
 msgstr "Liitä"
 
-#: src/declarative/ActionDefinitions.qml:52
+#: src/declarative/ActionDefinitions.qml:75
 #, kde-format
 msgctxt "@action"
 msgid "Paste Selection"
 msgstr "Liitä valinta"
 
-#: src/declarative/ActionDefinitions.qml:53
+#: src/declarative/ActionDefinitions.qml:76
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "Valitse kaikki"
 
-#: src/declarative/ActionDefinitions.qml:54
+#: src/declarative/ActionDefinitions.qml:77
 #, kde-format
 msgctxt "@action"
 msgid "Keyboard Selection Mode"
 msgstr "Näppäimistön valintatapa"
 
-#: src/declarative/ActionDefinitions.qml:55 src/kpart/Part.cpp:832
+#: src/declarative/ActionDefinitions.qml:78 src/kpart/Part.cpp:835
 #, kde-format
 msgctxt "@action"
 msgid "Save Output As…"
 msgstr "Tallenna tuloste nimellä…"
 
-#: src/declarative/ActionDefinitions.qml:56
+#: src/declarative/ActionDefinitions.qml:79
 #, kde-format
 msgctxt "@action"
 msgid "Clear Scrollback"
 msgstr "Tyhjennä rivihistoria"
 
-#: src/declarative/ActionDefinitions.qml:57 src/kpart/Part.cpp:841
+#: src/declarative/ActionDefinitions.qml:80 src/kpart/Part.cpp:844
 #, kde-format
 msgctxt "@action"
 msgid "Reset Terminal"
 msgstr "Tyhjennä pääte"
 
-#: src/declarative/ActionDefinitions.qml:58
+#: src/declarative/ActionDefinitions.qml:81
 #, kde-format
 msgctxt "@action"
 msgid "Find…"
 msgstr "Etsi…"
 
-#: src/declarative/ActionDefinitions.qml:63
+#: src/declarative/ActionDefinitions.qml:86
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "Palauta lähennys"
 
-#: src/declarative/ActionDefinitions.qml:64 src/kpart/Part.cpp:784
+#: src/declarative/ActionDefinitions.qml:87 src/kpart/Part.cpp:787
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Line"
 msgstr "Vieritä rivi ylös"
 
-#: src/declarative/ActionDefinitions.qml:65 src/kpart/Part.cpp:790
+#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Line"
 msgstr "Vieritä rivi alas"
 
-#: src/declarative/ActionDefinitions.qml:66 src/kpart/Part.cpp:796
+#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:799
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Page"
 msgstr "Vieritä sivu ylös"
 
-#: src/declarative/ActionDefinitions.qml:67 src/kpart/Part.cpp:802
+#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:805
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Page"
 msgstr "Vieritä sivu alas"
 
-#: src/declarative/ActionDefinitions.qml:68
+#: src/declarative/ActionDefinitions.qml:91
 #, kde-format
 msgctxt "@action"
 msgid "Previous Prompt"
 msgstr "Edellinen kehote"
 
-#: src/declarative/ActionDefinitions.qml:69
+#: src/declarative/ActionDefinitions.qml:92
 #, kde-format
 msgctxt "@action"
 msgid "Next Prompt"
 msgstr "Seuraava kehote"
 
-#: src/declarative/ActionDefinitions.qml:70 src/kpart/Part.cpp:756
+#: src/declarative/ActionDefinitions.qml:93 src/kpart/Part.cpp:759
 #, kde-format
 msgctxt "@action"
 msgid "Copy Last Command Output"
 msgstr "Kopioi viimeisimmän komennon tuloste"
 
-#: src/declarative/ActionDefinitions.qml:71 src/kpart/Part.cpp:865
+#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:868
 #, kde-format
 msgctxt "@action"
 msgid "Open Current Directory"
 msgstr "Avaa nykyinen kansio"
 
-#: src/declarative/ActionDefinitions.qml:72
+#: src/declarative/ActionDefinitions.qml:95
 #, kde-format
 msgctxt "@action"
 msgid "Open Link…"
 msgstr "Avaa linkki…"
 
-#: src/declarative/ActionDefinitions.qml:73 src/kpart/Part.cpp:869
+#: src/declarative/ActionDefinitions.qml:96 src/kpart/Part.cpp:872
 #, kde-format
 msgctxt "@action"
 msgid "Read-Only Terminal"
 msgstr "Vain luku -pääte"
 
-#: src/declarative/ActionDefinitions.qml:74
+#: src/declarative/ActionDefinitions.qml:97
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Activity"
 msgstr "Tarkkaile aktiivisuutta"
 
-#: src/declarative/ActionDefinitions.qml:75
+#: src/declarative/ActionDefinitions.qml:98
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Silence"
@@ -348,226 +471,242 @@ msgctxt "@action:inmenu"
 msgid "Configure Web Shortcuts…"
 msgstr "Verkkopikavalintojen asetukset…"
 
-#: src/declarative/Main.qml:66
+#: src/declarative/Main.qml:68
 #, kde-format
 msgctxt "@info"
 msgid "The terminal preset is no longer available."
 msgstr "Pääte-esiasetus ei ole enää käytettävissä."
 
-#: src/declarative/Main.qml:73 src/declarative/Main.qml:790
+#: src/declarative/Main.qml:75 src/declarative/Main.qml:808
 #, kde-format
 msgctxt "@title:menu"
 msgid "New Tab with Preset"
 msgstr "Uusi välilehti esiasetuksella"
 
-#: src/declarative/Main.qml:96 src/declarative/Main.qml:812
+#: src/declarative/Main.qml:98 src/declarative/Main.qml:830
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage Presets…"
 msgstr "Hallinnoi esiasetuksia…"
 
-#: src/declarative/Main.qml:552 src/kpart/Part.cpp:758
+#: src/declarative/Main.qml:570 src/kpart/Part.cpp:761
 #, kde-format
 msgctxt "@info"
 msgid "No command output is marked by the shell in retained history."
 msgstr ""
 "Säästetystä historiasta ei löydy komentotulkin merkitsemää komentotulostetta."
 
-#: src/declarative/Main.qml:782
+#: src/declarative/Main.qml:800
 #, kde-format
 msgctxt "@title:menu"
 msgid "File"
 msgstr "Tiedosto"
 
-#: src/declarative/Main.qml:826 src/declarative/Main.qml:1186
+#: src/declarative/Main.qml:845 src/declarative/Main.qml:1244
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
 msgstr "Muokkaa"
 
-#: src/declarative/Main.qml:831 src/declarative/Main.qml:1276
+#: src/declarative/Main.qml:850 src/declarative/Main.qml:1334
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
 msgstr "Näkymä"
 
-#: src/declarative/Main.qml:834 src/declarative/Main.qml:1144
+#: src/declarative/Main.qml:853 src/declarative/Main.qml:1188
 #, kde-format
 msgctxt "@title:menu"
 msgid "Tabs"
 msgstr "Välilehdet"
 
-#: src/declarative/Main.qml:839 src/declarative/Main.qml:1228
+#: src/declarative/Main.qml:858 src/declarative/Main.qml:1286
 #, kde-format
 msgctxt "@title:menu"
 msgid "Output"
 msgstr "Tuloste"
 
-#: src/declarative/Main.qml:852
+#: src/declarative/Main.qml:871 src/declarative/Main.qml:1230
+#, kde-format
+msgctxt "@title:menu"
+msgid "Panes"
+msgstr ""
+
+#: src/declarative/Main.qml:885
 #, kde-format
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Asetukset"
 
-#: src/declarative/Main.qml:859
+#: src/declarative/Main.qml:892
 #, kde-format
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "Ohje"
 
-#: src/declarative/Main.qml:902 src/ui/SettingsDialog.cpp:61
+#: src/declarative/Main.qml:933 src/ui/SettingsDialog.cpp:61
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
 msgstr "Ulkoasu"
 
-#: src/declarative/Main.qml:910 src/ui/SettingsDialog.cpp:67
+#: src/declarative/Main.qml:941 src/ui/SettingsDialog.cpp:67
 #, kde-format
 msgctxt "@title"
 msgid "Behavior"
 msgstr "Toiminta"
 
-#: src/declarative/Main.qml:918 src/declarative/Main.qml:970
+#: src/declarative/Main.qml:949 src/declarative/Main.qml:1009
 #: src/ui/SettingsDialog.cpp:70
 #, kde-format
 msgctxt "@title"
 msgid "Terminal"
 msgstr "Pääte"
 
-#: src/declarative/Main.qml:926 src/ui/SettingsDialog.cpp:72
+#: src/declarative/Main.qml:957 src/ui/SettingsDialog.cpp:72
 #, kde-format
 msgctxt "@title"
 msgid "Presets"
 msgstr "Esiasetukset"
 
-#: src/declarative/Main.qml:934
+#: src/declarative/Main.qml:965
 #, kde-format
 msgctxt "@title"
 msgid "Keyboard"
 msgstr "Näppäimistö"
 
-#: src/declarative/Main.qml:1050
+#: src/declarative/Main.qml:1092
 #, kde-format
 msgctxt "@action:button"
 msgid "New Tab with Preset"
 msgstr "Uusi välilehti esiasetuksella"
 
-#: src/declarative/Main.qml:1112
+#: src/declarative/Main.qml:1154
 #, kde-format
 msgctxt "@action:button"
 msgid "Application Menu"
 msgstr "Sovellusvalikko"
 
-#: src/declarative/Main.qml:1360
-#, kde-format
-msgctxt "@info"
-msgid "Process exited with status %1."
-msgstr "Prosessi päättyi tilaan %1."
-
-#: src/declarative/Main.qml:1360
-#, kde-format
-msgctxt "@info"
-msgid "Process finished."
-msgstr "Prosessi valmistui."
-
-#: src/declarative/Main.qml:1419 src/kpart/Part.cpp:1049
+#: src/declarative/Main.qml:1491 src/kpart/Part.cpp:1052
 #, kde-format
 msgctxt "@action"
 msgid "Open Link"
 msgstr "Avaa linkki"
 
-#: src/declarative/Main.qml:1427 src/kpart/Part.cpp:1053
+#: src/declarative/Main.qml:1499 src/kpart/Part.cpp:1056
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link"
 msgstr "Kopioi linkki"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Quit Kwi?"
 msgstr "Lopetetaanko Kwi?"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Suljetaanko kaikki päätteet?"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@title:window"
+msgid "Close Tab?"
+msgstr "Sulje välilehti"
+
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Terminal?"
 msgstr "Suljetaanko pääte?"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Quit Kwi"
 msgstr "Lopeta Kwi"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Sulje kaikki päätteet"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@action:button"
+msgid "Close Tab"
+msgstr "Sulje välilehti"
+
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Terminal"
 msgstr "Sulje pääte"
 
-#: src/declarative/Main.qml:1527 src/declarative/Main.qml:1607
-#: src/kpart/Part.cpp:341 src/kpart/Part.cpp:1128
+#: src/declarative/Main.qml:1599 src/declarative/Main.qml:1677
+#: src/kpart/Part.cpp:342 src/kpart/Part.cpp:1131
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "Älä kysy uudelleen"
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will stop commands in all windows."
 msgstr "Jos lopetetaan, kaikkien ikkunoiden komennot pysäytetään."
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Closing this window will stop its running commands."
 msgstr "Jos ikkuna suljetaan, siinä suoritettavat komennot pysäytetään."
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Closing “%1” will stop its running command."
+msgctxt "@info"
+msgid "Closing “%1” will stop its running commands."
+msgstr "Jos ”%1” suljetaan, siinä suoritettava komento pysäytetään."
+
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running command."
 msgstr "Jos ”%1” suljetaan, siinä suoritettava komento pysäytetään."
 
-#: src/declarative/Main.qml:1592
+#: src/declarative/Main.qml:1662
 #, kde-format
 msgctxt "@title:window"
 msgid "Paste Multiple Lines?"
 msgstr "Liitetäänkö useita rivejä?"
 
-#: src/declarative/Main.qml:1599
+#: src/declarative/Main.qml:1669
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste"
 msgstr "Liitä"
 
-#: src/declarative/Main.qml:1621
+#: src/declarative/Main.qml:1691
 #, kde-format
 msgctxt "@info"
 msgid "Pasting this text may run commands."
 msgstr "Tämän tekstin liittäminen voi suorittaa komentoja."
 
-#: src/declarative/Main.qml:1638
+#: src/declarative/Main.qml:1708
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Paste preview"
 msgstr "Liitä esikatselu"
 
-#: src/declarative/Main.qml:1645
+#: src/declarative/Main.qml:1715
 #, kde-format
 msgctxt "@info"
 msgid "Showing the first character."
@@ -575,89 +714,163 @@ msgid_plural "Showing the first %1 characters."
 msgstr[0] "Näytetään ensimmäinen merkki."
 msgstr[1] "Näytetään %1 ensimmäistä merkkiä."
 
-#: src/declarative/Main.qml:1751
+#: src/declarative/Main.qml:1820
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Tab"
 msgstr "Muuta välilehden nimeä"
 
-#: src/declarative/Main.qml:1756
+#: src/declarative/Main.qml:1825
 #, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "Muuta nimeä"
 
-#: src/declarative/Main.qml:1772
+#: src/declarative/Main.qml:1841
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Automatic title"
 msgstr "Automaattinen otsikko"
 
-#: src/declarative/Main.qml:1773
+#: src/declarative/Main.qml:1842
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tab title"
 msgstr "Välilehden otsikko"
 
-#: src/declarative/Main.qml:1780
+#: src/declarative/Main.qml:1849
 #, kde-format
 msgctxt "@info"
 msgid "Leave empty to use the automatic title."
 msgstr "Käytä automaattista otsikkoa jättämällä tyhjäksi."
 
-#: src/declarative/Main.qml:1812
+#: src/declarative/Main.qml:1881
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter links…"
 msgstr "Suodata linkkejä…"
 
-#: src/declarative/Main.qml:1812
+#: src/declarative/Main.qml:1881
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter tabs…"
 msgstr "Suodata välilehtiä…"
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No links in the visible terminal output."
 msgstr "Näkyvässä päätetulosteessa ei ole linkkejä."
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No matching links."
 msgstr "Ei täsmääviä linkkejä."
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No matching tabs."
 msgstr "Ei täsmääviä välilehtiä."
 
-#: src/declarative/Main.qml:1822
+#: src/declarative/Main.qml:1891
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Link"
 msgstr "Kopioi linkki"
 
-#: src/declarative/Main.qml:1871
+#: src/declarative/Main.qml:1940
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Terminal Output"
 msgstr "Tallenna päätteen tuloste"
 
-#: src/declarative/Main.qml:1874
+#: src/declarative/Main.qml:1943
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text files (*.txt)"
 msgstr "Tekstitiedostot (*.txt)"
 
-#: src/declarative/Main.qml:1874
+#: src/declarative/Main.qml:1943
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All files (*)"
 msgstr "Kaikki tiedostot (*)"
+
+#: src/declarative/PaneContent.qml:81
+#, kde-format
+msgctxt "@info"
+msgid "Process exited with status %1."
+msgstr "Prosessi päättyi tilaan %1."
+
+#: src/declarative/PaneContent.qml:81
+#, kde-format
+msgctxt "@info"
+msgid "Process finished."
+msgstr "Prosessi valmistui."
+
+#: src/declarative/PaneHeader.qml:131
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore Panes"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:131
+#, kde-format
+msgctxt "@action:button"
+msgid "Maximize Pane"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:152
+#, kde-format
+msgctxt "@action:button"
+msgid "Pane Options"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:171
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@action:button"
+msgid "Close Pane"
+msgstr "Sulje välilehti"
+
+#: src/declarative/SessionProgress.qml:24
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Progress: %1%"
+msgstr "Edistyminen: %1 %"
+
+#: src/declarative/SessionProgress.qml:24
+#: src/declarative/SessionProgress.qml:28
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "In progress"
+msgstr "Meneillään"
+
+#: src/declarative/SessionProgress.qml:26
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error: %1%"
+msgstr "Virhe: %1 %"
+
+#: src/declarative/SessionProgress.qml:26
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error"
+msgstr "Virhe"
+
+#: src/declarative/SessionProgress.qml:30
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused: %1%"
+msgstr "Keskeytetty: %1 %"
+
+#: src/declarative/SessionProgress.qml:30
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused"
+msgstr "Keskeytetty"
 
 #: src/declarative/settings/AppearanceSettings.qml:24
 #, kde-format
@@ -1729,110 +1942,73 @@ msgctxt "@info:accessibility"
 msgid "Terminal"
 msgstr "Pääte"
 
-#: src/declarative/TerminalSearchBar.qml:70
+#: src/declarative/TerminalSearchBar.qml:74
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Find in terminal…"
 msgstr "Etsi päätteestä…"
 
-#: src/declarative/TerminalSearchBar.qml:71
+#: src/declarative/TerminalSearchBar.qml:75
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Find in terminal"
 msgstr "Etsi päätteestä"
 
-#: src/declarative/TerminalSearchBar.qml:135
+#: src/declarative/TerminalSearchBar.qml:142
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Searching terminal output"
 msgstr "Etsitään päätteen tulosteesta"
 
-#: src/declarative/TerminalSearchBar.qml:152
+#: src/declarative/TerminalSearchBar.qml:159
 #, kde-format
 msgctxt "@action:button"
 msgid "Next Match"
 msgstr "Seuraava osuma"
 
-#: src/declarative/TerminalSearchBar.qml:166
+#: src/declarative/TerminalSearchBar.qml:173
 #, kde-format
 msgctxt "@action:button"
 msgid "Previous Match"
 msgstr "Edellinen osuma"
 
-#: src/declarative/TerminalSearchBar.qml:180
+#: src/declarative/TerminalSearchBar.qml:187
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Find Bar"
 msgstr "Sulje hakurivi"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity and silence"
 msgstr "Tarkkaillaan aktiivisuutta ja hiljaisuutta"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity"
 msgstr "Tarkkaillaan aktiivisuutta"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring silence"
 msgstr "Tarkkaillaan hiljaisuutta"
 
-#: src/declarative/TerminalTabButton.qml:34
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Progress: %1%"
-msgstr "Edistyminen: %1 %"
-
-#: src/declarative/TerminalTabButton.qml:34
-#: src/declarative/TerminalTabButton.qml:38
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "In progress"
-msgstr "Meneillään"
-
-#: src/declarative/TerminalTabButton.qml:36
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Error: %1%"
-msgstr "Virhe: %1 %"
-
-#: src/declarative/TerminalTabButton.qml:36
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Error"
-msgstr "Virhe"
-
-#: src/declarative/TerminalTabButton.qml:40
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Paused: %1%"
-msgstr "Keskeytetty: %1 %"
-
-#: src/declarative/TerminalTabButton.qml:40
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Paused"
-msgstr "Keskeytetty"
-
-#: src/declarative/TerminalTabButton.qml:71
+#: src/declarative/TerminalTabButton.qml:55
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, needs attention"
 msgstr "%1 vaatii huomiota"
 
-#: src/declarative/TerminalTabButton.qml:71 src/kpart/Part.cpp:441
+#: src/declarative/TerminalTabButton.qml:55 src/kpart/Part.cpp:442
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, new output"
 msgstr "%1, uutta tulostetta"
 
-#: src/declarative/TerminalTabButton.qml:133
+#: src/declarative/TerminalTabButton.qml:117
 #, kde-format
 msgctxt "@action:button"
 msgid "Close %1"
@@ -1844,311 +2020,364 @@ msgctxt "@action:button"
 msgid "Scroll Tabs Left"
 msgstr "Vieritä välilehtiä vasemmalle"
 
-#: src/declarative/TerminalTabs.qml:451
+#: src/declarative/TerminalTabs.qml:490
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll Tabs Right"
 msgstr "Vieritä välilehtiä oikealle"
 
-#: src/DesktopIntegration.cpp:77
+#: src/DesktopIntegration.cpp:79
 #, kde-format
 msgid "Terminal Notification"
 msgstr "Pääteilmoitus"
 
-#: src/DesktopIntegration.cpp:81
+#: src/DesktopIntegration.cpp:83
 #, kde-format
 msgid "Terminal Activity"
 msgstr "Päätteen aktiivisuus"
 
-#: src/DesktopIntegration.cpp:81
+#: src/DesktopIntegration.cpp:83
 #, kde-format
 msgid "New output in %1"
 msgstr "Uutta tulostetta päätteessä %1"
 
-#: src/DesktopIntegration.cpp:87
+#: src/DesktopIntegration.cpp:89
 #, kde-format
 msgid "Terminal Silence"
 msgstr "Päätteen hiljaisuus"
 
-#: src/DesktopIntegration.cpp:88
+#: src/DesktopIntegration.cpp:90
 #, kde-format
 msgid "No output in %2 for %1 second"
 msgid_plural "No output in %2 for %1 seconds"
 msgstr[0] "Ei tulostetta päätteessä %2 %1 sekuntiin"
 msgstr[1] "Ei tulostetta päätteessä %2 %1 sekuntiin"
 
-#: src/DesktopIntegration.cpp:174 src/DesktopIntegration.cpp:200
+#: src/DesktopIntegration.cpp:176 src/DesktopIntegration.cpp:202
 #, kde-format
 msgid "This terminal is no longer available."
 msgstr "Tämä pääte ei enää ole käytettävissä."
 
-#: src/DesktopIntegration.cpp:180
+#: src/DesktopIntegration.cpp:182
 #, kde-format
 msgid "Choose a local file to save terminal output."
 msgstr "Valitse paikallinen tiedosto, johon päätteen tuloste tallennetaan."
 
-#: src/DesktopIntegration.cpp:190
+#: src/DesktopIntegration.cpp:192
 #, kde-format
 msgid "Could not save terminal output: %1"
 msgstr "Päätteen tulostetta ei voitu tallentaa: %1"
 
-#: src/DesktopIntegration.cpp:208
+#: src/DesktopIntegration.cpp:210
 #, kde-format
 msgid "The terminal's current folder is no longer available."
 msgstr "Päätteen nykyinen kansio ei enää ole käytettävissä."
 
-#: src/DesktopIntegration.cpp:239
+#: src/DesktopIntegration.cpp:241
 #, kde-format
 msgid "Could not launch the desktop application: %1"
 msgstr "Työpöytäsovellusta ei voitu käynnistää: %1"
 
-#: src/DesktopIntegration.cpp:274
+#: src/DesktopIntegration.cpp:276
 #, kde-format
 msgid "Could not open the link: %1"
 msgstr "Linkkiä ei voitu avata: %1"
 
-#: src/DesktopIntegration.cpp:283
+#: src/DesktopIntegration.cpp:285
 #, kde-format
 msgid "Terminal Bell"
 msgstr "Päätteen äänimerkki"
 
-#: src/DesktopIntegration.cpp:315
+#: src/DesktopIntegration.cpp:317
 #, kde-format
 msgid "Show Terminal"
 msgstr "Näytä pääte"
 
-#: src/kpart/Part.cpp:126 src/kpart/Part.cpp:143
+#: src/kpart/Part.cpp:127 src/kpart/Part.cpp:144
 #, kde-format
 msgid "Kwi Terminal"
 msgstr "Kwi-pääte"
 
-#: src/kpart/Part.cpp:330
+#: src/kpart/Part.cpp:331
 #, kde-format
 msgid "Paste Multiple Lines?"
 msgstr "Liitetäänkö useita rivejä?"
 
-#: src/kpart/Part.cpp:331
+#: src/kpart/Part.cpp:332
 #, kde-format
 msgid "Pasting this text may run commands."
 msgstr "Tämän tekstin liittäminen voi suorittaa komentoja."
 
-#: src/kpart/Part.cpp:340
+#: src/kpart/Part.cpp:341
 #, kde-format
 msgid "Paste"
 msgstr "Liitä"
 
-#: src/kpart/Part.cpp:665
+#: src/kpart/Part.cpp:668
 #, kde-format
 msgid "The supplied terminal descriptor is invalid."
 msgstr "Annettu päätekuvain on virheellinen."
 
-#: src/kpart/Part.cpp:770
+#: src/kpart/Part.cpp:773
 #, kde-format
 msgid "Paste Selection"
 msgstr "Liitä valinta"
 
-#: src/kpart/Part.cpp:835
+#: src/kpart/Part.cpp:838
 #, kde-format
 msgid "Clear Scrollback"
 msgstr "Tyhjennä rivihistoria"
 
-#: src/kpart/Part.cpp:859
+#: src/kpart/Part.cpp:862
 #, kde-format
 msgid "Reset Zoom"
 msgstr "Palauta lähennys"
 
-#: src/kpart/Part.cpp:876
+#: src/kpart/Part.cpp:879
 #, kde-format
 msgid "Monitor for Activity"
 msgstr "Tarkkaile aktiivisuutta"
 
-#: src/kpart/Part.cpp:881
+#: src/kpart/Part.cpp:884
 #, kde-format
 msgid "Monitor for Silence"
 msgstr "Tarkkaile hiljaisuutta"
 
-#: src/kpart/Part.cpp:887
+#: src/kpart/Part.cpp:890
 #, kde-format
 msgid "New Tab"
 msgstr "Uusi välilehti"
 
-#: src/kpart/Part.cpp:891
+#: src/kpart/Part.cpp:894
 #, kde-format
 msgid "Rename Tab…"
 msgstr "Muuta välilehden nimeä…"
 
-#: src/kpart/Part.cpp:895
+#: src/kpart/Part.cpp:898
 #, kde-format
 msgid "Next Tab"
 msgstr "Seuraava välilehti"
 
-#: src/kpart/Part.cpp:903
+#: src/kpart/Part.cpp:906
 #, kde-format
 msgid "Previous Tab"
 msgstr "Edellinen välilehti"
 
-#: src/kpart/Part.cpp:911
+#: src/kpart/Part.cpp:914
 #, kde-format
 msgid "Close Tab"
 msgstr "Sulje välilehti"
 
-#: src/kpart/Part.cpp:915
+#: src/kpart/Part.cpp:918
 #, kde-format
 msgid "Configure Kwi…"
 msgstr "Kwi’n asetukset…"
 
-#: src/kpart/Part.cpp:920
+#: src/kpart/Part.cpp:923
 #, kde-format
 msgid "Manage Presets…"
 msgstr "Hallinnoi esiasetuksia…"
 
-#: src/kpart/Part.cpp:924
+#: src/kpart/Part.cpp:927
 #, kde-format
 msgid "Edit Current Preset…"
 msgstr "Muokkaa nykyistä esiasetusta…"
 
-#: src/kpart/Part.cpp:991
+#: src/kpart/Part.cpp:994
 #, kde-format
 msgid "Rename Tab"
 msgstr "Muuta välilehden nimeä"
 
-#: src/kpart/Part.cpp:992
+#: src/kpart/Part.cpp:995
 #, kde-format
 msgid "Tab name (leave empty to use the automatic title):"
 msgstr "Välilehden nimi (käytä automaattista otsikkoa jättämällä tyhjäksi):"
 
-#: src/kpart/Part.cpp:1098
+#: src/kpart/Part.cpp:1101
 #, kde-format
 msgid "Save Terminal Output"
 msgstr "Tallenna päätteen tuloste"
 
-#: src/kpart/Part.cpp:1103
+#: src/kpart/Part.cpp:1106
 #, kde-format
 msgid "Text Files (*.txt)"
 msgstr "Tekstitiedostot (*.txt)"
 
-#: src/kpart/Part.cpp:1118
+#: src/kpart/Part.cpp:1121
 #, kde-format
 msgid "Close Running Command?"
 msgstr "Suljetaanko käynnissä oleva komento?"
 
-#: src/kpart/Part.cpp:1125
+#: src/kpart/Part.cpp:1128
 #, kde-format
 msgid "Closing “%1” will stop its running command."
 msgstr "Jos ”%1” suljetaan, siinä suoritettava komento pysäytetään."
 
-#: src/kpart/Part.cpp:1126
+#: src/kpart/Part.cpp:1129
 #, kde-format
 msgid "Close Terminal"
 msgstr "Sulje pääte"
 
-#: src/main.cpp:33
+#: src/main.cpp:57
 #, kde-format
 msgid "-e requires a program."
 msgstr "-e vaatii ohjelman."
 
-#: src/main.cpp:37
+#: src/main.cpp:61
 #, kde-format
 msgid "--preset requires a preset name."
 msgstr "--preset vaatii esiasetuksen nimen."
 
-#: src/main.cpp:83
+#: src/main.cpp:68
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--split requires --target."
+msgstr "--preset vaatii esiasetuksen nimen."
+
+#: src/main.cpp:72
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--target requires --split."
+msgstr "--preset vaatii esiasetuksen nimen."
+
+#: src/main.cpp:77
+#, kde-format
+msgid "Unknown split direction: %1."
+msgstr ""
+
+#: src/main.cpp:81
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--target requires a valid session ID."
+msgstr "--preset vaatii esiasetuksen nimen."
+
+#: src/main.cpp:85
+#, kde-format
+msgid ""
+"--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
+msgstr ""
+
+#: src/main.cpp:134
 #, kde-format
 msgid "Kwi"
 msgstr "Kwi"
 
-#: src/main.cpp:85
+#: src/main.cpp:136
 #, kde-format
 msgid "A modern and fast terminal"
 msgstr "Nykyaikainen ja nopea pääte"
 
-#: src/main.cpp:87
+#: src/main.cpp:138
 #, kde-format
 msgid "© 2026 Kwi contributors"
 msgstr "© 2026 Kwi’n avustajat"
 
-#: src/main.cpp:90
+#: src/main.cpp:141
 #, kde-format
 msgid "Ghostty"
 msgstr "Ghostty"
 
-#: src/main.cpp:91
+#: src/main.cpp:142
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Tommi Nieminen"
 
-#: src/main.cpp:91
+#: src/main.cpp:142
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "translator@legisign.org"
 
-#: src/main.cpp:100
+#: src/main.cpp:151
 #, kde-format
 msgid "Start in this directory."
 msgstr "Aloita tässä kansiossa."
 
-#: src/main.cpp:100
+#: src/main.cpp:151
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "directory"
 msgstr "kansio"
 
-#: src/main.cpp:101
+#: src/main.cpp:152
 #, kde-format
 msgid "Start with this terminal preset."
 msgstr "Aloita tällä pääte-esiasetuksella."
 
-#: src/main.cpp:101
+#: src/main.cpp:152
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "name"
 msgstr "nimi"
 
-#: src/main.cpp:102
+#: src/main.cpp:153
 #, kde-format
 msgid "Keep the terminal open after its command exits."
 msgstr "Pidä pääte auki komennon päätyttyä."
 
-#: src/main.cpp:103
+#: src/main.cpp:154
 #, kde-format
 msgid "Open a tab in the most recently active window."
 msgstr "Avaa välilehti viimeksi aktiiviseen ikkunaan."
 
-#: src/main.cpp:104
+#: src/main.cpp:155
 #, kde-format
 msgid "Open the window in full screen."
 msgstr "Avaa ikkuna koko näytölle."
 
-#: src/main.cpp:106
+#: src/main.cpp:157
+#, kde-format
+msgid "Split the target pane (%1)."
+msgstr ""
+
+#: src/main.cpp:158
+#, fuzzy, kde-format
+#| msgctxt "@info:shell command-line argument"
+#| msgid "directory"
+msgctxt "@info:shell command-line argument"
+msgid "direction"
+msgstr "kansio"
+
+#: src/main.cpp:160
+#, kde-format
+msgid "Target the pane identified by %1."
+msgstr ""
+
+#: src/main.cpp:161
+#, kde-format
+msgctxt "@info:shell command-line argument"
+msgid "id"
+msgstr ""
+
+#: src/main.cpp:163
 #, kde-format
 msgid "Set the initial tab title."
 msgstr "Aseta välilehden alustava otsikko."
 
-#: src/main.cpp:106
+#: src/main.cpp:163
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "title"
 msgstr "otsikko"
 
-#: src/main.cpp:107
+#: src/main.cpp:164
 #, kde-format
 msgid "Run the specified program."
 msgstr "Suorita annettu ohjelma"
 
-#: src/main.cpp:108
+#: src/main.cpp:165
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "program"
 msgstr "ohjelma"
 
-#: src/main.cpp:109
+#: src/main.cpp:166
 #, kde-format
 msgid "Optional program and its arguments."
 msgstr "Valinnainen ohjelma parametreineen."
 
-#: src/main.cpp:110
+#: src/main.cpp:167
 #, kde-format
 msgctxt "@info:shell command-line syntax"
 msgid "[program [arguments…]]"
@@ -2449,12 +2678,19 @@ msgctxt "@title:menu"
 msgid "Search for '%1' with"
 msgstr "Etsitään ”%1” hakukoneella"
 
-#: src/WindowManager.cpp:332
+#: src/WindowManager.cpp:464
 #, kde-format
 msgid "Could not initialize terminal graphics: %1"
 msgstr "Päätegrafiikkaa ei voitu alustaa: %1"
 
-#: src/WindowManager.cpp:555
+#: src/WindowManager.cpp:687
 #, kde-format
 msgid "The terminal preset %1 is not available."
 msgstr "Pääte-esiasetus %1 ei ole käytettävissä."
+
+#: src/WindowManager.cpp:713
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "The terminal preset is no longer available."
+msgid "The target terminal pane is no longer available."
+msgstr "Pääte-esiasetus ei ole enää käytettävissä."

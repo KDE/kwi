@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:11+0000\n"
+"POT-Creation-Date: 2026-12-10 01:07+0000\n"
 "PO-Revision-Date: 2026-12-03 10:05+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -167,13 +167,13 @@ msgctxt "@action"
 msgid "Last Used Tabs (Reverse)"
 msgstr "آخر لسان مستعمل (معكوس)"
 
-#: src/declarative/ActionDefinitions.qml:31 src/kpart/Part.cpp:1021
+#: src/declarative/ActionDefinitions.qml:31 src/kpart/Part.cpp:1024
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr "انقل اللسان لليسار"
 
-#: src/declarative/ActionDefinitions.qml:32 src/kpart/Part.cpp:1026
+#: src/declarative/ActionDefinitions.qml:32 src/kpart/Part.cpp:1029
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Right"
@@ -208,136 +208,259 @@ msgstr "انتقل إلى اللسان %1"
 #: src/declarative/ActionDefinitions.qml:48
 #, kde-format
 msgctxt "@title:group"
+msgid "Panes"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:50
+#, fuzzy, kde-format
+#| msgid "Solarized Light"
+msgctxt "@action"
+msgid "Split Right"
+msgstr "ضوء شمسي"
+
+#: src/declarative/ActionDefinitions.qml:51
+#, kde-format
+msgctxt "@action"
+msgid "Split Below"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:52
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Close Tab"
+msgctxt "@action"
+msgid "Close Pane"
+msgstr "أغلق اللسان"
+
+#: src/declarative/ActionDefinitions.qml:53
+#, kde-format
+msgctxt "@action"
+msgid "Maximize Pane"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:54
+#, kde-format
+msgctxt "@action"
+msgid "Equalize Panes"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:55
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Detach Tab"
+msgctxt "@action"
+msgid "Detach Pane"
+msgstr "افصل اللسان"
+
+#: src/declarative/ActionDefinitions.qml:56
+#, kde-format
+msgctxt "@action"
+msgid "Move Pane to New Tab"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:57
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Next Tab"
+msgctxt "@action"
+msgid "Next Pane"
+msgstr "اللسان التالي"
+
+#: src/declarative/ActionDefinitions.qml:58
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Previous Tab"
+msgctxt "@action"
+msgid "Previous Pane"
+msgstr "اللسان السابق"
+
+#: src/declarative/ActionDefinitions.qml:59
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Left"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:60
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Right"
+msgctxt "@action"
+msgid "Focus Pane Right"
+msgstr "انقل اللسان لليمين"
+
+#: src/declarative/ActionDefinitions.qml:61
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Up"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:62
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Down"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:63
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Left"
+msgctxt "@action"
+msgid "Move Divider Left"
+msgstr "انقل اللسان لليسار"
+
+#: src/declarative/ActionDefinitions.qml:64
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Right"
+msgctxt "@action"
+msgid "Move Divider Right"
+msgstr "انقل اللسان لليمين"
+
+#: src/declarative/ActionDefinitions.qml:65
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Up"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:66
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Down"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:71
+#, kde-format
+msgctxt "@title:group"
 msgid "Terminal"
 msgstr "الطرفية"
 
-#: src/declarative/ActionDefinitions.qml:50
+#: src/declarative/ActionDefinitions.qml:73
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "انسخ"
 
-#: src/declarative/ActionDefinitions.qml:51
+#: src/declarative/ActionDefinitions.qml:74
 #, kde-format
 msgctxt "@action"
 msgid "Paste"
 msgstr "ألصق"
 
-#: src/declarative/ActionDefinitions.qml:52
+#: src/declarative/ActionDefinitions.qml:75
 #, kde-format
 msgctxt "@action"
 msgid "Paste Selection"
 msgstr "ألصق التحديد"
 
-#: src/declarative/ActionDefinitions.qml:53
+#: src/declarative/ActionDefinitions.qml:76
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "حدّد الكلّ"
 
-#: src/declarative/ActionDefinitions.qml:54
+#: src/declarative/ActionDefinitions.qml:77
 #, kde-format
 msgctxt "@action"
 msgid "Keyboard Selection Mode"
 msgstr "نمط التحديد بلوحة المفاتيح"
 
-#: src/declarative/ActionDefinitions.qml:55 src/kpart/Part.cpp:832
+#: src/declarative/ActionDefinitions.qml:78 src/kpart/Part.cpp:835
 #, kde-format
 msgctxt "@action"
 msgid "Save Output As…"
 msgstr "احفظ المخرجات كـ …"
 
-#: src/declarative/ActionDefinitions.qml:56
+#: src/declarative/ActionDefinitions.qml:79
 #, kde-format
 msgctxt "@action"
 msgid "Clear Scrollback"
 msgstr "امسح التّمرير الخلفيّ"
 
-#: src/declarative/ActionDefinitions.qml:57 src/kpart/Part.cpp:841
+#: src/declarative/ActionDefinitions.qml:80 src/kpart/Part.cpp:844
 #, kde-format
 msgctxt "@action"
 msgid "Reset Terminal"
 msgstr "أعِد ضبط الطرفية"
 
-#: src/declarative/ActionDefinitions.qml:58
+#: src/declarative/ActionDefinitions.qml:81
 #, kde-format
 msgctxt "@action"
 msgid "Find…"
 msgstr "اعثر…"
 
-#: src/declarative/ActionDefinitions.qml:63
+#: src/declarative/ActionDefinitions.qml:86
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "صفّر مستوى التّكبير"
 
-#: src/declarative/ActionDefinitions.qml:64 src/kpart/Part.cpp:784
+#: src/declarative/ActionDefinitions.qml:87 src/kpart/Part.cpp:787
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Line"
 msgstr "مرّر لأعلى سطرًا واحدًا"
 
-#: src/declarative/ActionDefinitions.qml:65 src/kpart/Part.cpp:790
+#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Line"
 msgstr "مرّر لأسفل سطرًا واحدًا"
 
-#: src/declarative/ActionDefinitions.qml:66 src/kpart/Part.cpp:796
+#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:799
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Page"
 msgstr "مرّر لأعلى صفحة واحدة"
 
-#: src/declarative/ActionDefinitions.qml:67 src/kpart/Part.cpp:802
+#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:805
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Page"
 msgstr "مرّر لأسفل صفحة واحدة"
 
-#: src/declarative/ActionDefinitions.qml:68
+#: src/declarative/ActionDefinitions.qml:91
 #, kde-format
 msgctxt "@action"
 msgid "Previous Prompt"
 msgstr "المطالبة السابقة"
 
-#: src/declarative/ActionDefinitions.qml:69
+#: src/declarative/ActionDefinitions.qml:92
 #, kde-format
 msgctxt "@action"
 msgid "Next Prompt"
 msgstr "المطالبة التالية"
 
-#: src/declarative/ActionDefinitions.qml:70 src/kpart/Part.cpp:756
+#: src/declarative/ActionDefinitions.qml:93 src/kpart/Part.cpp:759
 #, kde-format
 msgctxt "@action"
 msgid "Copy Last Command Output"
 msgstr "انسخ خرج الأمر الأخير"
 
-#: src/declarative/ActionDefinitions.qml:71 src/kpart/Part.cpp:865
+#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:868
 #, kde-format
 msgctxt "@action"
 msgid "Open Current Directory"
 msgstr "افتح الدليل الحالي"
 
-#: src/declarative/ActionDefinitions.qml:72
+#: src/declarative/ActionDefinitions.qml:95
 #, kde-format
 msgctxt "@action"
 msgid "Open Link…"
 msgstr "افتح الوصلة…"
 
-#: src/declarative/ActionDefinitions.qml:73 src/kpart/Part.cpp:869
+#: src/declarative/ActionDefinitions.qml:96 src/kpart/Part.cpp:872
 #, kde-format
 msgctxt "@action"
 msgid "Read-Only Terminal"
 msgstr "طرفية للقراءة فقط"
 
-#: src/declarative/ActionDefinitions.qml:74
+#: src/declarative/ActionDefinitions.qml:97
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Activity"
 msgstr "راقب النشاط"
 
-#: src/declarative/ActionDefinitions.qml:75
+#: src/declarative/ActionDefinitions.qml:98
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Silence"
@@ -349,225 +472,241 @@ msgctxt "@action:inmenu"
 msgid "Configure Web Shortcuts…"
 msgstr "اضبط اختصارات الوبّ…"
 
-#: src/declarative/Main.qml:66
+#: src/declarative/Main.qml:68
 #, kde-format
 msgctxt "@info"
 msgid "The terminal preset is no longer available."
 msgstr "الإعداد المسبق للطرفية لم يعد متاحًا."
 
-#: src/declarative/Main.qml:73 src/declarative/Main.qml:790
+#: src/declarative/Main.qml:75 src/declarative/Main.qml:808
 #, kde-format
 msgctxt "@title:menu"
 msgid "New Tab with Preset"
 msgstr "لصيقة جديدة بإعداد مسبق"
 
-#: src/declarative/Main.qml:96 src/declarative/Main.qml:812
+#: src/declarative/Main.qml:98 src/declarative/Main.qml:830
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage Presets…"
 msgstr "أدِر الإعدادات المسبقة…"
 
-#: src/declarative/Main.qml:552 src/kpart/Part.cpp:758
+#: src/declarative/Main.qml:570 src/kpart/Part.cpp:761
 #, kde-format
 msgctxt "@info"
 msgid "No command output is marked by the shell in retained history."
 msgstr "لا يوجد خرج أمر موسوم بواسطة الصدفة في المحفوظات المحتفظ بها."
 
-#: src/declarative/Main.qml:782
+#: src/declarative/Main.qml:800
 #, kde-format
 msgctxt "@title:menu"
 msgid "File"
 msgstr "ملف"
 
-#: src/declarative/Main.qml:826 src/declarative/Main.qml:1186
+#: src/declarative/Main.qml:845 src/declarative/Main.qml:1244
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
 msgstr "حرّر"
 
-#: src/declarative/Main.qml:831 src/declarative/Main.qml:1276
+#: src/declarative/Main.qml:850 src/declarative/Main.qml:1334
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
 msgstr "اعرض"
 
-#: src/declarative/Main.qml:834 src/declarative/Main.qml:1144
+#: src/declarative/Main.qml:853 src/declarative/Main.qml:1188
 #, kde-format
 msgctxt "@title:menu"
 msgid "Tabs"
 msgstr "الألسنة"
 
-#: src/declarative/Main.qml:839 src/declarative/Main.qml:1228
+#: src/declarative/Main.qml:858 src/declarative/Main.qml:1286
 #, kde-format
 msgctxt "@title:menu"
 msgid "Output"
 msgstr "الخرج"
 
-#: src/declarative/Main.qml:852
+#: src/declarative/Main.qml:871 src/declarative/Main.qml:1230
+#, kde-format
+msgctxt "@title:menu"
+msgid "Panes"
+msgstr ""
+
+#: src/declarative/Main.qml:885
 #, kde-format
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "إعدادات"
 
-#: src/declarative/Main.qml:859
+#: src/declarative/Main.qml:892
 #, kde-format
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "مساعدة"
 
-#: src/declarative/Main.qml:902 src/ui/SettingsDialog.cpp:61
+#: src/declarative/Main.qml:933 src/ui/SettingsDialog.cpp:61
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
 msgstr "المظهر"
 
-#: src/declarative/Main.qml:910 src/ui/SettingsDialog.cpp:67
+#: src/declarative/Main.qml:941 src/ui/SettingsDialog.cpp:67
 #, kde-format
 msgctxt "@title"
 msgid "Behavior"
 msgstr "السّلوك"
 
-#: src/declarative/Main.qml:918 src/declarative/Main.qml:970
+#: src/declarative/Main.qml:949 src/declarative/Main.qml:1009
 #: src/ui/SettingsDialog.cpp:70
 #, kde-format
 msgctxt "@title"
 msgid "Terminal"
 msgstr "الطرفية"
 
-#: src/declarative/Main.qml:926 src/ui/SettingsDialog.cpp:72
+#: src/declarative/Main.qml:957 src/ui/SettingsDialog.cpp:72
 #, kde-format
 msgctxt "@title"
 msgid "Presets"
 msgstr "إعدادات مسبقة"
 
-#: src/declarative/Main.qml:934
+#: src/declarative/Main.qml:965
 #, kde-format
 msgctxt "@title"
 msgid "Keyboard"
 msgstr "لوحة المفاتيح"
 
-#: src/declarative/Main.qml:1050
+#: src/declarative/Main.qml:1092
 #, kde-format
 msgctxt "@action:button"
 msgid "New Tab with Preset"
 msgstr "لصيقة جديدة بإعداد مسبق"
 
-#: src/declarative/Main.qml:1112
+#: src/declarative/Main.qml:1154
 #, kde-format
 msgctxt "@action:button"
 msgid "Application Menu"
 msgstr "قائمة التّطبيق"
 
-#: src/declarative/Main.qml:1360
-#, kde-format
-msgctxt "@info"
-msgid "Process exited with status %1."
-msgstr "خرجت العملية بالحالة %1."
-
-#: src/declarative/Main.qml:1360
-#, kde-format
-msgctxt "@info"
-msgid "Process finished."
-msgstr "انتهت العملية."
-
-#: src/declarative/Main.qml:1419 src/kpart/Part.cpp:1049
+#: src/declarative/Main.qml:1491 src/kpart/Part.cpp:1052
 #, kde-format
 msgctxt "@action"
 msgid "Open Link"
 msgstr "افتح الوصلة"
 
-#: src/declarative/Main.qml:1427 src/kpart/Part.cpp:1053
+#: src/declarative/Main.qml:1499 src/kpart/Part.cpp:1056
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link"
 msgstr "انسخ الرابط"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Quit Kwi?"
 msgstr "أتخرج من كوي؟"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "أأغلق كل الطرفيات؟"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@title:window"
+msgid "Close Tab?"
+msgstr "أغلق اللسان"
+
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Terminal?"
 msgstr "هل أغلق الطرفية؟"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Quit Kwi"
 msgstr "اخرج من كوي"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "أغلق كل الطرفيات"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@action:button"
+msgid "Close Tab"
+msgstr "أغلق اللسان"
+
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Terminal"
 msgstr "أغلق الطرفية؟"
 
-#: src/declarative/Main.qml:1527 src/declarative/Main.qml:1607
-#: src/kpart/Part.cpp:341 src/kpart/Part.cpp:1128
+#: src/declarative/Main.qml:1599 src/declarative/Main.qml:1677
+#: src/kpart/Part.cpp:342 src/kpart/Part.cpp:1131
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "لا تسأل مجدّدًا"
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will stop commands in all windows."
 msgstr "الخروج سيوقف الأوامر في كل النوافذ."
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Closing this window will stop its running commands."
 msgstr "إغلاق هذه النافذة سيوقف أوامرها الجارية."
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Closing “%1” will stop its running command."
+msgctxt "@info"
+msgid "Closing “%1” will stop its running commands."
+msgstr "إغلاق «%1» سيوقف أمره الجاري."
+
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running command."
 msgstr "إغلاق «%1» سيوقف أمره الجاري."
 
-#: src/declarative/Main.qml:1592
+#: src/declarative/Main.qml:1662
 #, kde-format
 msgctxt "@title:window"
 msgid "Paste Multiple Lines?"
 msgstr "أتلصق أسطرًا متعددة؟"
 
-#: src/declarative/Main.qml:1599
+#: src/declarative/Main.qml:1669
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste"
 msgstr "ألصق"
 
-#: src/declarative/Main.qml:1621
+#: src/declarative/Main.qml:1691
 #, kde-format
 msgctxt "@info"
 msgid "Pasting this text may run commands."
 msgstr "لصق هذا النص قد يشغّل أوامر."
 
-#: src/declarative/Main.qml:1638
+#: src/declarative/Main.qml:1708
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Paste preview"
 msgstr "معاينة اللصق"
 
-#: src/declarative/Main.qml:1645
+#: src/declarative/Main.qml:1715
 #, kde-format
 msgctxt "@info"
 msgid "Showing the first character."
@@ -579,89 +718,163 @@ msgstr[3] "عرض أول %1 محارف."
 msgstr[4] "عرض أول %1 حرفًا."
 msgstr[5] "عرض أول %1 حرف."
 
-#: src/declarative/Main.qml:1751
+#: src/declarative/Main.qml:1820
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Tab"
 msgstr "أعد تسمية اللسان"
 
-#: src/declarative/Main.qml:1756
+#: src/declarative/Main.qml:1825
 #, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "غيّر الاسم"
 
-#: src/declarative/Main.qml:1772
+#: src/declarative/Main.qml:1841
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Automatic title"
 msgstr "عنوان آلي"
 
-#: src/declarative/Main.qml:1773
+#: src/declarative/Main.qml:1842
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tab title"
 msgstr "عنوان اللسان"
 
-#: src/declarative/Main.qml:1780
+#: src/declarative/Main.qml:1849
 #, kde-format
 msgctxt "@info"
 msgid "Leave empty to use the automatic title."
 msgstr "اتركه فارغًا لاستخدام العنوان الآلي."
 
-#: src/declarative/Main.qml:1812
+#: src/declarative/Main.qml:1881
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter links…"
 msgstr "رشّح الروابط…"
 
-#: src/declarative/Main.qml:1812
+#: src/declarative/Main.qml:1881
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter tabs…"
 msgstr "رشّح الألسنة…"
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No links in the visible terminal output."
 msgstr "لا توجد روابط في خرج الطرفية المرئي."
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No matching links."
 msgstr "لا توجد روابط مطابقة."
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No matching tabs."
 msgstr "لا توجد ألسنة مطابقة."
 
-#: src/declarative/Main.qml:1822
+#: src/declarative/Main.qml:1891
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Link"
 msgstr "انسخ الرابط"
 
-#: src/declarative/Main.qml:1871
+#: src/declarative/Main.qml:1940
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Terminal Output"
 msgstr "احفظ خرج الطرفية"
 
-#: src/declarative/Main.qml:1874
+#: src/declarative/Main.qml:1943
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text files (*.txt)"
 msgstr "ملفّات نصّيّة (*.txt)"
 
-#: src/declarative/Main.qml:1874
+#: src/declarative/Main.qml:1943
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All files (*)"
 msgstr "كلّ الملفّات (*)"
+
+#: src/declarative/PaneContent.qml:81
+#, kde-format
+msgctxt "@info"
+msgid "Process exited with status %1."
+msgstr "خرجت العملية بالحالة %1."
+
+#: src/declarative/PaneContent.qml:81
+#, kde-format
+msgctxt "@info"
+msgid "Process finished."
+msgstr "انتهت العملية."
+
+#: src/declarative/PaneHeader.qml:131
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore Panes"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:131
+#, kde-format
+msgctxt "@action:button"
+msgid "Maximize Pane"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:152
+#, kde-format
+msgctxt "@action:button"
+msgid "Pane Options"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:171
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@action:button"
+msgid "Close Pane"
+msgstr "أغلق اللسان"
+
+#: src/declarative/SessionProgress.qml:24
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Progress: %1%"
+msgstr "التّقدّم: %1%"
+
+#: src/declarative/SessionProgress.qml:24
+#: src/declarative/SessionProgress.qml:28
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "In progress"
+msgstr "في تقدم"
+
+#: src/declarative/SessionProgress.qml:26
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error: %1%"
+msgstr "خطأ: %1%"
+
+#: src/declarative/SessionProgress.qml:26
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error"
+msgstr "خطأ"
+
+#: src/declarative/SessionProgress.qml:30
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused: %1%"
+msgstr "مُلبثة: %1%"
+
+#: src/declarative/SessionProgress.qml:30
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused"
+msgstr "مُلبثة"
 
 #: src/declarative/settings/AppearanceSettings.qml:24
 #, kde-format
@@ -1762,110 +1975,73 @@ msgctxt "@info:accessibility"
 msgid "Terminal"
 msgstr "الطرفية"
 
-#: src/declarative/TerminalSearchBar.qml:70
+#: src/declarative/TerminalSearchBar.qml:74
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Find in terminal…"
 msgstr "ابحث في الطرفية…"
 
-#: src/declarative/TerminalSearchBar.qml:71
+#: src/declarative/TerminalSearchBar.qml:75
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Find in terminal"
 msgstr "ابحث في الطرفية"
 
-#: src/declarative/TerminalSearchBar.qml:135
+#: src/declarative/TerminalSearchBar.qml:142
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Searching terminal output"
 msgstr "البحث في خرج الطرفية"
 
-#: src/declarative/TerminalSearchBar.qml:152
+#: src/declarative/TerminalSearchBar.qml:159
 #, kde-format
 msgctxt "@action:button"
 msgid "Next Match"
 msgstr "المطابقة التالية"
 
-#: src/declarative/TerminalSearchBar.qml:166
+#: src/declarative/TerminalSearchBar.qml:173
 #, kde-format
 msgctxt "@action:button"
 msgid "Previous Match"
 msgstr "المطابقة السابقة"
 
-#: src/declarative/TerminalSearchBar.qml:180
+#: src/declarative/TerminalSearchBar.qml:187
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Find Bar"
 msgstr "أغلق شريط البحث"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity and silence"
 msgstr "مراقبة النشاط والسكون"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity"
 msgstr "مراقبة النشاط"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring silence"
 msgstr "مراقبة السكون"
 
-#: src/declarative/TerminalTabButton.qml:34
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Progress: %1%"
-msgstr "التّقدّم: %1%"
-
-#: src/declarative/TerminalTabButton.qml:34
-#: src/declarative/TerminalTabButton.qml:38
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "In progress"
-msgstr "في تقدم"
-
-#: src/declarative/TerminalTabButton.qml:36
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Error: %1%"
-msgstr "خطأ: %1%"
-
-#: src/declarative/TerminalTabButton.qml:36
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Error"
-msgstr "خطأ"
-
-#: src/declarative/TerminalTabButton.qml:40
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Paused: %1%"
-msgstr "مُلبثة: %1%"
-
-#: src/declarative/TerminalTabButton.qml:40
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Paused"
-msgstr "مُلبثة"
-
-#: src/declarative/TerminalTabButton.qml:71
+#: src/declarative/TerminalTabButton.qml:55
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, needs attention"
 msgstr "%1، يحتاج إلى انتباه"
 
-#: src/declarative/TerminalTabButton.qml:71 src/kpart/Part.cpp:441
+#: src/declarative/TerminalTabButton.qml:55 src/kpart/Part.cpp:442
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, new output"
 msgstr "%1، خرج جديد"
 
-#: src/declarative/TerminalTabButton.qml:133
+#: src/declarative/TerminalTabButton.qml:117
 #, kde-format
 msgctxt "@action:button"
 msgid "Close %1"
@@ -1877,33 +2053,33 @@ msgctxt "@action:button"
 msgid "Scroll Tabs Left"
 msgstr "مرّر الألسنة يسارًا"
 
-#: src/declarative/TerminalTabs.qml:451
+#: src/declarative/TerminalTabs.qml:490
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll Tabs Right"
 msgstr "مرّر الألسنة يمينًا"
 
-#: src/DesktopIntegration.cpp:77
+#: src/DesktopIntegration.cpp:79
 #, kde-format
 msgid "Terminal Notification"
 msgstr "إشعار الطرفية"
 
-#: src/DesktopIntegration.cpp:81
+#: src/DesktopIntegration.cpp:83
 #, kde-format
 msgid "Terminal Activity"
 msgstr "نشاط الطرفية"
 
-#: src/DesktopIntegration.cpp:81
+#: src/DesktopIntegration.cpp:83
 #, kde-format
 msgid "New output in %1"
 msgstr "خرج جديد في %1"
 
-#: src/DesktopIntegration.cpp:87
+#: src/DesktopIntegration.cpp:89
 #, kde-format
 msgid "Terminal Silence"
 msgstr "سكون الطرفية"
 
-#: src/DesktopIntegration.cpp:88
+#: src/DesktopIntegration.cpp:90
 #, kde-format
 msgid "No output in %2 for %1 second"
 msgid_plural "No output in %2 for %1 seconds"
@@ -1914,278 +2090,331 @@ msgstr[3] "لا خرج في %2 لـ %1 ثوانٍ"
 msgstr[4] "لا خرج في %2 لـ %1 ثانية"
 msgstr[5] "لا خرج في %2 لـ %1 ثانية"
 
-#: src/DesktopIntegration.cpp:174 src/DesktopIntegration.cpp:200
+#: src/DesktopIntegration.cpp:176 src/DesktopIntegration.cpp:202
 #, kde-format
 msgid "This terminal is no longer available."
 msgstr "هذه الطرفية لم تعد متاحة."
 
-#: src/DesktopIntegration.cpp:180
+#: src/DesktopIntegration.cpp:182
 #, kde-format
 msgid "Choose a local file to save terminal output."
 msgstr "اختر ملفًا محليًا لحفظ خرج الطرفية."
 
-#: src/DesktopIntegration.cpp:190
+#: src/DesktopIntegration.cpp:192
 #, kde-format
 msgid "Could not save terminal output: %1"
 msgstr "تعذّر حفظ خرج الطرفية: %1"
 
-#: src/DesktopIntegration.cpp:208
+#: src/DesktopIntegration.cpp:210
 #, kde-format
 msgid "The terminal's current folder is no longer available."
 msgstr "مجلد الطرفية الحالي لم يعد متاحًا."
 
-#: src/DesktopIntegration.cpp:239
+#: src/DesktopIntegration.cpp:241
 #, kde-format
 msgid "Could not launch the desktop application: %1"
 msgstr "تعذّر تشغيل تطبيق سطح المكتب: %1"
 
-#: src/DesktopIntegration.cpp:274
+#: src/DesktopIntegration.cpp:276
 #, kde-format
 msgid "Could not open the link: %1"
 msgstr "تعذّر فتح الرابط: %1"
 
-#: src/DesktopIntegration.cpp:283
+#: src/DesktopIntegration.cpp:285
 #, kde-format
 msgid "Terminal Bell"
 msgstr "جرس الطرفية"
 
-#: src/DesktopIntegration.cpp:315
+#: src/DesktopIntegration.cpp:317
 #, kde-format
 msgid "Show Terminal"
 msgstr "أظهر الطرفية"
 
-#: src/kpart/Part.cpp:126 src/kpart/Part.cpp:143
+#: src/kpart/Part.cpp:127 src/kpart/Part.cpp:144
 #, kde-format
 msgid "Kwi Terminal"
 msgstr "طرفية كوي"
 
-#: src/kpart/Part.cpp:330
+#: src/kpart/Part.cpp:331
 #, kde-format
 msgid "Paste Multiple Lines?"
 msgstr "أتلصق أسطرًا متعددة؟"
 
-#: src/kpart/Part.cpp:331
+#: src/kpart/Part.cpp:332
 #, kde-format
 msgid "Pasting this text may run commands."
 msgstr "لصق هذا النص قد يشغّل أوامر."
 
-#: src/kpart/Part.cpp:340
+#: src/kpart/Part.cpp:341
 #, kde-format
 msgid "Paste"
 msgstr "ألصق"
 
-#: src/kpart/Part.cpp:665
+#: src/kpart/Part.cpp:668
 #, kde-format
 msgid "The supplied terminal descriptor is invalid."
 msgstr "واصف الطرفية المقدم غير صالح."
 
-#: src/kpart/Part.cpp:770
+#: src/kpart/Part.cpp:773
 #, kde-format
 msgid "Paste Selection"
 msgstr "ألصق التحديد"
 
-#: src/kpart/Part.cpp:835
+#: src/kpart/Part.cpp:838
 #, kde-format
 msgid "Clear Scrollback"
 msgstr "امسح التّمرير الخلفيّ"
 
-#: src/kpart/Part.cpp:859
+#: src/kpart/Part.cpp:862
 #, kde-format
 msgid "Reset Zoom"
 msgstr "صفّر مستوى التّكبير"
 
-#: src/kpart/Part.cpp:876
+#: src/kpart/Part.cpp:879
 #, kde-format
 msgid "Monitor for Activity"
 msgstr "راقب النشاط"
 
-#: src/kpart/Part.cpp:881
+#: src/kpart/Part.cpp:884
 #, kde-format
 msgid "Monitor for Silence"
 msgstr "مراقبة السكون"
 
-#: src/kpart/Part.cpp:887
+#: src/kpart/Part.cpp:890
 #, kde-format
 msgid "New Tab"
 msgstr "لسان جديد"
 
-#: src/kpart/Part.cpp:891
+#: src/kpart/Part.cpp:894
 #, kde-format
 msgid "Rename Tab…"
 msgstr "أعد تسمية اللسان…"
 
-#: src/kpart/Part.cpp:895
+#: src/kpart/Part.cpp:898
 #, kde-format
 msgid "Next Tab"
 msgstr "اللسان التالي"
 
-#: src/kpart/Part.cpp:903
+#: src/kpart/Part.cpp:906
 #, kde-format
 msgid "Previous Tab"
 msgstr "اللسان السابق"
 
-#: src/kpart/Part.cpp:911
+#: src/kpart/Part.cpp:914
 #, kde-format
 msgid "Close Tab"
 msgstr "أغلق اللسان"
 
-#: src/kpart/Part.cpp:915
+#: src/kpart/Part.cpp:918
 #, kde-format
 msgid "Configure Kwi…"
 msgstr "اضبط كوي…"
 
-#: src/kpart/Part.cpp:920
+#: src/kpart/Part.cpp:923
 #, kde-format
 msgid "Manage Presets…"
 msgstr "أدر الإعدادات المسبقة…"
 
-#: src/kpart/Part.cpp:924
+#: src/kpart/Part.cpp:927
 #, kde-format
 msgid "Edit Current Preset…"
 msgstr "حرّر الإعداد المسبق الحالي…"
 
-#: src/kpart/Part.cpp:991
+#: src/kpart/Part.cpp:994
 #, kde-format
 msgid "Rename Tab"
 msgstr "أعد تسمية اللسان"
 
-#: src/kpart/Part.cpp:992
+#: src/kpart/Part.cpp:995
 #, kde-format
 msgid "Tab name (leave empty to use the automatic title):"
 msgstr "اسم اللسان (اتركه فارغًا لاستخدام العنوان الآلي):"
 
-#: src/kpart/Part.cpp:1098
+#: src/kpart/Part.cpp:1101
 #, kde-format
 msgid "Save Terminal Output"
 msgstr "احفظ خرج الطرفية"
 
-#: src/kpart/Part.cpp:1103
+#: src/kpart/Part.cpp:1106
 #, kde-format
 msgid "Text Files (*.txt)"
 msgstr "ملفات نصية (*.txt)"
 
-#: src/kpart/Part.cpp:1118
+#: src/kpart/Part.cpp:1121
 #, kde-format
 msgid "Close Running Command?"
 msgstr "أتُغلق الأمر الجاري؟"
 
-#: src/kpart/Part.cpp:1125
+#: src/kpart/Part.cpp:1128
 #, kde-format
 msgid "Closing “%1” will stop its running command."
 msgstr "إغلاق «%1» سيوقف أمره الجاري."
 
-#: src/kpart/Part.cpp:1126
+#: src/kpart/Part.cpp:1129
 #, kde-format
 msgid "Close Terminal"
 msgstr "أغلق الطرفية"
 
-#: src/main.cpp:33
+#: src/main.cpp:57
 #, kde-format
 msgid "-e requires a program."
 msgstr "-e يتطلب برنامجًا."
 
-#: src/main.cpp:37
+#: src/main.cpp:61
 #, kde-format
 msgid "--preset requires a preset name."
 msgstr "--preset يتطلب اسم إعداد مسبق."
 
-#: src/main.cpp:83
+#: src/main.cpp:68
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--split requires --target."
+msgstr "--preset يتطلب اسم إعداد مسبق."
+
+#: src/main.cpp:72
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--target requires --split."
+msgstr "--preset يتطلب اسم إعداد مسبق."
+
+#: src/main.cpp:77
+#, kde-format
+msgid "Unknown split direction: %1."
+msgstr ""
+
+#: src/main.cpp:81
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--target requires a valid session ID."
+msgstr "--preset يتطلب اسم إعداد مسبق."
+
+#: src/main.cpp:85
+#, kde-format
+msgid ""
+"--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
+msgstr ""
+
+#: src/main.cpp:134
 #, kde-format
 msgid "Kwi"
 msgstr "كوي"
 
-#: src/main.cpp:85
+#: src/main.cpp:136
 #, kde-format
 msgid "A modern and fast terminal"
 msgstr "طرفية حديثة وسريعة"
 
-#: src/main.cpp:87
+#: src/main.cpp:138
 #, kde-format
 msgid "© 2026 Kwi contributors"
 msgstr "© 2026 مساهمو كوي"
 
-#: src/main.cpp:90
+#: src/main.cpp:141
 #, kde-format
 msgid "Ghostty"
 msgstr "Ghostty"
 
-#: src/main.cpp:91
+#: src/main.cpp:142
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "زايد السعيدي"
 
-#: src/main.cpp:91
+#: src/main.cpp:142
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "zayed.alsaidi@gmail.com"
 
-#: src/main.cpp:100
+#: src/main.cpp:151
 #, kde-format
 msgid "Start in this directory."
 msgstr "ابدأ في هذا المجلد."
 
-#: src/main.cpp:100
+#: src/main.cpp:151
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "directory"
 msgstr "دليل"
 
-#: src/main.cpp:101
+#: src/main.cpp:152
 #, kde-format
 msgid "Start with this terminal preset."
 msgstr "ابدأ بهذا الإعداد المسبق للطرفية."
 
-#: src/main.cpp:101
+#: src/main.cpp:152
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "name"
 msgstr "اسم"
 
-#: src/main.cpp:102
+#: src/main.cpp:153
 #, kde-format
 msgid "Keep the terminal open after its command exits."
 msgstr "أبقِ الطرفية مفتوحة بعد خروج أمرها."
 
-#: src/main.cpp:103
+#: src/main.cpp:154
 #, kde-format
 msgid "Open a tab in the most recently active window."
 msgstr "افتح لسانًا في النافذة النشطة مؤخرًا."
 
-#: src/main.cpp:104
+#: src/main.cpp:155
 #, kde-format
 msgid "Open the window in full screen."
 msgstr "افتح النافذة بملء الشاشة."
 
-#: src/main.cpp:106
+#: src/main.cpp:157
+#, kde-format
+msgid "Split the target pane (%1)."
+msgstr ""
+
+#: src/main.cpp:158
+#, fuzzy, kde-format
+#| msgctxt "@info:shell command-line argument"
+#| msgid "directory"
+msgctxt "@info:shell command-line argument"
+msgid "direction"
+msgstr "دليل"
+
+#: src/main.cpp:160
+#, kde-format
+msgid "Target the pane identified by %1."
+msgstr ""
+
+#: src/main.cpp:161
+#, kde-format
+msgctxt "@info:shell command-line argument"
+msgid "id"
+msgstr ""
+
+#: src/main.cpp:163
 #, kde-format
 msgid "Set the initial tab title."
 msgstr "اضبط عنوان اللسان الأولي."
 
-#: src/main.cpp:106
+#: src/main.cpp:163
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "title"
 msgstr "عنوان"
 
-#: src/main.cpp:107
+#: src/main.cpp:164
 #, kde-format
 msgid "Run the specified program."
 msgstr "شغّل البرنامج المحدد."
 
-#: src/main.cpp:108
+#: src/main.cpp:165
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "program"
 msgstr "برنامج"
 
-#: src/main.cpp:109
+#: src/main.cpp:166
 #, kde-format
 msgid "Optional program and its arguments."
 msgstr "برنامج اختياري ووسائطه."
 
-#: src/main.cpp:110
+#: src/main.cpp:167
 #, kde-format
 msgctxt "@info:shell command-line syntax"
 msgid "[program [arguments…]]"
@@ -2484,12 +2713,19 @@ msgctxt "@title:menu"
 msgid "Search for '%1' with"
 msgstr "ابحث عن ’%1‘ باستخدام"
 
-#: src/WindowManager.cpp:332
+#: src/WindowManager.cpp:464
 #, kde-format
 msgid "Could not initialize terminal graphics: %1"
 msgstr "تعذّر تهيئة رسوميات الطرفية: %1"
 
-#: src/WindowManager.cpp:555
+#: src/WindowManager.cpp:687
 #, kde-format
 msgid "The terminal preset %1 is not available."
 msgstr "الإعداد المسبق للطرفية %1 غير متاح."
+
+#: src/WindowManager.cpp:713
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "The terminal preset is no longer available."
+msgid "The target terminal pane is no longer available."
+msgstr "الإعداد المسبق للطرفية لم يعد متاحًا."

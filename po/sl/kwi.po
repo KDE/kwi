@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:11+0000\n"
-"PO-Revision-Date: 2026-12-05 09:37+0100\n"
+"POT-Creation-Date: 2026-12-10 01:07+0000\n"
+"PO-Revision-Date: 2026-12-09 07:25+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: \n"
 "Language: sl\n"
@@ -163,13 +163,13 @@ msgctxt "@action"
 msgid "Last Used Tabs (Reverse)"
 msgstr "Nazadnje uporabljeni zavihki (obratno)"
 
-#: src/declarative/ActionDefinitions.qml:31 src/kpart/Part.cpp:1021
+#: src/declarative/ActionDefinitions.qml:31 src/kpart/Part.cpp:1024
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr "Premakni zavihek levo"
 
-#: src/declarative/ActionDefinitions.qml:32 src/kpart/Part.cpp:1026
+#: src/declarative/ActionDefinitions.qml:32 src/kpart/Part.cpp:1029
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Right"
@@ -204,136 +204,259 @@ msgstr "Preklopi na zavihek %1"
 #: src/declarative/ActionDefinitions.qml:48
 #, kde-format
 msgctxt "@title:group"
+msgid "Panes"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:50
+#, fuzzy, kde-format
+#| msgid "Solarized Light"
+msgctxt "@action"
+msgid "Split Right"
+msgstr "Solarizirana svetloba"
+
+#: src/declarative/ActionDefinitions.qml:51
+#, kde-format
+msgctxt "@action"
+msgid "Split Below"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:52
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Close Tab"
+msgctxt "@action"
+msgid "Close Pane"
+msgstr "Zapri zavihek"
+
+#: src/declarative/ActionDefinitions.qml:53
+#, kde-format
+msgctxt "@action"
+msgid "Maximize Pane"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:54
+#, kde-format
+msgctxt "@action"
+msgid "Equalize Panes"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:55
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Detach Tab"
+msgctxt "@action"
+msgid "Detach Pane"
+msgstr "Odklopi zavihek"
+
+#: src/declarative/ActionDefinitions.qml:56
+#, kde-format
+msgctxt "@action"
+msgid "Move Pane to New Tab"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:57
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Next Tab"
+msgctxt "@action"
+msgid "Next Pane"
+msgstr "Naslednji zavihek"
+
+#: src/declarative/ActionDefinitions.qml:58
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Previous Tab"
+msgctxt "@action"
+msgid "Previous Pane"
+msgstr "Prejšnji zavihek"
+
+#: src/declarative/ActionDefinitions.qml:59
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Left"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:60
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Right"
+msgctxt "@action"
+msgid "Focus Pane Right"
+msgstr "Premakni zavihek desno"
+
+#: src/declarative/ActionDefinitions.qml:61
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Up"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:62
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Down"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:63
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Left"
+msgctxt "@action"
+msgid "Move Divider Left"
+msgstr "Premakni zavihek levo"
+
+#: src/declarative/ActionDefinitions.qml:64
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Right"
+msgctxt "@action"
+msgid "Move Divider Right"
+msgstr "Premakni zavihek desno"
+
+#: src/declarative/ActionDefinitions.qml:65
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Up"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:66
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Down"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:71
+#, kde-format
+msgctxt "@title:group"
 msgid "Terminal"
 msgstr "Terminal"
 
-#: src/declarative/ActionDefinitions.qml:50
+#: src/declarative/ActionDefinitions.qml:73
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "Kopiraj"
 
-#: src/declarative/ActionDefinitions.qml:51
+#: src/declarative/ActionDefinitions.qml:74
 #, kde-format
 msgctxt "@action"
 msgid "Paste"
 msgstr "Prilepi"
 
-#: src/declarative/ActionDefinitions.qml:52
+#: src/declarative/ActionDefinitions.qml:75
 #, kde-format
 msgctxt "@action"
 msgid "Paste Selection"
 msgstr "Prilepi izbor"
 
-#: src/declarative/ActionDefinitions.qml:53
+#: src/declarative/ActionDefinitions.qml:76
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "Izberi vse"
 
-#: src/declarative/ActionDefinitions.qml:54
+#: src/declarative/ActionDefinitions.qml:77
 #, kde-format
 msgctxt "@action"
 msgid "Keyboard Selection Mode"
 msgstr "Način izbire s tipkovnico"
 
-#: src/declarative/ActionDefinitions.qml:55 src/kpart/Part.cpp:832
+#: src/declarative/ActionDefinitions.qml:78 src/kpart/Part.cpp:835
 #, kde-format
 msgctxt "@action"
 msgid "Save Output As…"
 msgstr "Shrani izhod kot…"
 
-#: src/declarative/ActionDefinitions.qml:56
+#: src/declarative/ActionDefinitions.qml:79
 #, kde-format
 msgctxt "@action"
 msgid "Clear Scrollback"
 msgstr "Počisti pomik nazaj"
 
-#: src/declarative/ActionDefinitions.qml:57 src/kpart/Part.cpp:841
+#: src/declarative/ActionDefinitions.qml:80 src/kpart/Part.cpp:844
 #, kde-format
 msgctxt "@action"
 msgid "Reset Terminal"
 msgstr "Ponastavi terminal"
 
-#: src/declarative/ActionDefinitions.qml:58
+#: src/declarative/ActionDefinitions.qml:81
 #, kde-format
 msgctxt "@action"
 msgid "Find…"
 msgstr "Najdi…"
 
-#: src/declarative/ActionDefinitions.qml:63
+#: src/declarative/ActionDefinitions.qml:86
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "Ponastavi povečavo"
 
-#: src/declarative/ActionDefinitions.qml:64 src/kpart/Part.cpp:784
+#: src/declarative/ActionDefinitions.qml:87 src/kpart/Part.cpp:787
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Line"
 msgstr "Pomik za eno vrstico navzgor"
 
-#: src/declarative/ActionDefinitions.qml:65 src/kpart/Part.cpp:790
+#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Line"
 msgstr "Pomik za eno vrstico navzdol"
 
-#: src/declarative/ActionDefinitions.qml:66 src/kpart/Part.cpp:796
+#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:799
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Page"
 msgstr "Pomik za eno stran navzgor"
 
-#: src/declarative/ActionDefinitions.qml:67 src/kpart/Part.cpp:802
+#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:805
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Page"
 msgstr "Pomik za eno stran navzdol"
 
-#: src/declarative/ActionDefinitions.qml:68
+#: src/declarative/ActionDefinitions.qml:91
 #, kde-format
 msgctxt "@action"
 msgid "Previous Prompt"
 msgstr "Prejšnji poziv"
 
-#: src/declarative/ActionDefinitions.qml:69
+#: src/declarative/ActionDefinitions.qml:92
 #, kde-format
 msgctxt "@action"
 msgid "Next Prompt"
 msgstr "Naslednji poziv"
 
-#: src/declarative/ActionDefinitions.qml:70 src/kpart/Part.cpp:756
+#: src/declarative/ActionDefinitions.qml:93 src/kpart/Part.cpp:759
 #, kde-format
 msgctxt "@action"
 msgid "Copy Last Command Output"
 msgstr "Kopiraj izpis zadnjega ukaza"
 
-#: src/declarative/ActionDefinitions.qml:71 src/kpart/Part.cpp:865
+#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:868
 #, kde-format
 msgctxt "@action"
 msgid "Open Current Directory"
 msgstr "Odpri trenutni imenik"
 
-#: src/declarative/ActionDefinitions.qml:72
+#: src/declarative/ActionDefinitions.qml:95
 #, kde-format
 msgctxt "@action"
 msgid "Open Link…"
 msgstr "Odpri povezavo…"
 
-#: src/declarative/ActionDefinitions.qml:73 src/kpart/Part.cpp:869
+#: src/declarative/ActionDefinitions.qml:96 src/kpart/Part.cpp:872
 #, kde-format
 msgctxt "@action"
 msgid "Read-Only Terminal"
 msgstr "Terminal samo za branje"
 
-#: src/declarative/ActionDefinitions.qml:74
+#: src/declarative/ActionDefinitions.qml:97
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Activity"
 msgstr "Spremljaj dejavnost"
 
-#: src/declarative/ActionDefinitions.qml:75
+#: src/declarative/ActionDefinitions.qml:98
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Silence"
@@ -345,225 +468,241 @@ msgctxt "@action:inmenu"
 msgid "Configure Web Shortcuts…"
 msgstr "Konfiguriraj spletne bližnjice…"
 
-#: src/declarative/Main.qml:66
+#: src/declarative/Main.qml:68
 #, kde-format
 msgctxt "@info"
 msgid "The terminal preset is no longer available."
 msgstr "Prednastavitev terminala ni več na voljo."
 
-#: src/declarative/Main.qml:73 src/declarative/Main.qml:790
+#: src/declarative/Main.qml:75 src/declarative/Main.qml:808
 #, kde-format
 msgctxt "@title:menu"
 msgid "New Tab with Preset"
 msgstr "Nov zavihek s prednastavitvijo"
 
-#: src/declarative/Main.qml:96 src/declarative/Main.qml:812
+#: src/declarative/Main.qml:98 src/declarative/Main.qml:830
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage Presets…"
 msgstr "Upravljaj prednastavitve…"
 
-#: src/declarative/Main.qml:552 src/kpart/Part.cpp:758
+#: src/declarative/Main.qml:570 src/kpart/Part.cpp:761
 #, kde-format
 msgctxt "@info"
 msgid "No command output is marked by the shell in retained history."
 msgstr "V ohranjeni zgodovini shella ni označenega izpisa ukazov."
 
-#: src/declarative/Main.qml:782
+#: src/declarative/Main.qml:800
 #, kde-format
 msgctxt "@title:menu"
 msgid "File"
 msgstr "Datoteka"
 
-#: src/declarative/Main.qml:826 src/declarative/Main.qml:1186
+#: src/declarative/Main.qml:845 src/declarative/Main.qml:1244
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
 msgstr "Uredi"
 
-#: src/declarative/Main.qml:831 src/declarative/Main.qml:1276
+#: src/declarative/Main.qml:850 src/declarative/Main.qml:1334
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
 msgstr "Pogled"
 
-#: src/declarative/Main.qml:834 src/declarative/Main.qml:1144
+#: src/declarative/Main.qml:853 src/declarative/Main.qml:1188
 #, kde-format
 msgctxt "@title:menu"
 msgid "Tabs"
 msgstr "Zavihki"
 
-#: src/declarative/Main.qml:839 src/declarative/Main.qml:1228
+#: src/declarative/Main.qml:858 src/declarative/Main.qml:1286
 #, kde-format
 msgctxt "@title:menu"
 msgid "Output"
 msgstr "Izhod"
 
-#: src/declarative/Main.qml:852
+#: src/declarative/Main.qml:871 src/declarative/Main.qml:1230
+#, kde-format
+msgctxt "@title:menu"
+msgid "Panes"
+msgstr ""
+
+#: src/declarative/Main.qml:885
 #, kde-format
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Nastavitve"
 
-#: src/declarative/Main.qml:859
+#: src/declarative/Main.qml:892
 #, kde-format
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "Pomoč"
 
-#: src/declarative/Main.qml:902 src/ui/SettingsDialog.cpp:61
+#: src/declarative/Main.qml:933 src/ui/SettingsDialog.cpp:61
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
 msgstr "Videz"
 
-#: src/declarative/Main.qml:910 src/ui/SettingsDialog.cpp:67
+#: src/declarative/Main.qml:941 src/ui/SettingsDialog.cpp:67
 #, kde-format
 msgctxt "@title"
 msgid "Behavior"
 msgstr "Obnašanje"
 
-#: src/declarative/Main.qml:918 src/declarative/Main.qml:970
+#: src/declarative/Main.qml:949 src/declarative/Main.qml:1009
 #: src/ui/SettingsDialog.cpp:70
 #, kde-format
 msgctxt "@title"
 msgid "Terminal"
 msgstr "Terminal"
 
-#: src/declarative/Main.qml:926 src/ui/SettingsDialog.cpp:72
+#: src/declarative/Main.qml:957 src/ui/SettingsDialog.cpp:72
 #, kde-format
 msgctxt "@title"
 msgid "Presets"
 msgstr "Prednastavitve"
 
-#: src/declarative/Main.qml:934
+#: src/declarative/Main.qml:965
 #, kde-format
 msgctxt "@title"
 msgid "Keyboard"
 msgstr "Tipkovnica"
 
-#: src/declarative/Main.qml:1050
+#: src/declarative/Main.qml:1092
 #, kde-format
 msgctxt "@action:button"
 msgid "New Tab with Preset"
 msgstr "Nov zavihek s prednastavitvijo"
 
-#: src/declarative/Main.qml:1112
+#: src/declarative/Main.qml:1154
 #, kde-format
 msgctxt "@action:button"
 msgid "Application Menu"
 msgstr "Meni aplikacije"
 
-#: src/declarative/Main.qml:1360
-#, kde-format
-msgctxt "@info"
-msgid "Process exited with status %1."
-msgstr "Proces se je zaključil s statusom %1."
-
-#: src/declarative/Main.qml:1360
-#, kde-format
-msgctxt "@info"
-msgid "Process finished."
-msgstr "Proces je končan."
-
-#: src/declarative/Main.qml:1419 src/kpart/Part.cpp:1049
+#: src/declarative/Main.qml:1491 src/kpart/Part.cpp:1052
 #, kde-format
 msgctxt "@action"
 msgid "Open Link"
 msgstr "Odpri povezavo"
 
-#: src/declarative/Main.qml:1427 src/kpart/Part.cpp:1053
+#: src/declarative/Main.qml:1499 src/kpart/Part.cpp:1056
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link"
 msgstr "Kopiraj povezavo"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Quit Kwi?"
 msgstr "Naj zapustim Kwi?"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Naj zaprem vse terminale?"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@title:window"
+msgid "Close Tab?"
+msgstr "Zapri zavihek"
+
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Terminal?"
 msgstr "Na zaprem terminal?"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Quit Kwi"
 msgstr "Zapusti Kwi"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Zapri vse terminale"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@action:button"
+msgid "Close Tab"
+msgstr "Zapri zavihek"
+
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Terminal"
 msgstr "Zapri terminal"
 
-#: src/declarative/Main.qml:1527 src/declarative/Main.qml:1607
-#: src/kpart/Part.cpp:341 src/kpart/Part.cpp:1128
+#: src/declarative/Main.qml:1599 src/declarative/Main.qml:1677
+#: src/kpart/Part.cpp:342 src/kpart/Part.cpp:1131
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "Ne sprašuj več"
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will stop commands in all windows."
 msgstr "Zapuščanje bo ustavilo ukaze v vseh oknih."
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Closing this window will stop its running commands."
 msgstr "Zaprtje tega okna bo ustavilo ukaze, ki se v njem izvajajo."
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Closing “%1” will stop its running command."
+msgctxt "@info"
+msgid "Closing “%1” will stop its running commands."
+msgstr "Zaprtje \"%1\" bo ustavilo ukaz, ki se v njem izvaja."
+
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running command."
 msgstr "Zaprtje \"%1\" bo ustavilo ukaz, ki se v njem izvaja."
 
-#: src/declarative/Main.qml:1592
+#: src/declarative/Main.qml:1662
 #, kde-format
 msgctxt "@title:window"
 msgid "Paste Multiple Lines?"
 msgstr "Naj prilepim več vrstic?"
 
-#: src/declarative/Main.qml:1599
+#: src/declarative/Main.qml:1669
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste"
 msgstr "Prilepi"
 
-#: src/declarative/Main.qml:1621
+#: src/declarative/Main.qml:1691
 #, kde-format
 msgctxt "@info"
 msgid "Pasting this text may run commands."
 msgstr "Lepljenje tega besedila lahko sproži izvajanje ukazov."
 
-#: src/declarative/Main.qml:1638
+#: src/declarative/Main.qml:1708
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Paste preview"
 msgstr "Predogled lepljenja"
 
-#: src/declarative/Main.qml:1645
+#: src/declarative/Main.qml:1715
 #, kde-format
 msgctxt "@info"
 msgid "Showing the first character."
@@ -573,89 +712,163 @@ msgstr[1] "Prikazana sta %1 znaka."
 msgstr[2] "Prikazani so %1 znaki."
 msgstr[3] "Prikazanih je %1 znakov."
 
-#: src/declarative/Main.qml:1751
+#: src/declarative/Main.qml:1820
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Tab"
 msgstr "Preimenuj zavihek"
 
-#: src/declarative/Main.qml:1756
+#: src/declarative/Main.qml:1825
 #, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "Preimenuj"
 
-#: src/declarative/Main.qml:1772
+#: src/declarative/Main.qml:1841
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Automatic title"
 msgstr "Samodejni naslov"
 
-#: src/declarative/Main.qml:1773
+#: src/declarative/Main.qml:1842
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tab title"
 msgstr "Naslov zavihka"
 
-#: src/declarative/Main.qml:1780
+#: src/declarative/Main.qml:1849
 #, kde-format
 msgctxt "@info"
 msgid "Leave empty to use the automatic title."
 msgstr "Pustite prazno za uporabo samodejnega naslova."
 
-#: src/declarative/Main.qml:1812
+#: src/declarative/Main.qml:1881
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter links…"
 msgstr "Filtriraj povezave…"
 
-#: src/declarative/Main.qml:1812
+#: src/declarative/Main.qml:1881
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter tabs…"
 msgstr "Filtriraj zavihke…"
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No links in the visible terminal output."
 msgstr "V vidnem izpisu terminala ni povezav."
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No matching links."
 msgstr "Ni ujemajočih se povezav."
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No matching tabs."
 msgstr "Ni ujemajočih se zavihkov."
 
-#: src/declarative/Main.qml:1822
+#: src/declarative/Main.qml:1891
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Link"
 msgstr "Kopiraj povezavo"
 
-#: src/declarative/Main.qml:1871
+#: src/declarative/Main.qml:1940
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Terminal Output"
 msgstr "Shrani izpis terminala"
 
-#: src/declarative/Main.qml:1874
+#: src/declarative/Main.qml:1943
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text files (*.txt)"
 msgstr "Besedilne datoteke (*.txt)"
 
-#: src/declarative/Main.qml:1874
+#: src/declarative/Main.qml:1943
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All files (*)"
 msgstr "Vse datoteke (*)"
+
+#: src/declarative/PaneContent.qml:81
+#, kde-format
+msgctxt "@info"
+msgid "Process exited with status %1."
+msgstr "Proces se je zaključil s statusom %1."
+
+#: src/declarative/PaneContent.qml:81
+#, kde-format
+msgctxt "@info"
+msgid "Process finished."
+msgstr "Proces je končan."
+
+#: src/declarative/PaneHeader.qml:131
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore Panes"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:131
+#, kde-format
+msgctxt "@action:button"
+msgid "Maximize Pane"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:152
+#, kde-format
+msgctxt "@action:button"
+msgid "Pane Options"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:171
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@action:button"
+msgid "Close Pane"
+msgstr "Zapri zavihek"
+
+#: src/declarative/SessionProgress.qml:24
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Progress: %1%"
+msgstr "Napredek: %1%"
+
+#: src/declarative/SessionProgress.qml:24
+#: src/declarative/SessionProgress.qml:28
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "In progress"
+msgstr "V teku"
+
+#: src/declarative/SessionProgress.qml:26
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error: %1%"
+msgstr "Napaka: %1%"
+
+#: src/declarative/SessionProgress.qml:26
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error"
+msgstr "Napaka"
+
+#: src/declarative/SessionProgress.qml:30
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused: %1%"
+msgstr "Zaustavljeno: %1%"
+
+#: src/declarative/SessionProgress.qml:30
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused"
+msgstr "Zaustavljeno"
 
 #: src/declarative/settings/AppearanceSettings.qml:24
 #, kde-format
@@ -1178,12 +1391,10 @@ msgid "user@host:~/Documents $ echo \"Hello, world\""
 msgstr "user@host:~/Documents $ echo \"Hello, world\""
 
 #: src/declarative/settings/ColorSchemeEditor.qml:301
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Bold text:"
+#, kde-format
 msgctxt "@info color scheme preview"
 msgid "Bold text"
-msgstr "Krepko besedilo:"
+msgstr "Krepko besedilo"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:320
 #, kde-format
@@ -1217,20 +1428,16 @@ msgid "Text"
 msgstr "Besedilo"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:365
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Bold text:"
+#, kde-format
 msgctxt "@label:color"
 msgid "Bold text:"
 msgstr "Krepko besedilo:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:367
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Bold text:"
+#, kde-format
 msgctxt "@label:color"
 msgid "Bold Text"
-msgstr "Krepko besedilo:"
+msgstr "Krepko besedilo"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:375
 #, kde-format
@@ -1731,110 +1938,73 @@ msgctxt "@info:accessibility"
 msgid "Terminal"
 msgstr "Terminal"
 
-#: src/declarative/TerminalSearchBar.qml:70
+#: src/declarative/TerminalSearchBar.qml:74
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Find in terminal…"
 msgstr "Najdi v terminalu…"
 
-#: src/declarative/TerminalSearchBar.qml:71
+#: src/declarative/TerminalSearchBar.qml:75
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Find in terminal"
 msgstr "Najdi v terminalu"
 
-#: src/declarative/TerminalSearchBar.qml:135
+#: src/declarative/TerminalSearchBar.qml:142
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Searching terminal output"
 msgstr "Iskanje izhoda terminala"
 
-#: src/declarative/TerminalSearchBar.qml:152
+#: src/declarative/TerminalSearchBar.qml:159
 #, kde-format
 msgctxt "@action:button"
 msgid "Next Match"
 msgstr "Naslednje ujemanje"
 
-#: src/declarative/TerminalSearchBar.qml:166
+#: src/declarative/TerminalSearchBar.qml:173
 #, kde-format
 msgctxt "@action:button"
 msgid "Previous Match"
 msgstr "Prejšnje ujemanje"
 
-#: src/declarative/TerminalSearchBar.qml:180
+#: src/declarative/TerminalSearchBar.qml:187
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Find Bar"
 msgstr "Zapri vrstico iskanja"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity and silence"
 msgstr "Spremljanje dejavnosti in tišine"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity"
 msgstr "Nadzorovanje dejavnosti"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring silence"
 msgstr "Nadzorovanje tišine"
 
-#: src/declarative/TerminalTabButton.qml:34
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Progress: %1%"
-msgstr "Napredek: %1%"
-
-#: src/declarative/TerminalTabButton.qml:34
-#: src/declarative/TerminalTabButton.qml:38
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "In progress"
-msgstr "V teku"
-
-#: src/declarative/TerminalTabButton.qml:36
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Error: %1%"
-msgstr "Napaka: %1%"
-
-#: src/declarative/TerminalTabButton.qml:36
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Error"
-msgstr "Napaka"
-
-#: src/declarative/TerminalTabButton.qml:40
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Paused: %1%"
-msgstr "Zaustavljeno: %1%"
-
-#: src/declarative/TerminalTabButton.qml:40
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Paused"
-msgstr "Zaustavljeno"
-
-#: src/declarative/TerminalTabButton.qml:71
+#: src/declarative/TerminalTabButton.qml:55
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, needs attention"
 msgstr "%1, zahteva pozornost"
 
-#: src/declarative/TerminalTabButton.qml:71 src/kpart/Part.cpp:441
+#: src/declarative/TerminalTabButton.qml:55 src/kpart/Part.cpp:442
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, new output"
 msgstr "%1, nov izpis"
 
-#: src/declarative/TerminalTabButton.qml:133
+#: src/declarative/TerminalTabButton.qml:117
 #, kde-format
 msgctxt "@action:button"
 msgid "Close %1"
@@ -1846,33 +2016,33 @@ msgctxt "@action:button"
 msgid "Scroll Tabs Left"
 msgstr "Pomakni zavihke v levo"
 
-#: src/declarative/TerminalTabs.qml:451
+#: src/declarative/TerminalTabs.qml:490
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll Tabs Right"
 msgstr "Pomakni zavihke v desno"
 
-#: src/DesktopIntegration.cpp:77
+#: src/DesktopIntegration.cpp:79
 #, kde-format
 msgid "Terminal Notification"
 msgstr "Obvestilo terminala"
 
-#: src/DesktopIntegration.cpp:81
+#: src/DesktopIntegration.cpp:83
 #, kde-format
 msgid "Terminal Activity"
 msgstr "Dejavnost v terminalu"
 
-#: src/DesktopIntegration.cpp:81
+#: src/DesktopIntegration.cpp:83
 #, kde-format
 msgid "New output in %1"
 msgstr "Nov izpis v %1"
 
-#: src/DesktopIntegration.cpp:87
+#: src/DesktopIntegration.cpp:89
 #, kde-format
 msgid "Terminal Silence"
 msgstr "Tišina v terminalu"
 
-#: src/DesktopIntegration.cpp:88
+#: src/DesktopIntegration.cpp:90
 #, kde-format
 msgid "No output in %2 for %1 second"
 msgid_plural "No output in %2 for %1 seconds"
@@ -1881,278 +2051,331 @@ msgstr[1] "V %2 ni izpisa že %1 sekundi"
 msgstr[2] "V %2 ni izpisa že %1 sekundah"
 msgstr[3] "V %2 ni izpisa že %1 sekundah"
 
-#: src/DesktopIntegration.cpp:174 src/DesktopIntegration.cpp:200
+#: src/DesktopIntegration.cpp:176 src/DesktopIntegration.cpp:202
 #, kde-format
 msgid "This terminal is no longer available."
 msgstr "Ta terminal ni več na voljo."
 
-#: src/DesktopIntegration.cpp:180
+#: src/DesktopIntegration.cpp:182
 #, kde-format
 msgid "Choose a local file to save terminal output."
 msgstr "Izberite lokalno datoteko za shranjevanje izpisa terminala."
 
-#: src/DesktopIntegration.cpp:190
+#: src/DesktopIntegration.cpp:192
 #, kde-format
 msgid "Could not save terminal output: %1"
 msgstr "Izpisa terminala ni bilo mogoče shraniti: %1"
 
-#: src/DesktopIntegration.cpp:208
+#: src/DesktopIntegration.cpp:210
 #, kde-format
 msgid "The terminal's current folder is no longer available."
 msgstr "Trenutna mapa terminala ni več na voljo."
 
-#: src/DesktopIntegration.cpp:239
+#: src/DesktopIntegration.cpp:241
 #, kde-format
 msgid "Could not launch the desktop application: %1"
 msgstr "Namizne aplikacije ni bilo mogoče zagnati: %1"
 
-#: src/DesktopIntegration.cpp:274
+#: src/DesktopIntegration.cpp:276
 #, kde-format
 msgid "Could not open the link: %1"
 msgstr "Povezave ni bilo mogoče odpreti: %1"
 
-#: src/DesktopIntegration.cpp:283
+#: src/DesktopIntegration.cpp:285
 #, kde-format
 msgid "Terminal Bell"
 msgstr "Zvočni signal terminala"
 
-#: src/DesktopIntegration.cpp:315
+#: src/DesktopIntegration.cpp:317
 #, kde-format
 msgid "Show Terminal"
 msgstr "Prikaži terminal"
 
-#: src/kpart/Part.cpp:126 src/kpart/Part.cpp:143
+#: src/kpart/Part.cpp:127 src/kpart/Part.cpp:144
 #, kde-format
 msgid "Kwi Terminal"
 msgstr "Kwi Terminal"
 
-#: src/kpart/Part.cpp:330
+#: src/kpart/Part.cpp:331
 #, kde-format
 msgid "Paste Multiple Lines?"
 msgstr "Naj prilepim več vrstic?"
 
-#: src/kpart/Part.cpp:331
+#: src/kpart/Part.cpp:332
 #, kde-format
 msgid "Pasting this text may run commands."
 msgstr "Lepljenje tega besedila lahko sproži izvajanje ukazov."
 
-#: src/kpart/Part.cpp:340
+#: src/kpart/Part.cpp:341
 #, kde-format
 msgid "Paste"
 msgstr "Prilepi"
 
-#: src/kpart/Part.cpp:665
+#: src/kpart/Part.cpp:668
 #, kde-format
 msgid "The supplied terminal descriptor is invalid."
 msgstr "Podani opisnik terminala ni veljaven."
 
-#: src/kpart/Part.cpp:770
+#: src/kpart/Part.cpp:773
 #, kde-format
 msgid "Paste Selection"
 msgstr "Prilepi izbor"
 
-#: src/kpart/Part.cpp:835
+#: src/kpart/Part.cpp:838
 #, kde-format
 msgid "Clear Scrollback"
 msgstr "Počisti pomik nazaj"
 
-#: src/kpart/Part.cpp:859
+#: src/kpart/Part.cpp:862
 #, kde-format
 msgid "Reset Zoom"
 msgstr "Ponastavi povečavo"
 
-#: src/kpart/Part.cpp:876
+#: src/kpart/Part.cpp:879
 #, kde-format
 msgid "Monitor for Activity"
 msgstr "Nadzoruj dejavnost"
 
-#: src/kpart/Part.cpp:881
+#: src/kpart/Part.cpp:884
 #, kde-format
 msgid "Monitor for Silence"
 msgstr "Nadzoruj tišino"
 
-#: src/kpart/Part.cpp:887
+#: src/kpart/Part.cpp:890
 #, kde-format
 msgid "New Tab"
 msgstr "Nov zavihek"
 
-#: src/kpart/Part.cpp:891
+#: src/kpart/Part.cpp:894
 #, kde-format
 msgid "Rename Tab…"
 msgstr "Preimenuj zavihek…"
 
-#: src/kpart/Part.cpp:895
+#: src/kpart/Part.cpp:898
 #, kde-format
 msgid "Next Tab"
 msgstr "Naslednji zavihek"
 
-#: src/kpart/Part.cpp:903
+#: src/kpart/Part.cpp:906
 #, kde-format
 msgid "Previous Tab"
 msgstr "Prejšnji zavihek"
 
-#: src/kpart/Part.cpp:911
+#: src/kpart/Part.cpp:914
 #, kde-format
 msgid "Close Tab"
 msgstr "Zapri zavihek"
 
-#: src/kpart/Part.cpp:915
+#: src/kpart/Part.cpp:918
 #, kde-format
 msgid "Configure Kwi…"
 msgstr "Nastavitve Kwi …"
 
-#: src/kpart/Part.cpp:920
+#: src/kpart/Part.cpp:923
 #, kde-format
 msgid "Manage Presets…"
 msgstr "Upravljaj prednastavitve …"
 
-#: src/kpart/Part.cpp:924
+#: src/kpart/Part.cpp:927
 #, kde-format
 msgid "Edit Current Preset…"
 msgstr "Uredi trenutno prednastavitev …"
 
-#: src/kpart/Part.cpp:991
+#: src/kpart/Part.cpp:994
 #, kde-format
 msgid "Rename Tab"
 msgstr "Preimenuj zavihek"
 
-#: src/kpart/Part.cpp:992
+#: src/kpart/Part.cpp:995
 #, kde-format
 msgid "Tab name (leave empty to use the automatic title):"
 msgstr "Ime zavihka (pustite prazno za samodejni naslov):"
 
-#: src/kpart/Part.cpp:1098
+#: src/kpart/Part.cpp:1101
 #, kde-format
 msgid "Save Terminal Output"
 msgstr "Shrani izpis terminala"
 
-#: src/kpart/Part.cpp:1103
+#: src/kpart/Part.cpp:1106
 #, kde-format
 msgid "Text Files (*.txt)"
 msgstr "Besedilne datoteke (*.txt)"
 
-#: src/kpart/Part.cpp:1118
+#: src/kpart/Part.cpp:1121
 #, kde-format
 msgid "Close Running Command?"
 msgstr "Zapri tekoči ukaz?"
 
-#: src/kpart/Part.cpp:1125
+#: src/kpart/Part.cpp:1128
 #, kde-format
 msgid "Closing “%1” will stop its running command."
 msgstr "Zaprtje \"%1\" bo ustavilo ukaz, ki se v njem izvaja."
 
-#: src/kpart/Part.cpp:1126
+#: src/kpart/Part.cpp:1129
 #, kde-format
 msgid "Close Terminal"
 msgstr "Zapri terminal"
 
-#: src/main.cpp:33
+#: src/main.cpp:57
 #, kde-format
 msgid "-e requires a program."
 msgstr "-e zahteva program."
 
-#: src/main.cpp:37
+#: src/main.cpp:61
 #, kde-format
 msgid "--preset requires a preset name."
 msgstr "--preset zahteva ime prednastavitve."
 
-#: src/main.cpp:83
+#: src/main.cpp:68
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--split requires --target."
+msgstr "--preset zahteva ime prednastavitve."
+
+#: src/main.cpp:72
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--target requires --split."
+msgstr "--preset zahteva ime prednastavitve."
+
+#: src/main.cpp:77
+#, kde-format
+msgid "Unknown split direction: %1."
+msgstr ""
+
+#: src/main.cpp:81
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--target requires a valid session ID."
+msgstr "--preset zahteva ime prednastavitve."
+
+#: src/main.cpp:85
+#, kde-format
+msgid ""
+"--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
+msgstr ""
+
+#: src/main.cpp:134
 #, kde-format
 msgid "Kwi"
 msgstr "Kwi"
 
-#: src/main.cpp:85
+#: src/main.cpp:136
 #, kde-format
 msgid "A modern and fast terminal"
 msgstr "Sodoben in hiter terminal"
 
-#: src/main.cpp:87
+#: src/main.cpp:138
 #, kde-format
 msgid "© 2026 Kwi contributors"
 msgstr "© 2026 Sodelavci projekta Kwi"
 
-#: src/main.cpp:90
+#: src/main.cpp:141
 #, kde-format
 msgid "Ghostty"
 msgstr "Ghostty"
 
-#: src/main.cpp:91
+#: src/main.cpp:142
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Matjaž Jeran"
 
-#: src/main.cpp:91
+#: src/main.cpp:142
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "matjaz.jeran@amis.net"
 
-#: src/main.cpp:100
+#: src/main.cpp:151
 #, kde-format
 msgid "Start in this directory."
 msgstr "Zaženi v tem imeniku."
 
-#: src/main.cpp:100
+#: src/main.cpp:151
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "directory"
 msgstr "imenik"
 
-#: src/main.cpp:101
+#: src/main.cpp:152
 #, kde-format
 msgid "Start with this terminal preset."
 msgstr "Zaženi s to prednastavitvijo terminala."
 
-#: src/main.cpp:101
+#: src/main.cpp:152
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "name"
 msgstr "ime"
 
-#: src/main.cpp:102
+#: src/main.cpp:153
 #, kde-format
 msgid "Keep the terminal open after its command exits."
 msgstr "Ohrani terminal odprt po zaključku izvajanja ukaza."
 
-#: src/main.cpp:103
+#: src/main.cpp:154
 #, kde-format
 msgid "Open a tab in the most recently active window."
 msgstr "Odpre zavihek v nazadnje aktivnem oknu."
 
-#: src/main.cpp:104
+#: src/main.cpp:155
 #, kde-format
 msgid "Open the window in full screen."
 msgstr "Odpre okno v celozaslonskem načinu."
 
-#: src/main.cpp:106
+#: src/main.cpp:157
+#, kde-format
+msgid "Split the target pane (%1)."
+msgstr ""
+
+#: src/main.cpp:158
+#, fuzzy, kde-format
+#| msgctxt "@info:shell command-line argument"
+#| msgid "directory"
+msgctxt "@info:shell command-line argument"
+msgid "direction"
+msgstr "imenik"
+
+#: src/main.cpp:160
+#, kde-format
+msgid "Target the pane identified by %1."
+msgstr ""
+
+#: src/main.cpp:161
+#, kde-format
+msgctxt "@info:shell command-line argument"
+msgid "id"
+msgstr ""
+
+#: src/main.cpp:163
 #, kde-format
 msgid "Set the initial tab title."
 msgstr "Nastavi začetni naslov zavihka."
 
-#: src/main.cpp:106
+#: src/main.cpp:163
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "title"
 msgstr "naslov"
 
-#: src/main.cpp:107
+#: src/main.cpp:164
 #, kde-format
 msgid "Run the specified program."
 msgstr "Zažene določen program."
 
-#: src/main.cpp:108
+#: src/main.cpp:165
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "program"
 msgstr "program"
 
-#: src/main.cpp:109
+#: src/main.cpp:166
 #, kde-format
 msgid "Optional program and its arguments."
 msgstr "Izbirni program in njegovi argumenti."
 
-#: src/main.cpp:110
+#: src/main.cpp:167
 #, kde-format
 msgctxt "@info:shell command-line syntax"
 msgid "[program [arguments…]]"
@@ -2464,15 +2687,22 @@ msgctxt "@title:menu"
 msgid "Search for '%1' with"
 msgstr "Išči '%1' z"
 
-#: src/WindowManager.cpp:332
+#: src/WindowManager.cpp:464
 #, kde-format
 msgid "Could not initialize terminal graphics: %1"
 msgstr "Grafike terminala ni bilo mogoče inicializirati: %1"
 
-#: src/WindowManager.cpp:555
+#: src/WindowManager.cpp:687
 #, kde-format
 msgid "The terminal preset %1 is not available."
 msgstr "Prednastavitev terminala »%1« ni na voljo."
+
+#: src/WindowManager.cpp:713
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "The terminal preset is no longer available."
+msgid "The target terminal pane is no longer available."
+msgstr "Prednastavitev terminala ni več na voljo."
 
 #~ msgctxt ""
 #~ "src/declarative/Main.qml:918 src/declarative/Main.qml:970 src/ui/"

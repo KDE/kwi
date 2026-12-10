@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:11+0000\n"
-"PO-Revision-Date: 2026-11-24 09:58+0100\n"
+"POT-Creation-Date: 2026-12-10 01:07+0000\n"
+"PO-Revision-Date: 2026-12-09 17:06+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -166,13 +166,13 @@ msgctxt "@action"
 msgid "Last Used Tabs (Reverse)"
 msgstr "Schede di utilizzate di recente (inverso)"
 
-#: src/declarative/ActionDefinitions.qml:31 src/kpart/Part.cpp:1021
+#: src/declarative/ActionDefinitions.qml:31 src/kpart/Part.cpp:1024
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr "Sposta la scheda a sinistra"
 
-#: src/declarative/ActionDefinitions.qml:32 src/kpart/Part.cpp:1026
+#: src/declarative/ActionDefinitions.qml:32 src/kpart/Part.cpp:1029
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Right"
@@ -207,136 +207,259 @@ msgstr "Passa alla scheda %1"
 #: src/declarative/ActionDefinitions.qml:48
 #, kde-format
 msgctxt "@title:group"
+msgid "Panes"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:50
+#, fuzzy, kde-format
+#| msgid "Solarized Light"
+msgctxt "@action"
+msgid "Split Right"
+msgstr "Solarizzato chiaro"
+
+#: src/declarative/ActionDefinitions.qml:51
+#, kde-format
+msgctxt "@action"
+msgid "Split Below"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:52
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Close Tab"
+msgctxt "@action"
+msgid "Close Pane"
+msgstr "Chiudi scheda"
+
+#: src/declarative/ActionDefinitions.qml:53
+#, kde-format
+msgctxt "@action"
+msgid "Maximize Pane"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:54
+#, kde-format
+msgctxt "@action"
+msgid "Equalize Panes"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:55
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Detach Tab"
+msgctxt "@action"
+msgid "Detach Pane"
+msgstr "Sgancia scheda"
+
+#: src/declarative/ActionDefinitions.qml:56
+#, kde-format
+msgctxt "@action"
+msgid "Move Pane to New Tab"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:57
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Next Tab"
+msgctxt "@action"
+msgid "Next Pane"
+msgstr "Scheda successiva"
+
+#: src/declarative/ActionDefinitions.qml:58
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Previous Tab"
+msgctxt "@action"
+msgid "Previous Pane"
+msgstr "Scheda precedente"
+
+#: src/declarative/ActionDefinitions.qml:59
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Left"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:60
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Right"
+msgctxt "@action"
+msgid "Focus Pane Right"
+msgstr "Sposta la scheda a destra"
+
+#: src/declarative/ActionDefinitions.qml:61
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Up"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:62
+#, kde-format
+msgctxt "@action"
+msgid "Focus Pane Down"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:63
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Left"
+msgctxt "@action"
+msgid "Move Divider Left"
+msgstr "Sposta la scheda a sinistra"
+
+#: src/declarative/ActionDefinitions.qml:64
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tab Right"
+msgctxt "@action"
+msgid "Move Divider Right"
+msgstr "Sposta la scheda a destra"
+
+#: src/declarative/ActionDefinitions.qml:65
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Up"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:66
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Down"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:71
+#, kde-format
+msgctxt "@title:group"
 msgid "Terminal"
 msgstr "Terminale"
 
-#: src/declarative/ActionDefinitions.qml:50
+#: src/declarative/ActionDefinitions.qml:73
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "Copia"
 
-#: src/declarative/ActionDefinitions.qml:51
+#: src/declarative/ActionDefinitions.qml:74
 #, kde-format
 msgctxt "@action"
 msgid "Paste"
 msgstr "Incolla"
 
-#: src/declarative/ActionDefinitions.qml:52
+#: src/declarative/ActionDefinitions.qml:75
 #, kde-format
 msgctxt "@action"
 msgid "Paste Selection"
 msgstr "Incolla selezione"
 
-#: src/declarative/ActionDefinitions.qml:53
+#: src/declarative/ActionDefinitions.qml:76
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "Seleziona tutto"
 
-#: src/declarative/ActionDefinitions.qml:54
+#: src/declarative/ActionDefinitions.qml:77
 #, kde-format
 msgctxt "@action"
 msgid "Keyboard Selection Mode"
 msgstr "Modalità di selezione da tastiera"
 
-#: src/declarative/ActionDefinitions.qml:55 src/kpart/Part.cpp:832
+#: src/declarative/ActionDefinitions.qml:78 src/kpart/Part.cpp:835
 #, kde-format
 msgctxt "@action"
 msgid "Save Output As…"
 msgstr "Salva output come…"
 
-#: src/declarative/ActionDefinitions.qml:56
+#: src/declarative/ActionDefinitions.qml:79
 #, kde-format
 msgctxt "@action"
 msgid "Clear Scrollback"
 msgstr "Pulisci scorrimento"
 
-#: src/declarative/ActionDefinitions.qml:57 src/kpart/Part.cpp:841
+#: src/declarative/ActionDefinitions.qml:80 src/kpart/Part.cpp:844
 #, kde-format
 msgctxt "@action"
 msgid "Reset Terminal"
 msgstr "Ripristina terminale"
 
-#: src/declarative/ActionDefinitions.qml:58
+#: src/declarative/ActionDefinitions.qml:81
 #, kde-format
 msgctxt "@action"
 msgid "Find…"
 msgstr "Trova…"
 
-#: src/declarative/ActionDefinitions.qml:63
+#: src/declarative/ActionDefinitions.qml:86
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "Ripristina ingrandimento"
 
-#: src/declarative/ActionDefinitions.qml:64 src/kpart/Part.cpp:784
+#: src/declarative/ActionDefinitions.qml:87 src/kpart/Part.cpp:787
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Line"
 msgstr "Scorri verso l'alto di una riga"
 
-#: src/declarative/ActionDefinitions.qml:65 src/kpart/Part.cpp:790
+#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Line"
 msgstr "Scorri verso il basso di una riga"
 
-#: src/declarative/ActionDefinitions.qml:66 src/kpart/Part.cpp:796
+#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:799
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Page"
 msgstr "Scorri verso l'alto di una pagina"
 
-#: src/declarative/ActionDefinitions.qml:67 src/kpart/Part.cpp:802
+#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:805
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Page"
 msgstr "Scorri verso il basso di una pagina"
 
-#: src/declarative/ActionDefinitions.qml:68
+#: src/declarative/ActionDefinitions.qml:91
 #, kde-format
 msgctxt "@action"
 msgid "Previous Prompt"
 msgstr "Prompt precedente"
 
-#: src/declarative/ActionDefinitions.qml:69
+#: src/declarative/ActionDefinitions.qml:92
 #, kde-format
 msgctxt "@action"
 msgid "Next Prompt"
 msgstr "Prompt successivo"
 
-#: src/declarative/ActionDefinitions.qml:70 src/kpart/Part.cpp:756
+#: src/declarative/ActionDefinitions.qml:93 src/kpart/Part.cpp:759
 #, kde-format
 msgctxt "@action"
 msgid "Copy Last Command Output"
 msgstr "Copia l'output dell'ultimo comando"
 
-#: src/declarative/ActionDefinitions.qml:71 src/kpart/Part.cpp:865
+#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:868
 #, kde-format
 msgctxt "@action"
 msgid "Open Current Directory"
 msgstr "Apri cartella attuale"
 
-#: src/declarative/ActionDefinitions.qml:72
+#: src/declarative/ActionDefinitions.qml:95
 #, kde-format
 msgctxt "@action"
 msgid "Open Link…"
 msgstr "Apri collegamento…"
 
-#: src/declarative/ActionDefinitions.qml:73 src/kpart/Part.cpp:869
+#: src/declarative/ActionDefinitions.qml:96 src/kpart/Part.cpp:872
 #, kde-format
 msgctxt "@action"
 msgid "Read-Only Terminal"
 msgstr "Terminale in sola lettura"
 
-#: src/declarative/ActionDefinitions.qml:74
+#: src/declarative/ActionDefinitions.qml:97
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Activity"
 msgstr "Controlla attività"
 
-#: src/declarative/ActionDefinitions.qml:75
+#: src/declarative/ActionDefinitions.qml:98
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Silence"
@@ -348,25 +471,25 @@ msgctxt "@action:inmenu"
 msgid "Configure Web Shortcuts…"
 msgstr "Configura le scorciatoie web…"
 
-#: src/declarative/Main.qml:66
+#: src/declarative/Main.qml:68
 #, kde-format
 msgctxt "@info"
 msgid "The terminal preset is no longer available."
 msgstr "La preimpostazione del terminale non è più disponibile."
 
-#: src/declarative/Main.qml:73 src/declarative/Main.qml:790
+#: src/declarative/Main.qml:75 src/declarative/Main.qml:808
 #, kde-format
 msgctxt "@title:menu"
 msgid "New Tab with Preset"
 msgstr "Nuova scheda con preimpostazione"
 
-#: src/declarative/Main.qml:96 src/declarative/Main.qml:812
+#: src/declarative/Main.qml:98 src/declarative/Main.qml:830
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage Presets…"
 msgstr "Gestisci le preimpostazioni…"
 
-#: src/declarative/Main.qml:552 src/kpart/Part.cpp:758
+#: src/declarative/Main.qml:570 src/kpart/Part.cpp:761
 #, kde-format
 msgctxt "@info"
 msgid "No command output is marked by the shell in retained history."
@@ -374,165 +497,173 @@ msgstr ""
 "L'output dei comandi non viene registrato dalla shell nella cronologia "
 "conservata."
 
-#: src/declarative/Main.qml:782
+#: src/declarative/Main.qml:800
 #, kde-format
 msgctxt "@title:menu"
 msgid "File"
 msgstr "File"
 
-#: src/declarative/Main.qml:826 src/declarative/Main.qml:1186
+#: src/declarative/Main.qml:845 src/declarative/Main.qml:1244
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
 msgstr "Modifica"
 
-#: src/declarative/Main.qml:831 src/declarative/Main.qml:1276
+#: src/declarative/Main.qml:850 src/declarative/Main.qml:1334
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
 msgstr "Visualizza"
 
-#: src/declarative/Main.qml:834 src/declarative/Main.qml:1144
+#: src/declarative/Main.qml:853 src/declarative/Main.qml:1188
 #, kde-format
 msgctxt "@title:menu"
 msgid "Tabs"
 msgstr "Schede"
 
-#: src/declarative/Main.qml:839 src/declarative/Main.qml:1228
+#: src/declarative/Main.qml:858 src/declarative/Main.qml:1286
 #, kde-format
 msgctxt "@title:menu"
 msgid "Output"
 msgstr "Output"
 
-#: src/declarative/Main.qml:852
+#: src/declarative/Main.qml:871 src/declarative/Main.qml:1230
+#, kde-format
+msgctxt "@title:menu"
+msgid "Panes"
+msgstr ""
+
+#: src/declarative/Main.qml:885
 #, kde-format
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Impostazioni"
 
-#: src/declarative/Main.qml:859
+#: src/declarative/Main.qml:892
 #, kde-format
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "Aiuto"
 
-#: src/declarative/Main.qml:902 src/ui/SettingsDialog.cpp:61
+#: src/declarative/Main.qml:933 src/ui/SettingsDialog.cpp:61
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
 msgstr "Aspetto"
 
-#: src/declarative/Main.qml:910 src/ui/SettingsDialog.cpp:67
+#: src/declarative/Main.qml:941 src/ui/SettingsDialog.cpp:67
 #, kde-format
 msgctxt "@title"
 msgid "Behavior"
 msgstr "Comportamento"
 
-#: src/declarative/Main.qml:918 src/declarative/Main.qml:970
+#: src/declarative/Main.qml:949 src/declarative/Main.qml:1009
 #: src/ui/SettingsDialog.cpp:70
 #, kde-format
 msgctxt "@title"
 msgid "Terminal"
 msgstr "Terminale"
 
-#: src/declarative/Main.qml:926 src/ui/SettingsDialog.cpp:72
+#: src/declarative/Main.qml:957 src/ui/SettingsDialog.cpp:72
 #, kde-format
 msgctxt "@title"
 msgid "Presets"
 msgstr "Preimpostazioni"
 
-#: src/declarative/Main.qml:934
+#: src/declarative/Main.qml:965
 #, kde-format
 msgctxt "@title"
 msgid "Keyboard"
 msgstr "Tastiera"
 
-#: src/declarative/Main.qml:1050
+#: src/declarative/Main.qml:1092
 #, kde-format
 msgctxt "@action:button"
 msgid "New Tab with Preset"
 msgstr "Nuova scheda con preimpostazione"
 
-#: src/declarative/Main.qml:1112
+#: src/declarative/Main.qml:1154
 #, kde-format
 msgctxt "@action:button"
 msgid "Application Menu"
 msgstr "Menu dell'applicazione"
 
-#: src/declarative/Main.qml:1360
-#, kde-format
-msgctxt "@info"
-msgid "Process exited with status %1."
-msgstr "Il processo è terminato con stato %1."
-
-#: src/declarative/Main.qml:1360
-#, kde-format
-msgctxt "@info"
-msgid "Process finished."
-msgstr "Processo terminato."
-
-#: src/declarative/Main.qml:1419 src/kpart/Part.cpp:1049
+#: src/declarative/Main.qml:1491 src/kpart/Part.cpp:1052
 #, kde-format
 msgctxt "@action"
 msgid "Open Link"
 msgstr "Apri collegamento"
 
-#: src/declarative/Main.qml:1427 src/kpart/Part.cpp:1053
+#: src/declarative/Main.qml:1499 src/kpart/Part.cpp:1056
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link"
 msgstr "Copia collegamento"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Quit Kwi?"
 msgstr "Vuoi chiudere Kwi?"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Vuoi chiudere tutti i terminali?"
 
-#: src/declarative/Main.qml:1511
+#: src/declarative/Main.qml:1583
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@title:window"
+msgid "Close Tab?"
+msgstr "Chiudi scheda"
+
+#: src/declarative/Main.qml:1583
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Terminal?"
 msgstr "Vuoi chiudere il terminale?"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Quit Kwi"
 msgstr "Esci da Kwi"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Chiudi tutti i terminali"
 
-#: src/declarative/Main.qml:1519
+#: src/declarative/Main.qml:1591
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@action:button"
+msgid "Close Tab"
+msgstr "Chiudi scheda"
+
+#: src/declarative/Main.qml:1591
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Terminal"
 msgstr "Chiudi terminale"
 
-#: src/declarative/Main.qml:1527 src/declarative/Main.qml:1607
-#: src/kpart/Part.cpp:341 src/kpart/Part.cpp:1128
+#: src/declarative/Main.qml:1599 src/declarative/Main.qml:1677
+#: src/kpart/Part.cpp:342 src/kpart/Part.cpp:1131
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "Non chiedere più"
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will stop commands in all windows."
 msgstr "L'uscita interromperà i comandi in tutte le finestre."
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Closing this window will stop its running commands."
@@ -540,37 +671,45 @@ msgstr ""
 "La chiusura di questa finestra interromperà i comandi in esecuzione al suo "
 "interno."
 
-#: src/declarative/Main.qml:1540
+#: src/declarative/Main.qml:1612
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Closing “%1” will stop its running command."
+msgctxt "@info"
+msgid "Closing “%1” will stop its running commands."
+msgstr "La chiusura di «%1» interromperà il comando in esecuzione."
+
+#: src/declarative/Main.qml:1612
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running command."
 msgstr "La chiusura di «%1» interromperà il comando in esecuzione."
 
-#: src/declarative/Main.qml:1592
+#: src/declarative/Main.qml:1662
 #, kde-format
 msgctxt "@title:window"
 msgid "Paste Multiple Lines?"
 msgstr "Vuoi incollare più righe?"
 
-#: src/declarative/Main.qml:1599
+#: src/declarative/Main.qml:1669
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste"
 msgstr "Incolla"
 
-#: src/declarative/Main.qml:1621
+#: src/declarative/Main.qml:1691
 #, kde-format
 msgctxt "@info"
 msgid "Pasting this text may run commands."
 msgstr "Incollare questo testo potrebbe eseguire dei comandi."
 
-#: src/declarative/Main.qml:1638
+#: src/declarative/Main.qml:1708
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Paste preview"
 msgstr "Anteprima del contenuto da incollare"
 
-#: src/declarative/Main.qml:1645
+#: src/declarative/Main.qml:1715
 #, kde-format
 msgctxt "@info"
 msgid "Showing the first character."
@@ -578,89 +717,163 @@ msgid_plural "Showing the first %1 characters."
 msgstr[0] "Visualizzazione del primo carattere."
 msgstr[1] "Visualizzazione dei primi %1 caratteri."
 
-#: src/declarative/Main.qml:1751
+#: src/declarative/Main.qml:1820
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Tab"
 msgstr "Rinomina scheda"
 
-#: src/declarative/Main.qml:1756
+#: src/declarative/Main.qml:1825
 #, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "Rinomina"
 
-#: src/declarative/Main.qml:1772
+#: src/declarative/Main.qml:1841
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Automatic title"
 msgstr "Titolo automatico"
 
-#: src/declarative/Main.qml:1773
+#: src/declarative/Main.qml:1842
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tab title"
 msgstr "Titolo della scheda"
 
-#: src/declarative/Main.qml:1780
+#: src/declarative/Main.qml:1849
 #, kde-format
 msgctxt "@info"
 msgid "Leave empty to use the automatic title."
 msgstr "Lascia vuoto per utilizzare il titolo automatico."
 
-#: src/declarative/Main.qml:1812
+#: src/declarative/Main.qml:1881
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter links…"
 msgstr "Filtra i collegamenti…"
 
-#: src/declarative/Main.qml:1812
+#: src/declarative/Main.qml:1881
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter tabs…"
 msgstr "Filtra le schede…"
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No links in the visible terminal output."
 msgstr "Nessun collegamento nell'output visibile del terminale."
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No matching links."
 msgstr "Nessun collegamento corrispondente."
 
-#: src/declarative/Main.qml:1813
+#: src/declarative/Main.qml:1882
 #, kde-format
 msgctxt "@info"
 msgid "No matching tabs."
 msgstr "Nessuna scheda corrispondente."
 
-#: src/declarative/Main.qml:1822
+#: src/declarative/Main.qml:1891
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Link"
 msgstr "Copia collegamento"
 
-#: src/declarative/Main.qml:1871
+#: src/declarative/Main.qml:1940
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Terminal Output"
 msgstr "Salva output del terminale"
 
-#: src/declarative/Main.qml:1874
+#: src/declarative/Main.qml:1943
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text files (*.txt)"
 msgstr "File di testo (*.txt)"
 
-#: src/declarative/Main.qml:1874
+#: src/declarative/Main.qml:1943
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All files (*)"
 msgstr "Tutti i file (*)"
+
+#: src/declarative/PaneContent.qml:81
+#, kde-format
+msgctxt "@info"
+msgid "Process exited with status %1."
+msgstr "Il processo è terminato con stato %1."
+
+#: src/declarative/PaneContent.qml:81
+#, kde-format
+msgctxt "@info"
+msgid "Process finished."
+msgstr "Processo terminato."
+
+#: src/declarative/PaneHeader.qml:131
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore Panes"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:131
+#, kde-format
+msgctxt "@action:button"
+msgid "Maximize Pane"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:152
+#, kde-format
+msgctxt "@action:button"
+msgid "Pane Options"
+msgstr ""
+
+#: src/declarative/PaneHeader.qml:171
+#, fuzzy, kde-format
+#| msgid "Close Tab"
+msgctxt "@action:button"
+msgid "Close Pane"
+msgstr "Chiudi scheda"
+
+#: src/declarative/SessionProgress.qml:24
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Progress: %1%"
+msgstr "Avanzamento: %1%"
+
+#: src/declarative/SessionProgress.qml:24
+#: src/declarative/SessionProgress.qml:28
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "In progress"
+msgstr "In corso"
+
+#: src/declarative/SessionProgress.qml:26
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error: %1%"
+msgstr "Errore: %1%"
+
+#: src/declarative/SessionProgress.qml:26
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error"
+msgstr "Errore"
+
+#: src/declarative/SessionProgress.qml:30
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused: %1%"
+msgstr "In pausa: %1%"
+
+#: src/declarative/SessionProgress.qml:30
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused"
+msgstr "In pausa"
 
 #: src/declarative/settings/AppearanceSettings.qml:24
 #, kde-format
@@ -690,27 +903,25 @@ msgstr "Carattere:"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Bold text:"
-msgstr ""
+msgstr "Testo in grassetto:"
 
 #: src/declarative/settings/AppearanceSettings.qml:86
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font"
-msgstr ""
+msgstr "Carattere in grassetto"
 
 #: src/declarative/settings/AppearanceSettings.qml:87
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bright colors"
-msgstr "Giallo chiaro"
+msgstr "Colori vivaci"
 
 #: src/declarative/settings/AppearanceSettings.qml:88
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font and bright colors"
-msgstr ""
+msgstr "Carattere in grassetto e colori vivaci"
 
 #: src/declarative/settings/AppearanceSettings.qml:99
 #, kde-format
@@ -801,20 +1012,16 @@ msgid "Blur"
 msgstr "Sfocatura"
 
 #: src/declarative/settings/AppearanceSettings.qml:310
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@title:group"
 msgid "Scrollbar"
-msgstr "Scorrimento"
+msgstr "Barra di scorrimento"
 
 #: src/declarative/settings/AppearanceSettings.qml:316
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show scrollbar"
-msgstr "Scorrimento"
+msgstr "Mostra la barra di scorrimento"
 
 #: src/declarative/settings/AppearanceSettings.qml:329
 #, kde-format
@@ -1077,76 +1284,58 @@ msgid "Bright White"
 msgstr "Bianco intenso"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Black"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Black"
-msgstr "Nero intenso"
+msgstr "Nero tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Red"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Red"
-msgstr "Rosso chiaro"
+msgstr "Rosso tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Green"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Green"
-msgstr "Verde chiaro"
+msgstr "Verde tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Yellow"
-msgstr "Giallo chiaro"
+msgstr "Giallo tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Blue"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Blue"
-msgstr "Blu chiaro"
+msgstr "Blu tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Magenta"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Magenta"
-msgstr "Magenta chiaro"
+msgstr "Magenta tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Cyan"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Cyan"
-msgstr "Ciano chiaro"
+msgstr "Ciano tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright White"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint White"
-msgstr "Bianco intenso"
+msgstr "Bianco tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@info:accessibility"
-#| msgid "Current color: %1. Opens a color chooser."
+#, kde-format
 msgctxt "@info:accessibility"
 msgid "Uses the normal color, %1. Opens a color chooser."
-msgstr "Colore attuale: %1. Apre un selettore dei colori."
+msgstr "Utilizza il colore normale, %1. Apre un selettore del colore."
 
 #: src/declarative/settings/ColorSchemeEditor.qml:44
 #, kde-format
@@ -1158,13 +1347,13 @@ msgstr "Colore attuale: %1. Apre un selettore dei colori."
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uses the normal color"
-msgstr ""
+msgstr "Utilizza il colore normale"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:102
 #, kde-format
 msgctxt "@action:button %1 is a color name"
 msgid "Use normal color for %1"
-msgstr ""
+msgstr "Usa il colore normale per %1"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:130
 #, kde-format
@@ -1214,7 +1403,7 @@ msgstr "utente@host:~/Documenti $ echo \"Ciao mondo\""
 #, kde-format
 msgctxt "@info color scheme preview"
 msgid "Bold text"
-msgstr ""
+msgstr "Testo in grassetto"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:320
 #, kde-format
@@ -1251,27 +1440,25 @@ msgstr "Testo"
 #, kde-format
 msgctxt "@label:color"
 msgid "Bold text:"
-msgstr ""
+msgstr "Testo in grassetto:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:367
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Text"
+#, kde-format
 msgctxt "@label:color"
 msgid "Bold Text"
-msgstr "Testo"
+msgstr "Testo in grassetto"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:375
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint text:"
-msgstr ""
+msgstr "Testo poco visibile:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:377
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Text"
-msgstr ""
+msgstr "Testo poco visibile"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:383
 #, kde-format
@@ -1292,20 +1479,16 @@ msgid "Background"
 msgstr "Sfondo"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:393
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background:"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint background:"
-msgstr "Sfondo:"
+msgstr "Sfondo tenue:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:395
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Background"
-msgstr "Sfondo"
+msgstr "Sfondo tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:400
 #, kde-format
@@ -1329,7 +1512,7 @@ msgstr "Intenso"
 #, kde-format
 msgctxt "@label:column"
 msgid "Faint"
-msgstr ""
+msgstr "Tenue"
 
 #: src/declarative/settings/PresetsSettings.qml:23
 #, kde-format
@@ -1763,110 +1946,73 @@ msgctxt "@info:accessibility"
 msgid "Terminal"
 msgstr "Terminale"
 
-#: src/declarative/TerminalSearchBar.qml:70
+#: src/declarative/TerminalSearchBar.qml:74
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Find in terminal…"
 msgstr "Trova nel terminale…"
 
-#: src/declarative/TerminalSearchBar.qml:71
+#: src/declarative/TerminalSearchBar.qml:75
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Find in terminal"
 msgstr "Trova nel terminale"
 
-#: src/declarative/TerminalSearchBar.qml:135
+#: src/declarative/TerminalSearchBar.qml:142
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Searching terminal output"
 msgstr "Ricerca nell'output del terminale"
 
-#: src/declarative/TerminalSearchBar.qml:152
+#: src/declarative/TerminalSearchBar.qml:159
 #, kde-format
 msgctxt "@action:button"
 msgid "Next Match"
 msgstr "Corrispondenza successiva"
 
-#: src/declarative/TerminalSearchBar.qml:166
+#: src/declarative/TerminalSearchBar.qml:173
 #, kde-format
 msgctxt "@action:button"
 msgid "Previous Match"
 msgstr "Corrispondenza precedente"
 
-#: src/declarative/TerminalSearchBar.qml:180
+#: src/declarative/TerminalSearchBar.qml:187
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Find Bar"
 msgstr "Chiudi la barra di ricerca"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity and silence"
 msgstr "Controllo dell'attività e dell'inattività"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring activity"
 msgstr "Controllo dell'attività"
 
-#: src/declarative/TerminalTabButton.qml:26
+#: src/declarative/TerminalTabButton.qml:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Monitoring silence"
 msgstr "Controllo dell'inattività"
 
-#: src/declarative/TerminalTabButton.qml:34
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Progress: %1%"
-msgstr "Avanzamento: %1%"
-
-#: src/declarative/TerminalTabButton.qml:34
-#: src/declarative/TerminalTabButton.qml:38
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "In progress"
-msgstr "In corso"
-
-#: src/declarative/TerminalTabButton.qml:36
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Error: %1%"
-msgstr "Errore: %1%"
-
-#: src/declarative/TerminalTabButton.qml:36
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Error"
-msgstr "Errore"
-
-#: src/declarative/TerminalTabButton.qml:40
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Paused: %1%"
-msgstr "In pausa: %1%"
-
-#: src/declarative/TerminalTabButton.qml:40
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Paused"
-msgstr "In pausa"
-
-#: src/declarative/TerminalTabButton.qml:71
+#: src/declarative/TerminalTabButton.qml:55
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, needs attention"
 msgstr "%1, richiede attenzione"
 
-#: src/declarative/TerminalTabButton.qml:71 src/kpart/Part.cpp:441
+#: src/declarative/TerminalTabButton.qml:55 src/kpart/Part.cpp:442
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "%1, new output"
 msgstr "%1, nuovo output"
 
-#: src/declarative/TerminalTabButton.qml:133
+#: src/declarative/TerminalTabButton.qml:117
 #, kde-format
 msgctxt "@action:button"
 msgid "Close %1"
@@ -1878,311 +2024,364 @@ msgctxt "@action:button"
 msgid "Scroll Tabs Left"
 msgstr "Scorri le schede verso sinistra"
 
-#: src/declarative/TerminalTabs.qml:451
+#: src/declarative/TerminalTabs.qml:490
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll Tabs Right"
 msgstr "Scorri le schede verso destra"
 
-#: src/DesktopIntegration.cpp:77
+#: src/DesktopIntegration.cpp:79
 #, kde-format
 msgid "Terminal Notification"
 msgstr "Notifica del terminale"
 
-#: src/DesktopIntegration.cpp:81
+#: src/DesktopIntegration.cpp:83
 #, kde-format
 msgid "Terminal Activity"
 msgstr "Attività del terminale"
 
-#: src/DesktopIntegration.cpp:81
+#: src/DesktopIntegration.cpp:83
 #, kde-format
 msgid "New output in %1"
 msgstr "Nuovo output in %1"
 
-#: src/DesktopIntegration.cpp:87
+#: src/DesktopIntegration.cpp:89
 #, kde-format
 msgid "Terminal Silence"
 msgstr "Inattività terminale"
 
-#: src/DesktopIntegration.cpp:88
+#: src/DesktopIntegration.cpp:90
 #, kde-format
 msgid "No output in %2 for %1 second"
 msgid_plural "No output in %2 for %1 seconds"
 msgstr[0] "Nessun output in %2 per %1 secondo"
 msgstr[1] "Nessun output in %2 per %1 secondi"
 
-#: src/DesktopIntegration.cpp:174 src/DesktopIntegration.cpp:200
+#: src/DesktopIntegration.cpp:176 src/DesktopIntegration.cpp:202
 #, kde-format
 msgid "This terminal is no longer available."
 msgstr "Questo terminale non è più disponibile."
 
-#: src/DesktopIntegration.cpp:180
+#: src/DesktopIntegration.cpp:182
 #, kde-format
 msgid "Choose a local file to save terminal output."
 msgstr "Scegli un file locale in cui salvare l'output del terminale."
 
-#: src/DesktopIntegration.cpp:190
+#: src/DesktopIntegration.cpp:192
 #, kde-format
 msgid "Could not save terminal output: %1"
 msgstr "Impossibile salvare l'output del terminale: %1"
 
-#: src/DesktopIntegration.cpp:208
+#: src/DesktopIntegration.cpp:210
 #, kde-format
 msgid "The terminal's current folder is no longer available."
 msgstr "La cartella attuale del terminale non è più disponibile."
 
-#: src/DesktopIntegration.cpp:239
+#: src/DesktopIntegration.cpp:241
 #, kde-format
 msgid "Could not launch the desktop application: %1"
 msgstr "Impossibile avviare l'applicazione desktop: %1"
 
-#: src/DesktopIntegration.cpp:274
+#: src/DesktopIntegration.cpp:276
 #, kde-format
 msgid "Could not open the link: %1"
 msgstr "Impossibile aprire il collegamento: %1"
 
-#: src/DesktopIntegration.cpp:283
+#: src/DesktopIntegration.cpp:285
 #, kde-format
 msgid "Terminal Bell"
 msgstr "Campanella del terminale"
 
-#: src/DesktopIntegration.cpp:315
+#: src/DesktopIntegration.cpp:317
 #, kde-format
 msgid "Show Terminal"
 msgstr "Mostra terminale"
 
-#: src/kpart/Part.cpp:126 src/kpart/Part.cpp:143
+#: src/kpart/Part.cpp:127 src/kpart/Part.cpp:144
 #, kde-format
 msgid "Kwi Terminal"
 msgstr "Terminale Kwi"
 
-#: src/kpart/Part.cpp:330
+#: src/kpart/Part.cpp:331
 #, kde-format
 msgid "Paste Multiple Lines?"
 msgstr "Vuoi incollare più righe?"
 
-#: src/kpart/Part.cpp:331
+#: src/kpart/Part.cpp:332
 #, kde-format
 msgid "Pasting this text may run commands."
 msgstr "Incollare questo testo potrebbe eseguire dei comandi."
 
-#: src/kpart/Part.cpp:340
+#: src/kpart/Part.cpp:341
 #, kde-format
 msgid "Paste"
 msgstr "Incolla"
 
-#: src/kpart/Part.cpp:665
+#: src/kpart/Part.cpp:668
 #, kde-format
 msgid "The supplied terminal descriptor is invalid."
 msgstr "Il descrittore di terminale fornito non è valido."
 
-#: src/kpart/Part.cpp:770
+#: src/kpart/Part.cpp:773
 #, kde-format
 msgid "Paste Selection"
 msgstr "Incolla selezione"
 
-#: src/kpart/Part.cpp:835
+#: src/kpart/Part.cpp:838
 #, kde-format
 msgid "Clear Scrollback"
 msgstr "Pulisci scorrimento"
 
-#: src/kpart/Part.cpp:859
+#: src/kpart/Part.cpp:862
 #, kde-format
 msgid "Reset Zoom"
 msgstr "Ripristina ingrandimento"
 
-#: src/kpart/Part.cpp:876
+#: src/kpart/Part.cpp:879
 #, kde-format
 msgid "Monitor for Activity"
 msgstr "Controllo attività"
 
-#: src/kpart/Part.cpp:881
+#: src/kpart/Part.cpp:884
 #, kde-format
 msgid "Monitor for Silence"
 msgstr "Controlla inattività"
 
-#: src/kpart/Part.cpp:887
+#: src/kpart/Part.cpp:890
 #, kde-format
 msgid "New Tab"
 msgstr "Nuova scheda"
 
-#: src/kpart/Part.cpp:891
+#: src/kpart/Part.cpp:894
 #, kde-format
 msgid "Rename Tab…"
 msgstr "Rinomina scheda…"
 
-#: src/kpart/Part.cpp:895
+#: src/kpart/Part.cpp:898
 #, kde-format
 msgid "Next Tab"
 msgstr "Scheda successiva"
 
-#: src/kpart/Part.cpp:903
+#: src/kpart/Part.cpp:906
 #, kde-format
 msgid "Previous Tab"
 msgstr "Scheda precedente"
 
-#: src/kpart/Part.cpp:911
+#: src/kpart/Part.cpp:914
 #, kde-format
 msgid "Close Tab"
 msgstr "Chiudi scheda"
 
-#: src/kpart/Part.cpp:915
+#: src/kpart/Part.cpp:918
 #, kde-format
 msgid "Configure Kwi…"
 msgstr "Configura Kwi…"
 
-#: src/kpart/Part.cpp:920
+#: src/kpart/Part.cpp:923
 #, kde-format
 msgid "Manage Presets…"
 msgstr "Gestisci le preimpostazioni…"
 
-#: src/kpart/Part.cpp:924
+#: src/kpart/Part.cpp:927
 #, kde-format
 msgid "Edit Current Preset…"
 msgstr "Modifica preimpostazione attuale…"
 
-#: src/kpart/Part.cpp:991
+#: src/kpart/Part.cpp:994
 #, kde-format
 msgid "Rename Tab"
 msgstr "Rinomina scheda"
 
-#: src/kpart/Part.cpp:992
+#: src/kpart/Part.cpp:995
 #, kde-format
 msgid "Tab name (leave empty to use the automatic title):"
 msgstr "Nome della scheda (lascia vuoto per utilizzare il titolo automatico):"
 
-#: src/kpart/Part.cpp:1098
+#: src/kpart/Part.cpp:1101
 #, kde-format
 msgid "Save Terminal Output"
 msgstr "Salva output del terminale"
 
-#: src/kpart/Part.cpp:1103
+#: src/kpart/Part.cpp:1106
 #, kde-format
 msgid "Text Files (*.txt)"
 msgstr "File di testo (*.txt)"
 
-#: src/kpart/Part.cpp:1118
+#: src/kpart/Part.cpp:1121
 #, kde-format
 msgid "Close Running Command?"
 msgstr "Vuoi terminare il comando in esecuzione?"
 
-#: src/kpart/Part.cpp:1125
+#: src/kpart/Part.cpp:1128
 #, kde-format
 msgid "Closing “%1” will stop its running command."
 msgstr "La chiusura di «%1» interromperà il comando in esecuzione."
 
-#: src/kpart/Part.cpp:1126
+#: src/kpart/Part.cpp:1129
 #, kde-format
 msgid "Close Terminal"
 msgstr "Chiudi terminale"
 
-#: src/main.cpp:33
+#: src/main.cpp:57
 #, kde-format
 msgid "-e requires a program."
 msgstr "-e richiede un programma."
 
-#: src/main.cpp:37
+#: src/main.cpp:61
 #, kde-format
 msgid "--preset requires a preset name."
 msgstr "--preset richiede il nome di una preimpostazione."
 
-#: src/main.cpp:83
+#: src/main.cpp:68
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--split requires --target."
+msgstr "--preset richiede il nome di una preimpostazione."
+
+#: src/main.cpp:72
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--target requires --split."
+msgstr "--preset richiede il nome di una preimpostazione."
+
+#: src/main.cpp:77
+#, kde-format
+msgid "Unknown split direction: %1."
+msgstr ""
+
+#: src/main.cpp:81
+#, fuzzy, kde-format
+#| msgid "--preset requires a preset name."
+msgid "--target requires a valid session ID."
+msgstr "--preset richiede il nome di una preimpostazione."
+
+#: src/main.cpp:85
+#, kde-format
+msgid ""
+"--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
+msgstr ""
+
+#: src/main.cpp:134
 #, kde-format
 msgid "Kwi"
 msgstr "Kwi"
 
-#: src/main.cpp:85
+#: src/main.cpp:136
 #, kde-format
 msgid "A modern and fast terminal"
 msgstr "Un terminale moderno e veloce"
 
-#: src/main.cpp:87
+#: src/main.cpp:138
 #, kde-format
 msgid "© 2026 Kwi contributors"
 msgstr "© 2026 I collaboratori di Kwi"
 
-#: src/main.cpp:90
+#: src/main.cpp:141
 #, kde-format
 msgid "Ghostty"
 msgstr "Ghostty"
 
-#: src/main.cpp:91
+#: src/main.cpp:142
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Vincenzo Reale"
 
-#: src/main.cpp:91
+#: src/main.cpp:142
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "smart2128vr@gmail.com"
 
-#: src/main.cpp:100
+#: src/main.cpp:151
 #, kde-format
 msgid "Start in this directory."
 msgstr "Inizia in questa cartella."
 
-#: src/main.cpp:100
+#: src/main.cpp:151
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "directory"
 msgstr "cartella"
 
-#: src/main.cpp:101
+#: src/main.cpp:152
 #, kde-format
 msgid "Start with this terminal preset."
 msgstr "Avvia con questa preimpostazione per il terminale."
 
-#: src/main.cpp:101
+#: src/main.cpp:152
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "name"
 msgstr "nome"
 
-#: src/main.cpp:102
+#: src/main.cpp:153
 #, kde-format
 msgid "Keep the terminal open after its command exits."
 msgstr "Mantieni aperto il terminale dopo la conclusione del comando."
 
-#: src/main.cpp:103
+#: src/main.cpp:154
 #, kde-format
 msgid "Open a tab in the most recently active window."
 msgstr "Apri una scheda nella finestra utilizzata più di recente."
 
-#: src/main.cpp:104
+#: src/main.cpp:155
 #, kde-format
 msgid "Open the window in full screen."
 msgstr "Apri la finestra a schermo intero."
 
-#: src/main.cpp:106
+#: src/main.cpp:157
+#, kde-format
+msgid "Split the target pane (%1)."
+msgstr ""
+
+#: src/main.cpp:158
+#, fuzzy, kde-format
+#| msgctxt "@info:shell command-line argument"
+#| msgid "directory"
+msgctxt "@info:shell command-line argument"
+msgid "direction"
+msgstr "cartella"
+
+#: src/main.cpp:160
+#, kde-format
+msgid "Target the pane identified by %1."
+msgstr ""
+
+#: src/main.cpp:161
+#, kde-format
+msgctxt "@info:shell command-line argument"
+msgid "id"
+msgstr ""
+
+#: src/main.cpp:163
 #, kde-format
 msgid "Set the initial tab title."
 msgstr "Imposta il titolo iniziale della scheda."
 
-#: src/main.cpp:106
+#: src/main.cpp:163
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "title"
 msgstr "titolo"
 
-#: src/main.cpp:107
+#: src/main.cpp:164
 #, kde-format
 msgid "Run the specified program."
 msgstr "Esegui il programma specificato."
 
-#: src/main.cpp:108
+#: src/main.cpp:165
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "program"
 msgstr "programma"
 
-#: src/main.cpp:109
+#: src/main.cpp:166
 #, kde-format
 msgid "Optional program and its arguments."
 msgstr "Programma opzionale e i relativi argomenti."
 
-#: src/main.cpp:110
+#: src/main.cpp:167
 #, kde-format
 msgctxt "@info:shell command-line syntax"
 msgid "[program [arguments…]]"
@@ -2369,9 +2568,7 @@ msgid "%1 (Modified)"
 msgstr "%1 (Modificato)"
 
 #: src/settings/TerminalPaletteModel.cpp:348
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Choose an opaque foreground, background, and all 16 terminal colors."
+#, kde-format
 msgctxt "@info"
 msgid "Choose opaque text, background, and terminal colors."
 msgstr ""
@@ -2503,12 +2700,19 @@ msgctxt "@title:menu"
 msgid "Search for '%1' with"
 msgstr "Cerca «%1» con"
 
-#: src/WindowManager.cpp:332
+#: src/WindowManager.cpp:464
 #, kde-format
 msgid "Could not initialize terminal graphics: %1"
 msgstr "Impossibile inizializzare la grafica del terminale: %1"
 
-#: src/WindowManager.cpp:555
+#: src/WindowManager.cpp:687
 #, kde-format
 msgid "The terminal preset %1 is not available."
 msgstr "La preimpostazione del terminale %1 non è disponibile."
+
+#: src/WindowManager.cpp:713
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "The terminal preset is no longer available."
+msgid "The target terminal pane is no longer available."
+msgstr "La preimpostazione del terminale non è più disponibile."

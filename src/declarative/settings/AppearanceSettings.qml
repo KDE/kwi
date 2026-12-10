@@ -387,6 +387,25 @@ SettingsPage {
                 }
             }
         }
+
+        Forms.FormGroup {
+            title: KI18n.i18nc("@title:group", "Panes")
+
+            Forms.FormEntry {
+                contentItem: Controls.CheckBox {
+                    objectName: "showPaneHeadersSetting"
+                    Layout.fillWidth: true
+                    text: KI18n.i18nc("@option:check", "Show pane headers")
+                    enabled: !root.appSettings.isShowPaneHeadersImmutable
+                    checked: root.appSettings.showPaneHeaders
+
+                    onToggled: {
+                        root.appSettings.showPaneHeaders = checked;
+                        root.appSettings.save();
+                    }
+                }
+            }
+        }
     }
 
     function editScheme(createCopy: bool): void {

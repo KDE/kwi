@@ -45,7 +45,7 @@ FocusScope {
         anchors.right: parent.right
         anchors.top: parent.top
         height: visible ? implicitHeight : 0
-        visible: content.tab && content.tab.paneCount > 1
+        visible: content.tab && content.tab.paneCount > 1 && content.session.settings.showPaneHeaders
         session: content.session
         tab: content.tab
         active: content.selected

@@ -13,6 +13,7 @@ QtObject {
 
     required property TabModel sessionModel
     required property WindowManager windowManager
+    required property TerminalPane currentPane
     required property bool enabled
     readonly property TerminalTab currentTab: sessionModel.currentTab
     readonly property TerminalSession currentSession: currentTab ? currentTab.currentSession : null
@@ -40,6 +41,18 @@ QtObject {
 
         onTriggered: {
             root.sessionModel.splitPane(Qt.BottomEdge);
+            root.focusRequested();
+        }
+    }
+
+    readonly property Kirigami.Action splitAutomatically: Kirigami.Action {
+        objectName: "splitAutomaticallyAction"
+        AC.ActionCollection.collection: "org.kde.kwi.panes"
+        AC.ActionCollection.action: "split_automatically"
+        enabled: root.enabled && root.currentTab && root.currentPane
+
+        onTriggered: {
+            root.sessionModel.splitPane(root.currentPane.width > root.currentPane.height ? Qt.RightEdge : Qt.BottomEdge);
             root.focusRequested();
         }
     }

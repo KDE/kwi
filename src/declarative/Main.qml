@@ -252,6 +252,7 @@ Kirigami.ApplicationWindow {
 
         sessionModel: root.sessionModel
         windowManager: root.windowManager
+        currentPane: workspace.activePane
         enabled: root.terminalActionsEnabled
 
         onFocusRequested: root.focusTerminal()
@@ -872,6 +873,7 @@ Kirigami.ApplicationWindow {
 
                 NativeMenuItem { action: paneActions.splitRight }
                 NativeMenuItem { action: paneActions.splitBelow }
+                NativeMenuItem { action: paneActions.splitAutomatically }
                 Platform.MenuSeparator {}
                 NativeMenuItem { action: paneActions.maximize }
                 NativeMenuItem { action: paneActions.equalize }
@@ -1231,6 +1233,7 @@ Kirigami.ApplicationWindow {
 
                                 Controls.MenuItem { action: paneActions.splitRight }
                                 Controls.MenuItem { action: paneActions.splitBelow }
+                                Controls.MenuItem { action: paneActions.splitAutomatically }
                                 Controls.MenuSeparator {}
                                 Controls.MenuItem { action: paneActions.maximize }
                                 Controls.MenuItem { action: paneActions.equalize }
@@ -1468,6 +1471,7 @@ Kirigami.ApplicationWindow {
 
                     Controls.MenuItem { action: paneActions.splitRight }
                     Controls.MenuItem { action: paneActions.splitBelow }
+                    Controls.MenuItem { action: paneActions.splitAutomatically }
                     Controls.MenuSeparator {}
                     Controls.MenuItem { action: paneActions.moveToTab }
                     Controls.MenuItem { action: paneActions.detach }

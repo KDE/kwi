@@ -127,6 +127,8 @@ Controls.ToolBar {
         }
 
         Controls.ToolButton {
+            id: maximizeButton
+
             objectName: "paneMaximizeButton"
             text: root.tab && root.tab.maximized ? KI18n.i18nc("@action:button", "Restore Panes") : KI18n.i18nc("@action:button", "Maximize Pane")
             icon.name: root.tab && root.tab.maximized ? "view-restore" : "view-fullscreen"
@@ -135,14 +137,22 @@ Controls.ToolBar {
             display: Controls.AbstractButton.IconOnly
             focusPolicy: Qt.NoFocus
 
+            onPressed: maximizeToolTip.close()
             onClicked: {
                 root.focusRequested();
                 root.tab.maximized = !root.tab.maximized;
             }
 
-            Controls.ToolTip.text: text
-            Controls.ToolTip.visible: hovered
-            Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
+            Controls.ToolTip {
+                id: maximizeToolTip
+
+                objectName: "paneMaximizeToolTip"
+                text: maximizeButton.text
+                visible: maximizeButton.hovered
+                delay: Kirigami.Units.toolTipDelay
+                // Close before the tooltip can move with the pane.
+                exit: null
+            }
         }
 
         Controls.ToolButton {

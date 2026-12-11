@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:07+0000\n"
-"PO-Revision-Date: 2026-12-09 21:34+0300\n"
+"POT-Creation-Date: 2026-12-11 01:11+0000\n"
+"PO-Revision-Date: 2026-12-10 17:49+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -205,261 +205,253 @@ msgid "Switch to Tab %1"
 msgstr "%1 Numaralı Sekmeye Geç"
 
 #: src/declarative/ActionDefinitions.qml:48
+#: src/declarative/settings/AppearanceSettings.qml:392
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "Bölmeler"
 
 #: src/declarative/ActionDefinitions.qml:50
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "Solarized Açık"
+msgstr "Sola Doğru Böl"
 
 #: src/declarative/ActionDefinitions.qml:51
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "Aşağı Doğru Böl"
 
 #: src/declarative/ActionDefinitions.qml:52
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Close Pane"
-msgstr "Sekmeyi Kapat"
+msgid "Split Automatically"
+msgstr ""
 
 #: src/declarative/ActionDefinitions.qml:53
 #, kde-format
 msgctxt "@action"
-msgid "Maximize Pane"
-msgstr ""
+msgid "Close Pane"
+msgstr "Bölmeyi Kapat"
 
 #: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
-msgid "Equalize Panes"
-msgstr ""
+msgid "Maximize Pane"
+msgstr "Bölmeyi Büyüt"
 
 #: src/declarative/ActionDefinitions.qml:55
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Detach Pane"
-msgstr "Sekmeyi Ayır"
+msgid "Equalize Panes"
+msgstr "Bölmeleri Eşitle"
 
 #: src/declarative/ActionDefinitions.qml:56
 #, kde-format
 msgctxt "@action"
-msgid "Move Pane to New Tab"
-msgstr ""
+msgid "Detach Pane"
+msgstr "Bölmeyi Ayır"
 
 #: src/declarative/ActionDefinitions.qml:57
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Next Pane"
-msgstr "Sonraki Sekme"
+msgid "Move Pane to New Tab"
+msgstr "Bölmeyi Yeni Sekmeye Taşı"
 
 #: src/declarative/ActionDefinitions.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Previous Pane"
-msgstr "Önceki Sekme"
+msgid "Next Pane"
+msgstr "Sonraki Bölme"
 
 #: src/declarative/ActionDefinitions.qml:59
 #, kde-format
 msgctxt "@action"
-msgid "Focus Pane Left"
-msgstr ""
+msgid "Previous Pane"
+msgstr "Önceki Bölme"
 
 #: src/declarative/ActionDefinitions.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
-msgid "Focus Pane Right"
-msgstr "Sekmeyi Sağa Taşı"
+msgid "Focus Pane Left"
+msgstr "Soldaki Bölmeye Odaklan"
 
 #: src/declarative/ActionDefinitions.qml:61
 #, kde-format
 msgctxt "@action"
-msgid "Focus Pane Up"
-msgstr ""
+msgid "Focus Pane Right"
+msgstr "Sağdaki Bölmeye Odaklan"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
-msgid "Focus Pane Down"
-msgstr ""
+msgid "Focus Pane Up"
+msgstr "Üstteki Bölmeye Odaklan"
 
 #: src/declarative/ActionDefinitions.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
-msgid "Move Divider Left"
-msgstr "Sekmeyi Sola Taşı"
+msgid "Focus Pane Down"
+msgstr "Alttaki Bölmeye Odaklan"
 
 #: src/declarative/ActionDefinitions.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
-msgid "Move Divider Right"
-msgstr "Sekmeyi Sağa Taşı"
+msgid "Move Divider Left"
+msgstr "Bölücüyü Sola Taşı"
 
 #: src/declarative/ActionDefinitions.qml:65
 #, kde-format
 msgctxt "@action"
-msgid "Move Divider Up"
-msgstr ""
+msgid "Move Divider Right"
+msgstr "Bölücüyü Sağa Taşı"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
-msgid "Move Divider Down"
-msgstr ""
+msgid "Move Divider Up"
+msgstr "Bölücüyü Yukarı Taşı"
 
-#: src/declarative/ActionDefinitions.qml:71
+#: src/declarative/ActionDefinitions.qml:67
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Down"
+msgstr "Bölücüyü Aşağı Taşı"
+
+#: src/declarative/ActionDefinitions.qml:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Terminal"
 msgstr "Uçbirim"
 
-#: src/declarative/ActionDefinitions.qml:73
+#: src/declarative/ActionDefinitions.qml:74
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "Kopyala"
 
-#: src/declarative/ActionDefinitions.qml:74
+#: src/declarative/ActionDefinitions.qml:75
 #, kde-format
 msgctxt "@action"
 msgid "Paste"
 msgstr "Yapıştır"
 
-#: src/declarative/ActionDefinitions.qml:75
+#: src/declarative/ActionDefinitions.qml:76
 #, kde-format
 msgctxt "@action"
 msgid "Paste Selection"
 msgstr "Seçimi Yapıştır"
 
-#: src/declarative/ActionDefinitions.qml:76
+#: src/declarative/ActionDefinitions.qml:77
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "Tümünü Seç"
 
-#: src/declarative/ActionDefinitions.qml:77
+#: src/declarative/ActionDefinitions.qml:78
 #, kde-format
 msgctxt "@action"
 msgid "Keyboard Selection Mode"
 msgstr "Klavye ile Seçim Kipi"
 
-#: src/declarative/ActionDefinitions.qml:78 src/kpart/Part.cpp:835
+#: src/declarative/ActionDefinitions.qml:79 src/kpart/Part.cpp:835
 #, kde-format
 msgctxt "@action"
 msgid "Save Output As…"
 msgstr "Çıktıyı Farklı Kaydet…"
 
-#: src/declarative/ActionDefinitions.qml:79
+#: src/declarative/ActionDefinitions.qml:80
 #, kde-format
 msgctxt "@action"
 msgid "Clear Scrollback"
 msgstr "Sarma Geçmişini Temizle"
 
-#: src/declarative/ActionDefinitions.qml:80 src/kpart/Part.cpp:844
+#: src/declarative/ActionDefinitions.qml:81 src/kpart/Part.cpp:844
 #, kde-format
 msgctxt "@action"
 msgid "Reset Terminal"
 msgstr "Uçbirimi Sıfırla"
 
-#: src/declarative/ActionDefinitions.qml:81
+#: src/declarative/ActionDefinitions.qml:82
 #, kde-format
 msgctxt "@action"
 msgid "Find…"
 msgstr "Bul…"
 
-#: src/declarative/ActionDefinitions.qml:86
+#: src/declarative/ActionDefinitions.qml:87
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "Yakınlaştırmayı Sıfırla"
 
-#: src/declarative/ActionDefinitions.qml:87 src/kpart/Part.cpp:787
+#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:787
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Line"
 msgstr "Bir Satır Yukarı Sar"
 
-#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:793
+#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Line"
 msgstr "Bir Satır Aşağı Sar"
 
-#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:799
+#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:799
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Page"
 msgstr "Bir Sayfa Yukarı Sar"
 
-#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:805
+#: src/declarative/ActionDefinitions.qml:91 src/kpart/Part.cpp:805
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Page"
 msgstr "Bir Sayfa Aşağı Sar"
 
-#: src/declarative/ActionDefinitions.qml:91
+#: src/declarative/ActionDefinitions.qml:92
 #, kde-format
 msgctxt "@action"
 msgid "Previous Prompt"
 msgstr "Önceki İstem"
 
-#: src/declarative/ActionDefinitions.qml:92
+#: src/declarative/ActionDefinitions.qml:93
 #, kde-format
 msgctxt "@action"
 msgid "Next Prompt"
 msgstr "Sonraki İstem"
 
-#: src/declarative/ActionDefinitions.qml:93 src/kpart/Part.cpp:759
+#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:759
 #, kde-format
 msgctxt "@action"
 msgid "Copy Last Command Output"
 msgstr "Son Komut Çıktısını Kopyala"
 
-#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:868
+#: src/declarative/ActionDefinitions.qml:95 src/kpart/Part.cpp:868
 #, kde-format
 msgctxt "@action"
 msgid "Open Current Directory"
 msgstr "Geçerli Dizini Aç"
 
-#: src/declarative/ActionDefinitions.qml:95
+#: src/declarative/ActionDefinitions.qml:96
 #, kde-format
 msgctxt "@action"
 msgid "Open Link…"
 msgstr "Bağlantıyı Aç…"
 
-#: src/declarative/ActionDefinitions.qml:96 src/kpart/Part.cpp:872
+#: src/declarative/ActionDefinitions.qml:97 src/kpart/Part.cpp:872
 #, kde-format
 msgctxt "@action"
 msgid "Read-Only Terminal"
 msgstr "Salt Okunur Uçbirim"
 
-#: src/declarative/ActionDefinitions.qml:97
+#: src/declarative/ActionDefinitions.qml:98
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Activity"
 msgstr "Etkinliği İzle"
 
-#: src/declarative/ActionDefinitions.qml:98
+#: src/declarative/ActionDefinitions.qml:99
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Silence"
@@ -477,236 +469,232 @@ msgctxt "@info"
 msgid "The terminal preset is no longer available."
 msgstr "Bu uçbirim hazır ayarı, artık kullanılabilir değil."
 
-#: src/declarative/Main.qml:75 src/declarative/Main.qml:808
+#: src/declarative/Main.qml:75 src/declarative/Main.qml:809
 #, kde-format
 msgctxt "@title:menu"
 msgid "New Tab with Preset"
 msgstr "Hazır Ayar ile Yeni Sekme"
 
-#: src/declarative/Main.qml:98 src/declarative/Main.qml:830
+#: src/declarative/Main.qml:98 src/declarative/Main.qml:831
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage Presets…"
 msgstr "Hazır Ayarları Yönet…"
 
-#: src/declarative/Main.qml:570 src/kpart/Part.cpp:761
+#: src/declarative/Main.qml:571 src/kpart/Part.cpp:761
 #, kde-format
 msgctxt "@info"
 msgid "No command output is marked by the shell in retained history."
 msgstr ""
 "Komut çıktılarının hiçbiri, kabuğun sakladığı geçmiş kaydında yer almaz."
 
-#: src/declarative/Main.qml:800
+#: src/declarative/Main.qml:801
 #, kde-format
 msgctxt "@title:menu"
 msgid "File"
 msgstr "Dosya"
 
-#: src/declarative/Main.qml:845 src/declarative/Main.qml:1244
+#: src/declarative/Main.qml:846 src/declarative/Main.qml:1247
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
 msgstr "Düzen"
 
-#: src/declarative/Main.qml:850 src/declarative/Main.qml:1334
+#: src/declarative/Main.qml:851 src/declarative/Main.qml:1337
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
 msgstr "Görünüm"
 
-#: src/declarative/Main.qml:853 src/declarative/Main.qml:1188
+#: src/declarative/Main.qml:854 src/declarative/Main.qml:1190
 #, kde-format
 msgctxt "@title:menu"
 msgid "Tabs"
 msgstr "Sekmeler"
 
-#: src/declarative/Main.qml:858 src/declarative/Main.qml:1286
+#: src/declarative/Main.qml:859 src/declarative/Main.qml:1289
 #, kde-format
 msgctxt "@title:menu"
 msgid "Output"
 msgstr "Çıktı"
 
-#: src/declarative/Main.qml:871 src/declarative/Main.qml:1230
+#: src/declarative/Main.qml:872 src/declarative/Main.qml:1232
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "Bölmeler"
 
-#: src/declarative/Main.qml:885
+#: src/declarative/Main.qml:887
 #, kde-format
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Ayarlar"
 
-#: src/declarative/Main.qml:892
+#: src/declarative/Main.qml:894
 #, kde-format
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "Yardım"
 
-#: src/declarative/Main.qml:933 src/ui/SettingsDialog.cpp:61
+#: src/declarative/Main.qml:935 src/ui/SettingsDialog.cpp:61
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
 msgstr "Görünüş"
 
-#: src/declarative/Main.qml:941 src/ui/SettingsDialog.cpp:67
+#: src/declarative/Main.qml:943 src/ui/SettingsDialog.cpp:67
 #, kde-format
 msgctxt "@title"
 msgid "Behavior"
 msgstr "Davranış"
 
-#: src/declarative/Main.qml:949 src/declarative/Main.qml:1009
+#: src/declarative/Main.qml:951 src/declarative/Main.qml:1011
 #: src/ui/SettingsDialog.cpp:70
 #, kde-format
 msgctxt "@title"
 msgid "Terminal"
 msgstr "Uçbirim"
 
-#: src/declarative/Main.qml:957 src/ui/SettingsDialog.cpp:72
+#: src/declarative/Main.qml:959 src/ui/SettingsDialog.cpp:72
 #, kde-format
 msgctxt "@title"
 msgid "Presets"
 msgstr "Hazır Ayarlar"
 
-#: src/declarative/Main.qml:965
+#: src/declarative/Main.qml:967
 #, kde-format
 msgctxt "@title"
 msgid "Keyboard"
 msgstr "Klavye"
 
-#: src/declarative/Main.qml:1092
+#: src/declarative/Main.qml:1094
 #, kde-format
 msgctxt "@action:button"
 msgid "New Tab with Preset"
 msgstr "Hazır Ayar ile Yeni Sekme"
 
-#: src/declarative/Main.qml:1154
+#: src/declarative/Main.qml:1156
 #, kde-format
 msgctxt "@action:button"
 msgid "Application Menu"
 msgstr "Uygulama Menüsü"
 
-#: src/declarative/Main.qml:1491 src/kpart/Part.cpp:1052
+#: src/declarative/Main.qml:1495 src/kpart/Part.cpp:1052
 #, kde-format
 msgctxt "@action"
 msgid "Open Link"
 msgstr "Bağlantıyı Aç"
 
-#: src/declarative/Main.qml:1499 src/kpart/Part.cpp:1056
+#: src/declarative/Main.qml:1503 src/kpart/Part.cpp:1056
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link"
 msgstr "Bağlantıyı Kopyala"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Quit Kwi?"
 msgstr "Kwi’den Çık?"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Tüm Uçbirimleri Kapat?"
 
-#: src/declarative/Main.qml:1583
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#: src/declarative/Main.qml:1587
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "Sekmeyi Kapat"
+msgstr "Sekmeyi Kapat?"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Terminal?"
 msgstr "Uçbirimi Kapat?"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Quit Kwi"
 msgstr "Kwi’den Çık"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Tüm Uçbirimleri Kapat"
 
-#: src/declarative/Main.qml:1591
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#: src/declarative/Main.qml:1595
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Sekmeyi Kapat"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Terminal"
 msgstr "Uçbirimi Kapat"
 
-#: src/declarative/Main.qml:1599 src/declarative/Main.qml:1677
+#: src/declarative/Main.qml:1603 src/declarative/Main.qml:1681
 #: src/kpart/Part.cpp:342 src/kpart/Part.cpp:1131
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "Bir daha sorma"
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will stop commands in all windows."
 msgstr "Çıkış işlemi, bütün pencerelerdeki komutları durduracaktır."
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Closing this window will stop its running commands."
 msgstr "Bu pencereyi kapatmak, çalışan komutları durduracaktır."
 
-#: src/declarative/Main.qml:1612
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#: src/declarative/Main.qml:1616
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
 msgstr "“%1” ögesini kapatmak, çalışan komutları durduracaktır."
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running command."
 msgstr "“%1” ögesini kapatmak, çalışan komutları durduracaktır."
 
-#: src/declarative/Main.qml:1662
+#: src/declarative/Main.qml:1666
 #, kde-format
 msgctxt "@title:window"
 msgid "Paste Multiple Lines?"
 msgstr "Birden Çok Satır Yapıştır?"
 
-#: src/declarative/Main.qml:1669
+#: src/declarative/Main.qml:1673
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste"
 msgstr "Yapıştır"
 
-#: src/declarative/Main.qml:1691
+#: src/declarative/Main.qml:1695
 #, kde-format
 msgctxt "@info"
 msgid "Pasting this text may run commands."
 msgstr "Bu metni yapıştırırsanız metindeki komutlar çalıştırılabilir."
 
-#: src/declarative/Main.qml:1708
+#: src/declarative/Main.qml:1712
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Paste preview"
 msgstr "Yapıştırma ön izlemesi"
 
-#: src/declarative/Main.qml:1715
+#: src/declarative/Main.qml:1719
 #, kde-format
 msgctxt "@info"
 msgid "Showing the first character."
@@ -714,85 +702,85 @@ msgid_plural "Showing the first %1 characters."
 msgstr[0] "İlk karakter gösteriliyor."
 msgstr[1] "İlk %1 karakter gösteriliyor."
 
-#: src/declarative/Main.qml:1820
+#: src/declarative/Main.qml:1824
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Tab"
 msgstr "Sekmeyi Yeniden Adlandır"
 
-#: src/declarative/Main.qml:1825
+#: src/declarative/Main.qml:1829
 #, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "Yeniden Adlandır"
 
-#: src/declarative/Main.qml:1841
+#: src/declarative/Main.qml:1845
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Automatic title"
 msgstr "Otomatik başlık"
 
-#: src/declarative/Main.qml:1842
+#: src/declarative/Main.qml:1846
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tab title"
 msgstr "Sekme başlığı"
 
-#: src/declarative/Main.qml:1849
+#: src/declarative/Main.qml:1853
 #, kde-format
 msgctxt "@info"
 msgid "Leave empty to use the automatic title."
 msgstr "Otomatik başlığı kullanmak için boş bırakın."
 
-#: src/declarative/Main.qml:1881
+#: src/declarative/Main.qml:1885
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter links…"
 msgstr "Bağlantıları süz…"
 
-#: src/declarative/Main.qml:1881
+#: src/declarative/Main.qml:1885
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter tabs…"
 msgstr "Sekmeleri süz…"
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No links in the visible terminal output."
 msgstr "Görünür uçbirim çıktısında bağlantı yok"
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No matching links."
 msgstr "Eşleşen bağlantılar yok"
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No matching tabs."
 msgstr "Eşleşen sekmeler yok"
 
-#: src/declarative/Main.qml:1891
+#: src/declarative/Main.qml:1895
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Link"
 msgstr "Bağlantıyı Kopyala"
 
-#: src/declarative/Main.qml:1940
+#: src/declarative/Main.qml:1944
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Terminal Output"
 msgstr "Uçbirim Çıktısını Kaydet"
 
-#: src/declarative/Main.qml:1943
+#: src/declarative/Main.qml:1947
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text files (*.txt)"
 msgstr "Metin dosyaları (*.txt)"
 
-#: src/declarative/Main.qml:1943
+#: src/declarative/Main.qml:1947
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All files (*)"
@@ -810,30 +798,29 @@ msgctxt "@info"
 msgid "Process finished."
 msgstr "Süreç bitti."
 
-#: src/declarative/PaneHeader.qml:131
+#: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "Bölmeleri Geri Yükle"
 
-#: src/declarative/PaneHeader.qml:131
+#: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Bölmeyi Büyüt"
 
-#: src/declarative/PaneHeader.qml:152
+#: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "Bölme Seçenekleri"
 
-#: src/declarative/PaneHeader.qml:171
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#: src/declarative/PaneHeader.qml:181
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "Sekmeyi Kapat"
+msgstr "Bölmeyi Kapat"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -1072,13 +1059,19 @@ msgctxt "@option:check"
 msgid "Show status icons"
 msgstr "Durum simgelerini göster"
 
-#: src/declarative/settings/AppearanceSettings.qml:414
+#: src/declarative/settings/AppearanceSettings.qml:398
+#, kde-format
+msgctxt "@option:check"
+msgid "Show pane headers"
+msgstr ""
+
+#: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Color Scheme"
 msgstr "Renk Şeması İçe Aktar"
 
-#: src/declarative/settings/AppearanceSettings.qml:415
+#: src/declarative/settings/AppearanceSettings.qml:434
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Konsole Color Schemes (*.colorscheme)"
@@ -2226,33 +2219,31 @@ msgid "--preset requires a preset name."
 msgstr "--preset, bir hazır ayar adı gerektirir."
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "--preset, bir hazır ayar adı gerektirir."
+msgstr "--split, --target bayrağını gerektirir."
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "--preset, bir hazır ayar adı gerektirir."
+msgstr "--target, --split bayrağını gerektirir."
 
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "Bilinmeyen bölme yönü: %1."
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "--preset, bir hazır ayar adı gerektirir."
+msgstr "--target, geçerli bir oturum kimliği gerektirir."
 
 #: src/main.cpp:85
 #, kde-format
 msgid ""
 "--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
 msgstr ""
+"--split; --new-tab, --fullscreen veya --tab-title ile birlikte kullanılamaz."
 
 #: src/main.cpp:134
 #, kde-format
@@ -2326,26 +2317,24 @@ msgstr "Pencereyi tam ekran olarak aç."
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "Hedef bölmeyi böl (%1)."
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "dizin"
+msgstr "yön"
 
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr ""
+msgstr "%1 tarafından tanımlanan bölmeyi hedefle."
 
 #: src/main.cpp:161
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "kimlik"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2642,7 +2631,7 @@ msgstr "Yerel bir Kwi uçbirim hazır ayarı seçin."
 msgid "This file is not a valid Kwi launch preset."
 msgstr "Bu dosya, geçerli bir Kwi başlangıç hazır ayarı değil."
 
-#: src/settings/TerminalSettings.cpp:165
+#: src/settings/TerminalSettings.cpp:166
 #, kde-format
 msgctxt "@info title format preview"
 msgid "Shell"
@@ -2692,11 +2681,9 @@ msgid "The terminal preset %1 is not available."
 msgstr "Uçbirim hazır ayarı %1, kullanılabilir değil."
 
 #: src/WindowManager.cpp:713
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "Bu uçbirim hazır ayarı, artık kullanılabilir değil."
+msgstr "Hedef uçbirim bölmesi, artık kullanılabilir değil."
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Color scheme:"

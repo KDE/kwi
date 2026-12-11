@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:07+0000\n"
+"POT-Creation-Date: 2026-12-11 01:11+0000\n"
 "PO-Revision-Date: 2026-11-22 08:57\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -205,6 +205,7 @@ msgid "Switch to Tab %1"
 msgstr "切换到标签页 %1"
 
 #: src/declarative/ActionDefinitions.qml:48
+#: src/declarative/settings/AppearanceSettings.qml:392
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
@@ -224,6 +225,12 @@ msgid "Split Below"
 msgstr ""
 
 #: src/declarative/ActionDefinitions.qml:52
+#, kde-format
+msgctxt "@action"
+msgid "Split Automatically"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:53
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Close Tab"
@@ -231,19 +238,19 @@ msgctxt "@action"
 msgid "Close Pane"
 msgstr "关闭标签页"
 
-#: src/declarative/ActionDefinitions.qml:53
+#: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
 msgid "Maximize Pane"
 msgstr ""
 
-#: src/declarative/ActionDefinitions.qml:54
+#: src/declarative/ActionDefinitions.qml:55
 #, kde-format
 msgctxt "@action"
 msgid "Equalize Panes"
 msgstr ""
 
-#: src/declarative/ActionDefinitions.qml:55
+#: src/declarative/ActionDefinitions.qml:56
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Detach Tab"
@@ -251,13 +258,13 @@ msgctxt "@action"
 msgid "Detach Pane"
 msgstr "分离标签页"
 
-#: src/declarative/ActionDefinitions.qml:56
+#: src/declarative/ActionDefinitions.qml:57
 #, kde-format
 msgctxt "@action"
 msgid "Move Pane to New Tab"
 msgstr ""
 
-#: src/declarative/ActionDefinitions.qml:57
+#: src/declarative/ActionDefinitions.qml:58
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Next Tab"
@@ -265,7 +272,7 @@ msgctxt "@action"
 msgid "Next Pane"
 msgstr "下一个标签页"
 
-#: src/declarative/ActionDefinitions.qml:58
+#: src/declarative/ActionDefinitions.qml:59
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Previous Tab"
@@ -273,13 +280,13 @@ msgctxt "@action"
 msgid "Previous Pane"
 msgstr "上一个标签页"
 
-#: src/declarative/ActionDefinitions.qml:59
+#: src/declarative/ActionDefinitions.qml:60
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Left"
 msgstr ""
 
-#: src/declarative/ActionDefinitions.qml:60
+#: src/declarative/ActionDefinitions.qml:61
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Move Tab Right"
@@ -287,19 +294,19 @@ msgctxt "@action"
 msgid "Focus Pane Right"
 msgstr "右移标签页"
 
-#: src/declarative/ActionDefinitions.qml:61
+#: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Up"
 msgstr ""
 
-#: src/declarative/ActionDefinitions.qml:62
+#: src/declarative/ActionDefinitions.qml:63
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Down"
 msgstr ""
 
-#: src/declarative/ActionDefinitions.qml:63
+#: src/declarative/ActionDefinitions.qml:64
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Move Tab Left"
@@ -307,7 +314,7 @@ msgctxt "@action"
 msgid "Move Divider Left"
 msgstr "左移标签页"
 
-#: src/declarative/ActionDefinitions.qml:64
+#: src/declarative/ActionDefinitions.qml:65
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Move Tab Right"
@@ -315,151 +322,151 @@ msgctxt "@action"
 msgid "Move Divider Right"
 msgstr "右移标签页"
 
-#: src/declarative/ActionDefinitions.qml:65
+#: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Up"
 msgstr ""
 
-#: src/declarative/ActionDefinitions.qml:66
+#: src/declarative/ActionDefinitions.qml:67
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Down"
 msgstr ""
 
-#: src/declarative/ActionDefinitions.qml:71
+#: src/declarative/ActionDefinitions.qml:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Terminal"
 msgstr "终端"
 
-#: src/declarative/ActionDefinitions.qml:73
+#: src/declarative/ActionDefinitions.qml:74
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "复制"
 
-#: src/declarative/ActionDefinitions.qml:74
+#: src/declarative/ActionDefinitions.qml:75
 #, kde-format
 msgctxt "@action"
 msgid "Paste"
 msgstr "粘贴"
 
-#: src/declarative/ActionDefinitions.qml:75
+#: src/declarative/ActionDefinitions.qml:76
 #, kde-format
 msgctxt "@action"
 msgid "Paste Selection"
 msgstr "粘贴选中内容"
 
-#: src/declarative/ActionDefinitions.qml:76
+#: src/declarative/ActionDefinitions.qml:77
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "选择全部"
 
-#: src/declarative/ActionDefinitions.qml:77
+#: src/declarative/ActionDefinitions.qml:78
 #, kde-format
 msgctxt "@action"
 msgid "Keyboard Selection Mode"
 msgstr "键盘选择模式"
 
-#: src/declarative/ActionDefinitions.qml:78 src/kpart/Part.cpp:835
+#: src/declarative/ActionDefinitions.qml:79 src/kpart/Part.cpp:835
 #, kde-format
 msgctxt "@action"
 msgid "Save Output As…"
 msgstr "输出保存为…"
 
-#: src/declarative/ActionDefinitions.qml:79
+#: src/declarative/ActionDefinitions.qml:80
 #, kde-format
 msgctxt "@action"
 msgid "Clear Scrollback"
 msgstr "清除回滚历史"
 
-#: src/declarative/ActionDefinitions.qml:80 src/kpart/Part.cpp:844
+#: src/declarative/ActionDefinitions.qml:81 src/kpart/Part.cpp:844
 #, kde-format
 msgctxt "@action"
 msgid "Reset Terminal"
 msgstr "重置终端"
 
-#: src/declarative/ActionDefinitions.qml:81
+#: src/declarative/ActionDefinitions.qml:82
 #, kde-format
 msgctxt "@action"
 msgid "Find…"
 msgstr "查找…"
 
-#: src/declarative/ActionDefinitions.qml:86
+#: src/declarative/ActionDefinitions.qml:87
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "重置缩放"
 
-#: src/declarative/ActionDefinitions.qml:87 src/kpart/Part.cpp:787
+#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:787
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Line"
 msgstr "上滚一行"
 
-#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:793
+#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Line"
 msgstr "下滚一行"
 
-#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:799
+#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:799
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Page"
 msgstr "上滚一页"
 
-#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:805
+#: src/declarative/ActionDefinitions.qml:91 src/kpart/Part.cpp:805
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Page"
 msgstr "下滚一页"
 
-#: src/declarative/ActionDefinitions.qml:91
+#: src/declarative/ActionDefinitions.qml:92
 #, kde-format
 msgctxt "@action"
 msgid "Previous Prompt"
 msgstr "上一个提示"
 
-#: src/declarative/ActionDefinitions.qml:92
+#: src/declarative/ActionDefinitions.qml:93
 #, kde-format
 msgctxt "@action"
 msgid "Next Prompt"
 msgstr "下一个提示"
 
-#: src/declarative/ActionDefinitions.qml:93 src/kpart/Part.cpp:759
+#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:759
 #, kde-format
 msgctxt "@action"
 msgid "Copy Last Command Output"
 msgstr "复制上次命令输出"
 
-#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:868
+#: src/declarative/ActionDefinitions.qml:95 src/kpart/Part.cpp:868
 #, kde-format
 msgctxt "@action"
 msgid "Open Current Directory"
 msgstr "打开当前目录"
 
-#: src/declarative/ActionDefinitions.qml:95
+#: src/declarative/ActionDefinitions.qml:96
 #, kde-format
 msgctxt "@action"
 msgid "Open Link…"
 msgstr "打开链接…"
 
-#: src/declarative/ActionDefinitions.qml:96 src/kpart/Part.cpp:872
+#: src/declarative/ActionDefinitions.qml:97 src/kpart/Part.cpp:872
 #, kde-format
 msgctxt "@action"
 msgid "Read-Only Terminal"
 msgstr "只读终端"
 
-#: src/declarative/ActionDefinitions.qml:97
+#: src/declarative/ActionDefinitions.qml:98
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Activity"
 msgstr "监视活动"
 
-#: src/declarative/ActionDefinitions.qml:98
+#: src/declarative/ActionDefinitions.qml:99
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Silence"
@@ -477,197 +484,197 @@ msgctxt "@info"
 msgid "The terminal preset is no longer available."
 msgstr "终端预设已不可用。"
 
-#: src/declarative/Main.qml:75 src/declarative/Main.qml:808
+#: src/declarative/Main.qml:75 src/declarative/Main.qml:809
 #, kde-format
 msgctxt "@title:menu"
 msgid "New Tab with Preset"
 msgstr "新建标签页 (使用预设)"
 
-#: src/declarative/Main.qml:98 src/declarative/Main.qml:830
+#: src/declarative/Main.qml:98 src/declarative/Main.qml:831
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage Presets…"
 msgstr "管理预设…"
 
-#: src/declarative/Main.qml:570 src/kpart/Part.cpp:761
+#: src/declarative/Main.qml:571 src/kpart/Part.cpp:761
 #, kde-format
 msgctxt "@info"
 msgid "No command output is marked by the shell in retained history."
 msgstr "保留的历史记录中没有被 shell 标记的命令输出。"
 
-#: src/declarative/Main.qml:800
+#: src/declarative/Main.qml:801
 #, kde-format
 msgctxt "@title:menu"
 msgid "File"
 msgstr "文件"
 
-#: src/declarative/Main.qml:845 src/declarative/Main.qml:1244
+#: src/declarative/Main.qml:846 src/declarative/Main.qml:1247
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
 msgstr "编辑"
 
-#: src/declarative/Main.qml:850 src/declarative/Main.qml:1334
+#: src/declarative/Main.qml:851 src/declarative/Main.qml:1337
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
 msgstr "视图"
 
-#: src/declarative/Main.qml:853 src/declarative/Main.qml:1188
+#: src/declarative/Main.qml:854 src/declarative/Main.qml:1190
 #, kde-format
 msgctxt "@title:menu"
 msgid "Tabs"
 msgstr "标签页"
 
-#: src/declarative/Main.qml:858 src/declarative/Main.qml:1286
+#: src/declarative/Main.qml:859 src/declarative/Main.qml:1289
 #, kde-format
 msgctxt "@title:menu"
 msgid "Output"
 msgstr "输出"
 
-#: src/declarative/Main.qml:871 src/declarative/Main.qml:1230
+#: src/declarative/Main.qml:872 src/declarative/Main.qml:1232
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
 msgstr ""
 
-#: src/declarative/Main.qml:885
+#: src/declarative/Main.qml:887
 #, kde-format
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "设置"
 
-#: src/declarative/Main.qml:892
+#: src/declarative/Main.qml:894
 #, kde-format
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "帮助"
 
-#: src/declarative/Main.qml:933 src/ui/SettingsDialog.cpp:61
+#: src/declarative/Main.qml:935 src/ui/SettingsDialog.cpp:61
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
 msgstr "外观"
 
-#: src/declarative/Main.qml:941 src/ui/SettingsDialog.cpp:67
+#: src/declarative/Main.qml:943 src/ui/SettingsDialog.cpp:67
 #, kde-format
 msgctxt "@title"
 msgid "Behavior"
 msgstr "行为"
 
-#: src/declarative/Main.qml:949 src/declarative/Main.qml:1009
+#: src/declarative/Main.qml:951 src/declarative/Main.qml:1011
 #: src/ui/SettingsDialog.cpp:70
 #, kde-format
 msgctxt "@title"
 msgid "Terminal"
 msgstr "终端"
 
-#: src/declarative/Main.qml:957 src/ui/SettingsDialog.cpp:72
+#: src/declarative/Main.qml:959 src/ui/SettingsDialog.cpp:72
 #, kde-format
 msgctxt "@title"
 msgid "Presets"
 msgstr "预设"
 
-#: src/declarative/Main.qml:965
+#: src/declarative/Main.qml:967
 #, kde-format
 msgctxt "@title"
 msgid "Keyboard"
 msgstr "键盘"
 
-#: src/declarative/Main.qml:1092
+#: src/declarative/Main.qml:1094
 #, kde-format
 msgctxt "@action:button"
 msgid "New Tab with Preset"
 msgstr "新建标签页 (使用预设)"
 
-#: src/declarative/Main.qml:1154
+#: src/declarative/Main.qml:1156
 #, kde-format
 msgctxt "@action:button"
 msgid "Application Menu"
 msgstr "应用程序菜单"
 
-#: src/declarative/Main.qml:1491 src/kpart/Part.cpp:1052
+#: src/declarative/Main.qml:1495 src/kpart/Part.cpp:1052
 #, kde-format
 msgctxt "@action"
 msgid "Open Link"
 msgstr "打开链接"
 
-#: src/declarative/Main.qml:1499 src/kpart/Part.cpp:1056
+#: src/declarative/Main.qml:1503 src/kpart/Part.cpp:1056
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link"
 msgstr "复制链接"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Quit Kwi?"
 msgstr "退出 Kwi 终端？"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "关闭所有终端？"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, fuzzy, kde-format
 #| msgid "Close Tab"
 msgctxt "@title:window"
 msgid "Close Tab?"
 msgstr "关闭标签页"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Terminal?"
 msgstr "关闭终端？"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Quit Kwi"
 msgstr "退出 Kwi 终端"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "关闭所有终端"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, fuzzy, kde-format
 #| msgid "Close Tab"
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "关闭标签页"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Terminal"
 msgstr "关闭终端"
 
-#: src/declarative/Main.qml:1599 src/declarative/Main.qml:1677
+#: src/declarative/Main.qml:1603 src/declarative/Main.qml:1681
 #: src/kpart/Part.cpp:342 src/kpart/Part.cpp:1131
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "不再询问"
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will stop commands in all windows."
 msgstr "退出将停止所有窗口中的命令。"
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Closing this window will stop its running commands."
 msgstr "关闭此窗口将停止其正在运行的命令。"
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "Closing “%1” will stop its running command."
@@ -675,122 +682,122 @@ msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
 msgstr "关闭“%1”将停止它正在运行的命令。"
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running command."
 msgstr "关闭“%1”将停止它正在运行的命令。"
 
-#: src/declarative/Main.qml:1662
+#: src/declarative/Main.qml:1666
 #, kde-format
 msgctxt "@title:window"
 msgid "Paste Multiple Lines?"
 msgstr "粘贴多行？"
 
-#: src/declarative/Main.qml:1669
+#: src/declarative/Main.qml:1673
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste"
 msgstr "粘贴"
 
-#: src/declarative/Main.qml:1691
+#: src/declarative/Main.qml:1695
 #, kde-format
 msgctxt "@info"
 msgid "Pasting this text may run commands."
 msgstr "粘贴此文本可能会运行命令。"
 
-#: src/declarative/Main.qml:1708
+#: src/declarative/Main.qml:1712
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Paste preview"
 msgstr "粘贴预览"
 
-#: src/declarative/Main.qml:1715
+#: src/declarative/Main.qml:1719
 #, kde-format
 msgctxt "@info"
 msgid "Showing the first character."
 msgid_plural "Showing the first %1 characters."
 msgstr[0] "显示前 %1 个字符。"
 
-#: src/declarative/Main.qml:1820
+#: src/declarative/Main.qml:1824
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Tab"
 msgstr "重命名标签页"
 
-#: src/declarative/Main.qml:1825
+#: src/declarative/Main.qml:1829
 #, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "重命名"
 
-#: src/declarative/Main.qml:1841
+#: src/declarative/Main.qml:1845
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Automatic title"
 msgstr "自动标题"
 
-#: src/declarative/Main.qml:1842
+#: src/declarative/Main.qml:1846
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tab title"
 msgstr "标签页标题"
 
-#: src/declarative/Main.qml:1849
+#: src/declarative/Main.qml:1853
 #, kde-format
 msgctxt "@info"
 msgid "Leave empty to use the automatic title."
 msgstr "留空则使用自动标题。"
 
-#: src/declarative/Main.qml:1881
+#: src/declarative/Main.qml:1885
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter links…"
 msgstr "过滤链接…"
 
-#: src/declarative/Main.qml:1881
+#: src/declarative/Main.qml:1885
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter tabs…"
 msgstr "过滤标签页…"
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No links in the visible terminal output."
 msgstr "可见的终端输出中没有链接。"
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No matching links."
 msgstr "没有匹配的链接。"
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No matching tabs."
 msgstr "没有匹配的标签页。"
 
-#: src/declarative/Main.qml:1891
+#: src/declarative/Main.qml:1895
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Link"
 msgstr "复制链接"
 
-#: src/declarative/Main.qml:1940
+#: src/declarative/Main.qml:1944
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Terminal Output"
 msgstr "保存终端输出"
 
-#: src/declarative/Main.qml:1943
+#: src/declarative/Main.qml:1947
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text files (*.txt)"
 msgstr "文本文件 (*.txt)"
 
-#: src/declarative/Main.qml:1943
+#: src/declarative/Main.qml:1947
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All files (*)"
@@ -808,25 +815,25 @@ msgctxt "@info"
 msgid "Process finished."
 msgstr "进程已完成。"
 
-#: src/declarative/PaneHeader.qml:131
+#: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
 msgstr ""
 
-#: src/declarative/PaneHeader.qml:131
+#: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
 msgstr ""
 
-#: src/declarative/PaneHeader.qml:152
+#: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
 msgstr ""
 
-#: src/declarative/PaneHeader.qml:171
+#: src/declarative/PaneHeader.qml:181
 #, fuzzy, kde-format
 #| msgid "Close Tab"
 msgctxt "@action:button"
@@ -1074,13 +1081,19 @@ msgctxt "@option:check"
 msgid "Show status icons"
 msgstr "显示状态图标"
 
-#: src/declarative/settings/AppearanceSettings.qml:414
+#: src/declarative/settings/AppearanceSettings.qml:398
+#, kde-format
+msgctxt "@option:check"
+msgid "Show pane headers"
+msgstr ""
+
+#: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Color Scheme"
 msgstr "导入配色方案"
 
-#: src/declarative/settings/AppearanceSettings.qml:415
+#: src/declarative/settings/AppearanceSettings.qml:434
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Konsole Color Schemes (*.colorscheme)"
@@ -2654,7 +2667,7 @@ msgstr "选择一个本地 Kwi 终端预设。"
 msgid "This file is not a valid Kwi launch preset."
 msgstr "此文件不是有效的 Kwi 启动预设。"
 
-#: src/settings/TerminalSettings.cpp:165
+#: src/settings/TerminalSettings.cpp:166
 #, kde-format
 msgctxt "@info title format preview"
 msgid "Shell"

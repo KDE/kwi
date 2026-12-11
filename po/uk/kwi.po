@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:07+0000\n"
-"PO-Revision-Date: 2026-12-09 08:43+0200\n"
+"POT-Creation-Date: 2026-12-11 01:11+0000\n"
+"PO-Revision-Date: 2026-12-10 09:40+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -206,261 +206,253 @@ msgid "Switch to Tab %1"
 msgstr "Перемкнутися на вкладку %1"
 
 #: src/declarative/ActionDefinitions.qml:48
+#: src/declarative/settings/AppearanceSettings.qml:392
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "Панелі"
 
 #: src/declarative/ActionDefinitions.qml:50
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "Засвічена світла"
+msgstr "Розділити праворуч"
 
 #: src/declarative/ActionDefinitions.qml:51
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "Розділити нижче"
 
 #: src/declarative/ActionDefinitions.qml:52
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Close Pane"
-msgstr "Закрити вкладку"
+msgid "Split Automatically"
+msgstr ""
 
 #: src/declarative/ActionDefinitions.qml:53
 #, kde-format
 msgctxt "@action"
-msgid "Maximize Pane"
-msgstr ""
+msgid "Close Pane"
+msgstr "Закрити панель"
 
 #: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
-msgid "Equalize Panes"
-msgstr ""
+msgid "Maximize Pane"
+msgstr "Максимізувати панель"
 
 #: src/declarative/ActionDefinitions.qml:55
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Detach Pane"
-msgstr "Відокремити вкладку"
+msgid "Equalize Panes"
+msgstr "Вирівняти панелі"
 
 #: src/declarative/ActionDefinitions.qml:56
 #, kde-format
 msgctxt "@action"
-msgid "Move Pane to New Tab"
-msgstr ""
+msgid "Detach Pane"
+msgstr "Відокремити панель"
 
 #: src/declarative/ActionDefinitions.qml:57
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Next Pane"
-msgstr "Наступна вкладка"
+msgid "Move Pane to New Tab"
+msgstr "Пересунути панель до нової вкладки"
 
 #: src/declarative/ActionDefinitions.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Previous Pane"
-msgstr "Попередня вкладка"
+msgid "Next Pane"
+msgstr "Наступна панель"
 
 #: src/declarative/ActionDefinitions.qml:59
 #, kde-format
 msgctxt "@action"
-msgid "Focus Pane Left"
-msgstr ""
+msgid "Previous Pane"
+msgstr "Попередня панель"
 
 #: src/declarative/ActionDefinitions.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
-msgid "Focus Pane Right"
-msgstr "Пересунути вкладку праворуч"
+msgid "Focus Pane Left"
+msgstr "Фокусувати панель ліворуч"
 
 #: src/declarative/ActionDefinitions.qml:61
 #, kde-format
 msgctxt "@action"
-msgid "Focus Pane Up"
-msgstr ""
+msgid "Focus Pane Right"
+msgstr "Фокусувати панель праворуч"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
-msgid "Focus Pane Down"
-msgstr ""
+msgid "Focus Pane Up"
+msgstr "Фокусувати панель згори"
 
 #: src/declarative/ActionDefinitions.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
-msgid "Move Divider Left"
-msgstr "Пересунути вкладку ліворуч"
+msgid "Focus Pane Down"
+msgstr "Фокусувати панель внизу"
 
 #: src/declarative/ActionDefinitions.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
-msgid "Move Divider Right"
-msgstr "Пересунути вкладку праворуч"
+msgid "Move Divider Left"
+msgstr "Пересунути роздільник ліворуч"
 
 #: src/declarative/ActionDefinitions.qml:65
 #, kde-format
 msgctxt "@action"
-msgid "Move Divider Up"
-msgstr ""
+msgid "Move Divider Right"
+msgstr "Пересунути роздільник праворуч"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
-msgid "Move Divider Down"
-msgstr ""
+msgid "Move Divider Up"
+msgstr "Пересунути роздільник вище"
 
-#: src/declarative/ActionDefinitions.qml:71
+#: src/declarative/ActionDefinitions.qml:67
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Down"
+msgstr "Пересунути роздільник нижче"
+
+#: src/declarative/ActionDefinitions.qml:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Terminal"
 msgstr "Термінал"
 
-#: src/declarative/ActionDefinitions.qml:73
+#: src/declarative/ActionDefinitions.qml:74
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "Копіювати"
 
-#: src/declarative/ActionDefinitions.qml:74
+#: src/declarative/ActionDefinitions.qml:75
 #, kde-format
 msgctxt "@action"
 msgid "Paste"
 msgstr "Вставити"
 
-#: src/declarative/ActionDefinitions.qml:75
+#: src/declarative/ActionDefinitions.qml:76
 #, kde-format
 msgctxt "@action"
 msgid "Paste Selection"
 msgstr "Вставити позначене"
 
-#: src/declarative/ActionDefinitions.qml:76
+#: src/declarative/ActionDefinitions.qml:77
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "Вибрати все"
 
-#: src/declarative/ActionDefinitions.qml:77
+#: src/declarative/ActionDefinitions.qml:78
 #, kde-format
 msgctxt "@action"
 msgid "Keyboard Selection Mode"
 msgstr "Режим вибору клавіатури"
 
-#: src/declarative/ActionDefinitions.qml:78 src/kpart/Part.cpp:835
+#: src/declarative/ActionDefinitions.qml:79 src/kpart/Part.cpp:835
 #, kde-format
 msgctxt "@action"
 msgid "Save Output As…"
 msgstr "Зберегти виведене як…"
 
-#: src/declarative/ActionDefinitions.qml:79
+#: src/declarative/ActionDefinitions.qml:80
 #, kde-format
 msgctxt "@action"
 msgid "Clear Scrollback"
 msgstr "Спорожнити буфер гортання"
 
-#: src/declarative/ActionDefinitions.qml:80 src/kpart/Part.cpp:844
+#: src/declarative/ActionDefinitions.qml:81 src/kpart/Part.cpp:844
 #, kde-format
 msgctxt "@action"
 msgid "Reset Terminal"
 msgstr "Скинути термінал"
 
-#: src/declarative/ActionDefinitions.qml:81
+#: src/declarative/ActionDefinitions.qml:82
 #, kde-format
 msgctxt "@action"
 msgid "Find…"
 msgstr "Знайти…"
 
-#: src/declarative/ActionDefinitions.qml:86
+#: src/declarative/ActionDefinitions.qml:87
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "Відновити початковий масштаб"
 
-#: src/declarative/ActionDefinitions.qml:87 src/kpart/Part.cpp:787
+#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:787
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Line"
 msgstr "Гортати на один рядок вгору"
 
-#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:793
+#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Line"
 msgstr "Гортати на один рядок вниз"
 
-#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:799
+#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:799
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Page"
 msgstr "Гортати на одну сторінку вгору"
 
-#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:805
+#: src/declarative/ActionDefinitions.qml:91 src/kpart/Part.cpp:805
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Page"
 msgstr "Гортати на одну сторінку вниз"
 
-#: src/declarative/ActionDefinitions.qml:91
+#: src/declarative/ActionDefinitions.qml:92
 #, kde-format
 msgctxt "@action"
 msgid "Previous Prompt"
 msgstr "Попередній запит"
 
-#: src/declarative/ActionDefinitions.qml:92
+#: src/declarative/ActionDefinitions.qml:93
 #, kde-format
 msgctxt "@action"
 msgid "Next Prompt"
 msgstr "Наступний запит"
 
-#: src/declarative/ActionDefinitions.qml:93 src/kpart/Part.cpp:759
+#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:759
 #, kde-format
 msgctxt "@action"
 msgid "Copy Last Command Output"
 msgstr "Скопіювати виведені результати останньої команди"
 
-#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:868
+#: src/declarative/ActionDefinitions.qml:95 src/kpart/Part.cpp:868
 #, kde-format
 msgctxt "@action"
 msgid "Open Current Directory"
 msgstr "Відкрити поточний каталог"
 
-#: src/declarative/ActionDefinitions.qml:95
+#: src/declarative/ActionDefinitions.qml:96
 #, kde-format
 msgctxt "@action"
 msgid "Open Link…"
 msgstr "Відкрити посилання…"
 
-#: src/declarative/ActionDefinitions.qml:96 src/kpart/Part.cpp:872
+#: src/declarative/ActionDefinitions.qml:97 src/kpart/Part.cpp:872
 #, kde-format
 msgctxt "@action"
 msgid "Read-Only Terminal"
 msgstr "Термінал лише для читання"
 
-#: src/declarative/ActionDefinitions.qml:97
+#: src/declarative/ActionDefinitions.qml:98
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Activity"
 msgstr "Слідкувати за діяльністю"
 
-#: src/declarative/ActionDefinitions.qml:98
+#: src/declarative/ActionDefinitions.qml:99
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Silence"
@@ -478,19 +470,19 @@ msgctxt "@info"
 msgid "The terminal preset is no longer available."
 msgstr "Доступ до шаблону термінала втрачено."
 
-#: src/declarative/Main.qml:75 src/declarative/Main.qml:808
+#: src/declarative/Main.qml:75 src/declarative/Main.qml:809
 #, kde-format
 msgctxt "@title:menu"
 msgid "New Tab with Preset"
 msgstr "Нова вкладка з шаблоном"
 
-#: src/declarative/Main.qml:98 src/declarative/Main.qml:830
+#: src/declarative/Main.qml:98 src/declarative/Main.qml:831
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage Presets…"
 msgstr "Керування шаблонами…"
 
-#: src/declarative/Main.qml:570 src/kpart/Part.cpp:761
+#: src/declarative/Main.qml:571 src/kpart/Part.cpp:761
 #, kde-format
 msgctxt "@info"
 msgid "No command output is marked by the shell in retained history."
@@ -498,220 +490,215 @@ msgstr ""
 "У збереженому журналі командної оболонки не позначено виведені командами "
 "дані."
 
-#: src/declarative/Main.qml:800
+#: src/declarative/Main.qml:801
 #, kde-format
 msgctxt "@title:menu"
 msgid "File"
 msgstr "Файл"
 
-#: src/declarative/Main.qml:845 src/declarative/Main.qml:1244
+#: src/declarative/Main.qml:846 src/declarative/Main.qml:1247
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
 msgstr "Зміни"
 
-#: src/declarative/Main.qml:850 src/declarative/Main.qml:1334
+#: src/declarative/Main.qml:851 src/declarative/Main.qml:1337
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
 msgstr "Перегляд"
 
-#: src/declarative/Main.qml:853 src/declarative/Main.qml:1188
+#: src/declarative/Main.qml:854 src/declarative/Main.qml:1190
 #, kde-format
 msgctxt "@title:menu"
 msgid "Tabs"
 msgstr "Вкладки"
 
-#: src/declarative/Main.qml:858 src/declarative/Main.qml:1286
+#: src/declarative/Main.qml:859 src/declarative/Main.qml:1289
 #, kde-format
 msgctxt "@title:menu"
 msgid "Output"
 msgstr "Вивід"
 
-#: src/declarative/Main.qml:871 src/declarative/Main.qml:1230
+#: src/declarative/Main.qml:872 src/declarative/Main.qml:1232
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "Панелі"
 
-#: src/declarative/Main.qml:885
+#: src/declarative/Main.qml:887
 #, kde-format
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Параметри"
 
-#: src/declarative/Main.qml:892
+#: src/declarative/Main.qml:894
 #, kde-format
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "Довідка"
 
-#: src/declarative/Main.qml:933 src/ui/SettingsDialog.cpp:61
+#: src/declarative/Main.qml:935 src/ui/SettingsDialog.cpp:61
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
 msgstr "Вигляд"
 
-#: src/declarative/Main.qml:941 src/ui/SettingsDialog.cpp:67
+#: src/declarative/Main.qml:943 src/ui/SettingsDialog.cpp:67
 #, kde-format
 msgctxt "@title"
 msgid "Behavior"
 msgstr "Поведінка"
 
-#: src/declarative/Main.qml:949 src/declarative/Main.qml:1009
+#: src/declarative/Main.qml:951 src/declarative/Main.qml:1011
 #: src/ui/SettingsDialog.cpp:70
 #, kde-format
 msgctxt "@title"
 msgid "Terminal"
 msgstr "Термінал"
 
-#: src/declarative/Main.qml:957 src/ui/SettingsDialog.cpp:72
+#: src/declarative/Main.qml:959 src/ui/SettingsDialog.cpp:72
 #, kde-format
 msgctxt "@title"
 msgid "Presets"
 msgstr "Шаблони"
 
-#: src/declarative/Main.qml:965
+#: src/declarative/Main.qml:967
 #, kde-format
 msgctxt "@title"
 msgid "Keyboard"
 msgstr "Клавіатура"
 
-#: src/declarative/Main.qml:1092
+#: src/declarative/Main.qml:1094
 #, kde-format
 msgctxt "@action:button"
 msgid "New Tab with Preset"
 msgstr "Нова вкладка з шаблоном"
 
-#: src/declarative/Main.qml:1154
+#: src/declarative/Main.qml:1156
 #, kde-format
 msgctxt "@action:button"
 msgid "Application Menu"
 msgstr "Меню програми"
 
-#: src/declarative/Main.qml:1491 src/kpart/Part.cpp:1052
+#: src/declarative/Main.qml:1495 src/kpart/Part.cpp:1052
 #, kde-format
 msgctxt "@action"
 msgid "Open Link"
 msgstr "Відкрити посилання"
 
-#: src/declarative/Main.qml:1499 src/kpart/Part.cpp:1056
+#: src/declarative/Main.qml:1503 src/kpart/Part.cpp:1056
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link"
 msgstr "Копіювати посилання"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Quit Kwi?"
 msgstr "Вийти з Kwi?"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Закрити усі термінали?"
 
-#: src/declarative/Main.qml:1583
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#: src/declarative/Main.qml:1587
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "Закрити вкладку"
+msgstr "Закрити вкладку?"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Terminal?"
 msgstr "Закрити термінал?"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Quit Kwi"
 msgstr "Вийти з Kwi"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Закрити усі термінали"
 
-#: src/declarative/Main.qml:1591
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#: src/declarative/Main.qml:1595
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Закрити вкладку"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Terminal"
 msgstr "Закрити «Термінал»"
 
-#: src/declarative/Main.qml:1599 src/declarative/Main.qml:1677
+#: src/declarative/Main.qml:1603 src/declarative/Main.qml:1681
 #: src/kpart/Part.cpp:342 src/kpart/Part.cpp:1131
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "Більше не питати"
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will stop commands in all windows."
 msgstr "Вихід спричинить припинення виконання команд в усіх вікнах."
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Closing this window will stop its running commands."
 msgstr ""
 "Закриття цього вікна призведе до зупинення виконання відданих у ньому команд."
 
-#: src/declarative/Main.qml:1612
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#: src/declarative/Main.qml:1616
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
-msgstr ""
-"Закриття «%1» призведе до припинення виконання відданої у ньому команди."
+msgstr "Закриття «%1» призведе до припинення виконання відданих там команд."
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running command."
 msgstr ""
 "Закриття «%1» призведе до припинення виконання відданої у ньому команди."
 
-#: src/declarative/Main.qml:1662
+#: src/declarative/Main.qml:1666
 #, kde-format
 msgctxt "@title:window"
 msgid "Paste Multiple Lines?"
 msgstr "Вставити декілька рядків?"
 
-#: src/declarative/Main.qml:1669
+#: src/declarative/Main.qml:1673
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste"
 msgstr "Вставити"
 
-#: src/declarative/Main.qml:1691
+#: src/declarative/Main.qml:1695
 #, kde-format
 msgctxt "@info"
 msgid "Pasting this text may run commands."
 msgstr "Вставлення цього тексту може призвести до виконання команд."
 
-#: src/declarative/Main.qml:1708
+#: src/declarative/Main.qml:1712
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Paste preview"
 msgstr "Попередній перегляд вставлення"
 
-#: src/declarative/Main.qml:1715
+#: src/declarative/Main.qml:1719
 #, kde-format
 msgctxt "@info"
 msgid "Showing the first character."
@@ -721,85 +708,85 @@ msgstr[1] "Показ перших %1 символів."
 msgstr[2] "Показ перших %1 символів."
 msgstr[3] "Показ першого символу."
 
-#: src/declarative/Main.qml:1820
+#: src/declarative/Main.qml:1824
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Tab"
 msgstr "Перейменування вкладки"
 
-#: src/declarative/Main.qml:1825
+#: src/declarative/Main.qml:1829
 #, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "Перейменувати"
 
-#: src/declarative/Main.qml:1841
+#: src/declarative/Main.qml:1845
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Automatic title"
 msgstr "Автоматичний заголовок"
 
-#: src/declarative/Main.qml:1842
+#: src/declarative/Main.qml:1846
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tab title"
 msgstr "Заголовок вкладки"
 
-#: src/declarative/Main.qml:1849
+#: src/declarative/Main.qml:1853
 #, kde-format
 msgctxt "@info"
 msgid "Leave empty to use the automatic title."
 msgstr "Не заповнюйте, якщо слід використати автоматичний заголовок."
 
-#: src/declarative/Main.qml:1881
+#: src/declarative/Main.qml:1885
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter links…"
 msgstr "Фільтрувати посилання…"
 
-#: src/declarative/Main.qml:1881
+#: src/declarative/Main.qml:1885
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter tabs…"
 msgstr "Фільтрувати вкладки…"
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No links in the visible terminal output."
 msgstr "У видимому виведенні до термінала немає посилань."
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No matching links."
 msgstr "Немає відповідних посилань."
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No matching tabs."
 msgstr "Немає відповідних вкладок."
 
-#: src/declarative/Main.qml:1891
+#: src/declarative/Main.qml:1895
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Link"
 msgstr "Копіювати посилання"
 
-#: src/declarative/Main.qml:1940
+#: src/declarative/Main.qml:1944
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Terminal Output"
 msgstr "Зберегти виведення до термінала"
 
-#: src/declarative/Main.qml:1943
+#: src/declarative/Main.qml:1947
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text files (*.txt)"
 msgstr "текстові файли (*.txt)"
 
-#: src/declarative/Main.qml:1943
+#: src/declarative/Main.qml:1947
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All files (*)"
@@ -817,30 +804,29 @@ msgctxt "@info"
 msgid "Process finished."
 msgstr "Процес завершив роботу."
 
-#: src/declarative/PaneHeader.qml:131
+#: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "Відновити панелі"
 
-#: src/declarative/PaneHeader.qml:131
+#: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Максимізувати панель"
 
-#: src/declarative/PaneHeader.qml:152
+#: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "Параметри панелі"
 
-#: src/declarative/PaneHeader.qml:171
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#: src/declarative/PaneHeader.qml:181
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "Закрити вкладку"
+msgstr "Закрити панель"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -1081,13 +1067,19 @@ msgctxt "@option:check"
 msgid "Show status icons"
 msgstr "Показувати піктограми стану"
 
-#: src/declarative/settings/AppearanceSettings.qml:414
+#: src/declarative/settings/AppearanceSettings.qml:398
+#, kde-format
+msgctxt "@option:check"
+msgid "Show pane headers"
+msgstr ""
+
+#: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Color Scheme"
 msgstr "Імпортування схеми кольорів"
 
-#: src/declarative/settings/AppearanceSettings.qml:415
+#: src/declarative/settings/AppearanceSettings.qml:434
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Konsole Color Schemes (*.colorscheme)"
@@ -2242,33 +2234,30 @@ msgid "--preset requires a preset name."
 msgstr "--preset потребує назви шаблону."
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "--preset потребує назви шаблону."
+msgstr "--split потребує --target."
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "--preset потребує назви шаблону."
+msgstr "--target потребує --split."
 
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "Невідомий напрямок поділу: %1."
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "--preset потребує назви шаблону."
+msgstr "--target потребує коректного ідентифікатора сеансу."
 
 #: src/main.cpp:85
 #, kde-format
 msgid ""
 "--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
-msgstr ""
+msgstr "--split не можна поєднувати з --new-tab, --fullscreen і --tab-title."
 
 #: src/main.cpp:134
 #, kde-format
@@ -2342,26 +2331,24 @@ msgstr "Відкрити вікно у повноекранному режимі
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "Розділити панель призначення (%1)."
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "каталог"
+msgstr "напрямок"
 
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr ""
+msgstr "Панель призначення ідентифікована %1."
 
 #: src/main.cpp:161
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "ідентифікатор"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2662,7 +2649,7 @@ msgstr "Виберіть локальний шаблон термінала Kwi.
 msgid "This file is not a valid Kwi launch preset."
 msgstr "Цей файл не є коректним шаблоном запуску Kwi."
 
-#: src/settings/TerminalSettings.cpp:165
+#: src/settings/TerminalSettings.cpp:166
 #, kde-format
 msgctxt "@info title format preview"
 msgid "Shell"
@@ -2712,11 +2699,9 @@ msgid "The terminal preset %1 is not available."
 msgstr "Немає доступу до шаблону термінала %1."
 
 #: src/WindowManager.cpp:713
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "Доступ до шаблону термінала втрачено."
+msgstr "Втрачено доступ до панелі термінала призначення."
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Color scheme:"

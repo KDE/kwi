@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:07+0000\n"
-"PO-Revision-Date: 2026-12-09 06:02+0100\n"
+"POT-Creation-Date: 2026-12-11 01:11+0000\n"
+"PO-Revision-Date: 2026-12-10 05:59+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -206,261 +206,253 @@ msgid "Switch to Tab %1"
 msgstr "%1-ე ჩანართზე გადართვა"
 
 #: src/declarative/ActionDefinitions.qml:48
+#: src/declarative/settings/AppearanceSettings.qml:392
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "პანელები"
 
 #: src/declarative/ActionDefinitions.qml:50
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "Solarized ღია"
+msgstr "გაყოფა მარჯვნივ"
 
 #: src/declarative/ActionDefinitions.qml:51
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "ქვემოთ გაყოფა"
 
 #: src/declarative/ActionDefinitions.qml:52
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Close Pane"
-msgstr "ჩანართის დახურვა"
+msgid "Split Automatically"
+msgstr ""
 
 #: src/declarative/ActionDefinitions.qml:53
 #, kde-format
 msgctxt "@action"
-msgid "Maximize Pane"
-msgstr ""
+msgid "Close Pane"
+msgstr "პანელის დახურვა"
 
 #: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
-msgid "Equalize Panes"
-msgstr ""
+msgid "Maximize Pane"
+msgstr "პანელის გაშლა"
 
 #: src/declarative/ActionDefinitions.qml:55
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Detach Pane"
-msgstr "ჩანართის მოხსნა"
+msgid "Equalize Panes"
+msgstr "პანელების გათანაბრება"
 
 #: src/declarative/ActionDefinitions.qml:56
 #, kde-format
 msgctxt "@action"
-msgid "Move Pane to New Tab"
-msgstr ""
+msgid "Detach Pane"
+msgstr "პანელის მოხსნა"
 
 #: src/declarative/ActionDefinitions.qml:57
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Next Pane"
-msgstr "შემდეგი ჩანართი"
+msgid "Move Pane to New Tab"
+msgstr "პანელის გადატანა ახალ ჩანართში"
 
 #: src/declarative/ActionDefinitions.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
-msgid "Previous Pane"
-msgstr "წინა ჩანართი"
+msgid "Next Pane"
+msgstr "შემდეგი პანელი"
 
 #: src/declarative/ActionDefinitions.qml:59
 #, kde-format
 msgctxt "@action"
-msgid "Focus Pane Left"
-msgstr ""
+msgid "Previous Pane"
+msgstr "წინა პანელი"
 
 #: src/declarative/ActionDefinitions.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
-msgid "Focus Pane Right"
-msgstr "ჩანართის გადატანა მარჯვნივ"
+msgid "Focus Pane Left"
+msgstr "ფოკუსი მარცხენა პანელზე"
 
 #: src/declarative/ActionDefinitions.qml:61
 #, kde-format
 msgctxt "@action"
-msgid "Focus Pane Up"
-msgstr ""
+msgid "Focus Pane Right"
+msgstr "ფოკუსი მარჯვენა პანელზე"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
-msgid "Focus Pane Down"
-msgstr ""
+msgid "Focus Pane Up"
+msgstr "ფოკუსი ზედა პანელზე"
 
 #: src/declarative/ActionDefinitions.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
-msgid "Move Divider Left"
-msgstr "ჩანართის გადატანა მარცხნივ"
+msgid "Focus Pane Down"
+msgstr "ფოკუსი ქვედა პანელზე"
 
 #: src/declarative/ActionDefinitions.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
-msgid "Move Divider Right"
-msgstr "ჩანართის გადატანა მარჯვნივ"
+msgid "Move Divider Left"
+msgstr "გამყოფის გადატანა მარცხნივ"
 
 #: src/declarative/ActionDefinitions.qml:65
 #, kde-format
 msgctxt "@action"
-msgid "Move Divider Up"
-msgstr ""
+msgid "Move Divider Right"
+msgstr "გამყოფის გადატანა მარჯვნივ"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
-msgid "Move Divider Down"
-msgstr ""
+msgid "Move Divider Up"
+msgstr "გამყოფის ატანა"
 
-#: src/declarative/ActionDefinitions.qml:71
+#: src/declarative/ActionDefinitions.qml:67
+#, kde-format
+msgctxt "@action"
+msgid "Move Divider Down"
+msgstr "გამყოფის ჩამოტანა"
+
+#: src/declarative/ActionDefinitions.qml:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Terminal"
 msgstr "ტერმინალი"
 
-#: src/declarative/ActionDefinitions.qml:73
+#: src/declarative/ActionDefinitions.qml:74
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "კოპირება"
 
-#: src/declarative/ActionDefinitions.qml:74
+#: src/declarative/ActionDefinitions.qml:75
 #, kde-format
 msgctxt "@action"
 msgid "Paste"
 msgstr "ჩასმა"
 
-#: src/declarative/ActionDefinitions.qml:75
+#: src/declarative/ActionDefinitions.qml:76
 #, kde-format
 msgctxt "@action"
 msgid "Paste Selection"
 msgstr "მონიშნულის ჩასმა"
 
-#: src/declarative/ActionDefinitions.qml:76
+#: src/declarative/ActionDefinitions.qml:77
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "ყველას მონიშვნა"
 
-#: src/declarative/ActionDefinitions.qml:77
+#: src/declarative/ActionDefinitions.qml:78
 #, kde-format
 msgctxt "@action"
 msgid "Keyboard Selection Mode"
 msgstr "კლავიატურის მონიშვნის რეჟიმი"
 
-#: src/declarative/ActionDefinitions.qml:78 src/kpart/Part.cpp:835
+#: src/declarative/ActionDefinitions.qml:79 src/kpart/Part.cpp:835
 #, kde-format
 msgctxt "@action"
 msgid "Save Output As…"
 msgstr "გამოტანის შენახვა, როგორც…"
 
-#: src/declarative/ActionDefinitions.qml:79
+#: src/declarative/ActionDefinitions.qml:80
 #, kde-format
 msgctxt "@action"
 msgid "Clear Scrollback"
 msgstr "საუბრის გაწმენდა"
 
-#: src/declarative/ActionDefinitions.qml:80 src/kpart/Part.cpp:844
+#: src/declarative/ActionDefinitions.qml:81 src/kpart/Part.cpp:844
 #, kde-format
 msgctxt "@action"
 msgid "Reset Terminal"
 msgstr "ტერმინალის ჩამოყრა"
 
-#: src/declarative/ActionDefinitions.qml:81
+#: src/declarative/ActionDefinitions.qml:82
 #, kde-format
 msgctxt "@action"
 msgid "Find…"
 msgstr "ძებნა…"
 
-#: src/declarative/ActionDefinitions.qml:86
+#: src/declarative/ActionDefinitions.qml:87
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "გადიდების ჩამოყრა"
 
-#: src/declarative/ActionDefinitions.qml:87 src/kpart/Part.cpp:787
+#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:787
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Line"
 msgstr "ერთი ხაზით მაღლა აწევა"
 
-#: src/declarative/ActionDefinitions.qml:88 src/kpart/Part.cpp:793
+#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Line"
 msgstr "ერთი ხაზით დაბლა ჩამოწევა"
 
-#: src/declarative/ActionDefinitions.qml:89 src/kpart/Part.cpp:799
+#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:799
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Up One Page"
 msgstr "ერთი გვერდით მაღლა აწევა"
 
-#: src/declarative/ActionDefinitions.qml:90 src/kpart/Part.cpp:805
+#: src/declarative/ActionDefinitions.qml:91 src/kpart/Part.cpp:805
 #, kde-format
 msgctxt "@action"
 msgid "Scroll Down One Page"
 msgstr "ერთი გვერდით დაბლა ჩამოწევა"
 
-#: src/declarative/ActionDefinitions.qml:91
+#: src/declarative/ActionDefinitions.qml:92
 #, kde-format
 msgctxt "@action"
 msgid "Previous Prompt"
 msgstr "წინა მოთხოვნა"
 
-#: src/declarative/ActionDefinitions.qml:92
+#: src/declarative/ActionDefinitions.qml:93
 #, kde-format
 msgctxt "@action"
 msgid "Next Prompt"
 msgstr "შემდეგი მოთხოვნა"
 
-#: src/declarative/ActionDefinitions.qml:93 src/kpart/Part.cpp:759
+#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:759
 #, kde-format
 msgctxt "@action"
 msgid "Copy Last Command Output"
 msgstr "ბოლოს ბრძანების გამოტანის კოპირება"
 
-#: src/declarative/ActionDefinitions.qml:94 src/kpart/Part.cpp:868
+#: src/declarative/ActionDefinitions.qml:95 src/kpart/Part.cpp:868
 #, kde-format
 msgctxt "@action"
 msgid "Open Current Directory"
 msgstr "მიმდინარე საქაღალდის გახსნა"
 
-#: src/declarative/ActionDefinitions.qml:95
+#: src/declarative/ActionDefinitions.qml:96
 #, kde-format
 msgctxt "@action"
 msgid "Open Link…"
 msgstr "ბმულის გახსნა…"
 
-#: src/declarative/ActionDefinitions.qml:96 src/kpart/Part.cpp:872
+#: src/declarative/ActionDefinitions.qml:97 src/kpart/Part.cpp:872
 #, kde-format
 msgctxt "@action"
 msgid "Read-Only Terminal"
 msgstr "მხოლოდ-წაკითხვადი ტერმინალი"
 
-#: src/declarative/ActionDefinitions.qml:97
+#: src/declarative/ActionDefinitions.qml:98
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Activity"
 msgstr "აქტივობის მონიტორინგი"
 
-#: src/declarative/ActionDefinitions.qml:98
+#: src/declarative/ActionDefinitions.qml:99
 #, kde-format
 msgctxt "@action"
 msgid "Monitor for Silence"
@@ -478,236 +470,232 @@ msgctxt "@info"
 msgid "The terminal preset is no longer available."
 msgstr "ტერმინალის პრესეტი ხელმისაწვდომი აღარაა."
 
-#: src/declarative/Main.qml:75 src/declarative/Main.qml:808
+#: src/declarative/Main.qml:75 src/declarative/Main.qml:809
 #, kde-format
 msgctxt "@title:menu"
 msgid "New Tab with Preset"
 msgstr "ახალი ჩანართი პრესეტით"
 
-#: src/declarative/Main.qml:98 src/declarative/Main.qml:830
+#: src/declarative/Main.qml:98 src/declarative/Main.qml:831
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage Presets…"
 msgstr "პრესეტების მართვა…"
 
-#: src/declarative/Main.qml:570 src/kpart/Part.cpp:761
+#: src/declarative/Main.qml:571 src/kpart/Part.cpp:761
 #, kde-format
 msgctxt "@info"
 msgid "No command output is marked by the shell in retained history."
 msgstr ""
 "შენარჩუნებულ საქაღალდეში ამ გარსის მიერ ბრძანების გამონატანი დანიშნული არაა."
 
-#: src/declarative/Main.qml:800
+#: src/declarative/Main.qml:801
 #, kde-format
 msgctxt "@title:menu"
 msgid "File"
 msgstr "ფაილი"
 
-#: src/declarative/Main.qml:845 src/declarative/Main.qml:1244
+#: src/declarative/Main.qml:846 src/declarative/Main.qml:1247
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
 msgstr "ჩასწორება"
 
-#: src/declarative/Main.qml:850 src/declarative/Main.qml:1334
+#: src/declarative/Main.qml:851 src/declarative/Main.qml:1337
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
 msgstr "ხედი"
 
-#: src/declarative/Main.qml:853 src/declarative/Main.qml:1188
+#: src/declarative/Main.qml:854 src/declarative/Main.qml:1190
 #, kde-format
 msgctxt "@title:menu"
 msgid "Tabs"
 msgstr "ჩანართები"
 
-#: src/declarative/Main.qml:858 src/declarative/Main.qml:1286
+#: src/declarative/Main.qml:859 src/declarative/Main.qml:1289
 #, kde-format
 msgctxt "@title:menu"
 msgid "Output"
 msgstr "გამოტანა"
 
-#: src/declarative/Main.qml:871 src/declarative/Main.qml:1230
+#: src/declarative/Main.qml:872 src/declarative/Main.qml:1232
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "პანელები"
 
-#: src/declarative/Main.qml:885
+#: src/declarative/Main.qml:887
 #, kde-format
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "მორგება"
 
-#: src/declarative/Main.qml:892
+#: src/declarative/Main.qml:894
 #, kde-format
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "დახმარება"
 
-#: src/declarative/Main.qml:933 src/ui/SettingsDialog.cpp:61
+#: src/declarative/Main.qml:935 src/ui/SettingsDialog.cpp:61
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
 msgstr "გარეგნობა"
 
-#: src/declarative/Main.qml:941 src/ui/SettingsDialog.cpp:67
+#: src/declarative/Main.qml:943 src/ui/SettingsDialog.cpp:67
 #, kde-format
 msgctxt "@title"
 msgid "Behavior"
 msgstr "ქცევა"
 
-#: src/declarative/Main.qml:949 src/declarative/Main.qml:1009
+#: src/declarative/Main.qml:951 src/declarative/Main.qml:1011
 #: src/ui/SettingsDialog.cpp:70
 #, kde-format
 msgctxt "@title"
 msgid "Terminal"
 msgstr "ტერმინალი"
 
-#: src/declarative/Main.qml:957 src/ui/SettingsDialog.cpp:72
+#: src/declarative/Main.qml:959 src/ui/SettingsDialog.cpp:72
 #, kde-format
 msgctxt "@title"
 msgid "Presets"
 msgstr "პრესეტები"
 
-#: src/declarative/Main.qml:965
+#: src/declarative/Main.qml:967
 #, kde-format
 msgctxt "@title"
 msgid "Keyboard"
 msgstr "კლავიატურა"
 
-#: src/declarative/Main.qml:1092
+#: src/declarative/Main.qml:1094
 #, kde-format
 msgctxt "@action:button"
 msgid "New Tab with Preset"
 msgstr "ახალი ჩანართი პრესეტით"
 
-#: src/declarative/Main.qml:1154
+#: src/declarative/Main.qml:1156
 #, kde-format
 msgctxt "@action:button"
 msgid "Application Menu"
 msgstr "აპლიკაციის მენიუ"
 
-#: src/declarative/Main.qml:1491 src/kpart/Part.cpp:1052
+#: src/declarative/Main.qml:1495 src/kpart/Part.cpp:1052
 #, kde-format
 msgctxt "@action"
 msgid "Open Link"
 msgstr "ბმულის გახსნა"
 
-#: src/declarative/Main.qml:1499 src/kpart/Part.cpp:1056
+#: src/declarative/Main.qml:1503 src/kpart/Part.cpp:1056
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link"
 msgstr "ბმულის კოპირება"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Quit Kwi?"
 msgstr "გნებავთ Kwi-დან გასვლა?"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "გნებავთ ყველა ტერმინალის დახურვა?"
 
-#: src/declarative/Main.qml:1583
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#: src/declarative/Main.qml:1587
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "ჩანართის დახურვა"
+msgstr "დავხურო ჩანართი?"
 
-#: src/declarative/Main.qml:1583
+#: src/declarative/Main.qml:1587
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Terminal?"
 msgstr "გნებავთ ტერმინალის დახურვა?"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Quit Kwi"
 msgstr "Kwi-დან გასვლა"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "ყველა ტერმინალის დახურვა"
 
-#: src/declarative/Main.qml:1591
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#: src/declarative/Main.qml:1595
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "ჩანართის დახურვა"
 
-#: src/declarative/Main.qml:1591
+#: src/declarative/Main.qml:1595
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Terminal"
 msgstr "ტერმინალის დახურვა"
 
-#: src/declarative/Main.qml:1599 src/declarative/Main.qml:1677
+#: src/declarative/Main.qml:1603 src/declarative/Main.qml:1681
 #: src/kpart/Part.cpp:342 src/kpart/Part.cpp:1131
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "აღარ მკითხო"
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will stop commands in all windows."
 msgstr "გასვლა ბრძანებებს ყველა ფანჯარაში გააჩერებს."
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Closing this window will stop its running commands."
 msgstr "ამ ფანჯრის დახურვა მასში გაშვებულ ყველა ბრძანებას დაასრულებს."
 
-#: src/declarative/Main.qml:1612
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#: src/declarative/Main.qml:1616
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
-msgstr "\"%1\"-ის დახურვა მასში გაშვებულ ბრძანებას გააჩერებს."
+msgstr "\"%1\"-ის დახურვა მის გაშვებულ ბრძანებებს გააჩერებს."
 
-#: src/declarative/Main.qml:1612
+#: src/declarative/Main.qml:1616
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running command."
 msgstr "\"%1\"-ის დახურვა მასში გაშვებულ ბრძანებას გააჩერებს."
 
-#: src/declarative/Main.qml:1662
+#: src/declarative/Main.qml:1666
 #, kde-format
 msgctxt "@title:window"
 msgid "Paste Multiple Lines?"
 msgstr "გნებავთ ერთზე მეტი ხაზის ჩასმა?"
 
-#: src/declarative/Main.qml:1669
+#: src/declarative/Main.qml:1673
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste"
 msgstr "ჩასმა"
 
-#: src/declarative/Main.qml:1691
+#: src/declarative/Main.qml:1695
 #, kde-format
 msgctxt "@info"
 msgid "Pasting this text may run commands."
 msgstr "ამ ტექსტის ჩასმას ბრძანებების გაშვება შეუძლია."
 
-#: src/declarative/Main.qml:1708
+#: src/declarative/Main.qml:1712
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Paste preview"
 msgstr "ჩასმის გადახედვა"
 
-#: src/declarative/Main.qml:1715
+#: src/declarative/Main.qml:1719
 #, kde-format
 msgctxt "@info"
 msgid "Showing the first character."
@@ -715,85 +703,85 @@ msgid_plural "Showing the first %1 characters."
 msgstr[0] "ნაჩვენებია პირველი სიმბოლო."
 msgstr[1] "ნაჩვენებია პირველი %1 სიმბოლო."
 
-#: src/declarative/Main.qml:1820
+#: src/declarative/Main.qml:1824
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Tab"
 msgstr "ჩანართის სახელის გადარქმევა"
 
-#: src/declarative/Main.qml:1825
+#: src/declarative/Main.qml:1829
 #, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "სახელის გადარქმევა"
 
-#: src/declarative/Main.qml:1841
+#: src/declarative/Main.qml:1845
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Automatic title"
 msgstr "ავტომატური სათაური"
 
-#: src/declarative/Main.qml:1842
+#: src/declarative/Main.qml:1846
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tab title"
 msgstr "ჩანართის სათაური"
 
-#: src/declarative/Main.qml:1849
+#: src/declarative/Main.qml:1853
 #, kde-format
 msgctxt "@info"
 msgid "Leave empty to use the automatic title."
 msgstr "დატოვეთ ცარიელი ავტომატური სათაურის გამოსაყენებლად."
 
-#: src/declarative/Main.qml:1881
+#: src/declarative/Main.qml:1885
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter links…"
 msgstr "ბმულების გაფილტვრა…"
 
-#: src/declarative/Main.qml:1881
+#: src/declarative/Main.qml:1885
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter tabs…"
 msgstr "ჩანართების გაფილტვრა…"
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No links in the visible terminal output."
 msgstr "ხილულ ტერმინალის გამონატანში ბმულები არაა."
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No matching links."
 msgstr "შესაბამისი ბმულების გარეშე."
 
-#: src/declarative/Main.qml:1882
+#: src/declarative/Main.qml:1886
 #, kde-format
 msgctxt "@info"
 msgid "No matching tabs."
 msgstr "შესაბამისი ჩანართების გარეშე."
 
-#: src/declarative/Main.qml:1891
+#: src/declarative/Main.qml:1895
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Link"
 msgstr "ბმულის კოპირება"
 
-#: src/declarative/Main.qml:1940
+#: src/declarative/Main.qml:1944
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Terminal Output"
 msgstr "ტერმინალის გამოტანის შენახვა"
 
-#: src/declarative/Main.qml:1943
+#: src/declarative/Main.qml:1947
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text files (*.txt)"
 msgstr "ტექსტური ფაილები (*.txt)"
 
-#: src/declarative/Main.qml:1943
+#: src/declarative/Main.qml:1947
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All files (*)"
@@ -811,30 +799,29 @@ msgctxt "@info"
 msgid "Process finished."
 msgstr "პროცესი დასრულდა."
 
-#: src/declarative/PaneHeader.qml:131
+#: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "პანელების აღდგენა"
 
-#: src/declarative/PaneHeader.qml:131
+#: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "პანელის გაშლა"
 
-#: src/declarative/PaneHeader.qml:152
+#: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "პანელის მორგება"
 
-#: src/declarative/PaneHeader.qml:171
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#: src/declarative/PaneHeader.qml:181
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "ჩანართის დახურვა"
+msgstr "პანელის დახურვა"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -1073,13 +1060,19 @@ msgctxt "@option:check"
 msgid "Show status icons"
 msgstr "სტატუსის ხატულების ჩვენება"
 
-#: src/declarative/settings/AppearanceSettings.qml:414
+#: src/declarative/settings/AppearanceSettings.qml:398
+#, kde-format
+msgctxt "@option:check"
+msgid "Show pane headers"
+msgstr ""
+
+#: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Color Scheme"
 msgstr "ფერების სქემის შემოტანა"
 
-#: src/declarative/settings/AppearanceSettings.qml:415
+#: src/declarative/settings/AppearanceSettings.qml:434
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Konsole Color Schemes (*.colorscheme)"
@@ -2226,33 +2219,32 @@ msgid "--preset requires a preset name."
 msgstr "--preset-ს პრესეტის სახელი სჭირდება."
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "--preset-ს პრესეტის სახელი სჭირდება."
+msgstr "პარამეტრს --split სჭირდება --target."
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "--preset-ს პრესეტის სახელი სჭირდება."
+msgstr "პარამეტრს --target სჭირდება --split."
 
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "გაყოფის უცნობი მიმართულება: %1."
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "--preset-ს პრესეტის სახელი სჭირდება."
+msgstr "პარამეტრს --target სესიის სწორი ID სჭირდება."
 
 #: src/main.cpp:85
 #, kde-format
 msgid ""
 "--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
 msgstr ""
+"პარამეტრს --split ვერ მიუთითებთ პარამეტრებთან --new-tab, --fullscreen ან --"
+"tab-title ერთად."
 
 #: src/main.cpp:134
 #, kde-format
@@ -2326,26 +2318,24 @@ msgstr "ფანჯრის სრულ ეკრანზე გახსნ
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "სამიზნე პანელის გაყოფა (%1)."
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "საქაღალდე"
+msgstr "მიმართულება"
 
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr ""
+msgstr "%1-ის მიერ იდენტიფიცირებული სამიზნე პანელი."
 
 #: src/main.cpp:161
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "id"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2641,7 +2631,7 @@ msgstr "ლოკალური Kwi-ის ტერმინალის პ�
 msgid "This file is not a valid Kwi launch preset."
 msgstr "ეს ფაილი სწორი Kwi-ის გაშვების პრესეტი არაა."
 
-#: src/settings/TerminalSettings.cpp:165
+#: src/settings/TerminalSettings.cpp:166
 #, kde-format
 msgctxt "@info title format preview"
 msgid "Shell"
@@ -2691,8 +2681,6 @@ msgid "The terminal preset %1 is not available."
 msgstr "ტერმინალის პრესეტი %1 ხელმისაწვდომი არაა."
 
 #: src/WindowManager.cpp:713
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "ტერმინალის პრესეტი ხელმისაწვდომი აღარაა."
+msgstr "სამიზნე ტერმინალის პანელი ხელმისაწვდომი აღარაა."

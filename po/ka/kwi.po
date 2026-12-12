@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:11+0000\n"
-"PO-Revision-Date: 2026-12-10 05:59+0100\n"
+"PO-Revision-Date: 2026-12-11 05:57+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -228,7 +228,7 @@ msgstr "ქვემოთ გაყოფა"
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "ავტომატურად გაყოფა"
 
 #: src/declarative/ActionDefinitions.qml:53
 #, kde-format
@@ -1064,7 +1064,7 @@ msgstr "სტატუსის ხატულების ჩვენებ�
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "პანელის სათაურების ჩვენება"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format

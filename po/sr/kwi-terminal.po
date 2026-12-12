@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 15:09+0000\n"
-"PO-Revision-Date: 2026-11-15 10:40+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -169,7 +169,7 @@ msgstr "Терминал"
 #: libs/kwi-terminal/src/Session.cpp:388
 #, kde-format
 msgid "Program '%1' crashed."
-msgstr ""
+msgstr "Програм „%1“ се срушио."
 
 #: libs/kwi-terminal/src/Session.cpp:671
 #, kde-format

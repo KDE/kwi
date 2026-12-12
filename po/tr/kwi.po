@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:11+0000\n"
-"PO-Revision-Date: 2026-12-10 17:49+0300\n"
+"PO-Revision-Date: 2026-12-11 17:25+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -227,7 +227,7 @@ msgstr "Aşağı Doğru Böl"
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "Kendiliğinden Böl"
 
 #: src/declarative/ActionDefinitions.qml:53
 #, kde-format
@@ -1063,7 +1063,7 @@ msgstr "Durum simgelerini göster"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "Bölme başlıklarını göster"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format

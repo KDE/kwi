@@ -7,9 +7,9 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:11+0000\n"
-"PO-Revision-Date: 2026-12-10 09:40+0200\n"
+"PO-Revision-Date: 2026-12-11 13:20+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
-"Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
+"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -228,7 +228,7 @@ msgstr "Розділити нижче"
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "Розділити автоматично"
 
 #: src/declarative/ActionDefinitions.qml:53
 #, kde-format
@@ -1071,7 +1071,7 @@ msgstr "Показувати піктограми стану"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "Показувати заголовки панелей"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format

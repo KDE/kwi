@@ -129,6 +129,10 @@
         <p xml:lang="pt-BR">Terminal:</p>
         <p xml:lang="ru">Терминал:</p>
         <p xml:lang="sl">Terminal:</p>
+        <p xml:lang="sr">Терминал:</p>
+        <p xml:lang="sr-Latn">Terminal:</p>
+        <p xml:lang="sr-ijekavian">Терминал:</p>
+        <p xml:lang="sr-ijekavianlatin">Terminal:</p>
         <p xml:lang="tr">Uçbirim:</p>
         <p xml:lang="uk">Термінал:</p>
         <p xml:lang="zh-TW">終端機：</p>
@@ -145,6 +149,10 @@
           <li xml:lang="pt-BR">Uma nova opção de configuração para controlar a aparência de textos em "negrito/intenso" no terminal: negrito, cores intensas ou ambos (solicitações de recurso nº 529169, nº 529277)</li>
           <li xml:lang="ru">Новый параметр, определяющий вид «жирного» текста терминала: жирный шрифт, насыщенные цвета или и то, и другое (запросы #529169, #529277)</li>
           <li xml:lang="sl">Nova konfiguracijska možnost za nadzor videza »krepkega/intenzivnega« besedila v terminalu: krepko, intenzivne barve ali oboje (zahteve po novih zmožnostih št. 529169, 529277)</li>
+          <li xml:lang="sr">Нова опција поставе за изглед „подебљаног/изразитог“ текста у терминалу: подебљан фонт, изразите боје или обоје (захтеви за могућност #529169, #529277)</li>
+          <li xml:lang="sr-Latn">Nova opcija postave za izgled „podebljanog/izrazitog“ teksta u terminalu: podebljan font, izrazite boje ili oboje (zahtevi za mogućnost #529169, #529277)</li>
+          <li xml:lang="sr-ijekavian">Нова опција поставе за изглед „подебљаног/изразитог“ текста у терминалу: подебљан фонт, изразите боје или обоје (захтјеви за могућност #529169, #529277)</li>
+          <li xml:lang="sr-ijekavianlatin">Nova opcija postave za izgled „podebljanog/izrazitog“ teksta u terminalu: podebljan font, izrazite boje ili oboje (zahtjevi za mogućnost #529169, #529277)</li>
           <li xml:lang="tr">Uçbirim metninin ne kadar “kalın/yoğun” olduğunu denetlemek için yapılandırma seçeneği: Kalın, yoğun rentler veya her ikisi (#529169, #529277)</li>
           <li xml:lang="uk">Новий параметр налаштувань керування виглядом «жирного» або «яскравого» тексту у терміналі: жирне накреслення, яскраві кольори або і те, й інше (запити на нові можливості 529169 і 529277)</li>
           <li>A new config option to hide the scrollbar (feature requests #529434)</li>
@@ -159,6 +167,10 @@
           <li xml:lang="pt-BR">Uma nova opção de configuração para ocultar a barra de rolagem (solicitação de recurso nº 529434)</li>
           <li xml:lang="ru">Новый параметр, позволяющий скрыть полосу прокрутки (запрос #529434)</li>
           <li xml:lang="sl">Nova konfiguracijska možnost za skrivanje drsnika (zahteve po zmožnosti št. 529434)</li>
+          <li xml:lang="sr">Нова опција поставе за скривање клизачке траке (захтев за могућност #529434)</li>
+          <li xml:lang="sr-Latn">Nova opcija postave za skrivanje klizačke trake (zahtev za mogućnost #529434)</li>
+          <li xml:lang="sr-ijekavian">Нова опција поставе за скривање клизачке траке (захтјев за могућност #529434)</li>
+          <li xml:lang="sr-ijekavianlatin">Nova opcija postave za skrivanje klizačke trake (zahtjev za mogućnost #529434)</li>
           <li xml:lang="tr">Sarma çubuğunu gizlemek için yeni bir yapılandırma seçeneği (#529434)</li>
           <li xml:lang="uk">Новий параметр налаштувань для приховування смужки гортання (запит на нову можливість 529434)</li>
           <li>Kwi now supports the "faint" color set in Konsole color schemes</li>
@@ -173,6 +185,10 @@
           <li xml:lang="pt-BR">O Kwi agora oferece suporte ao conjunto de cores "faint" (fracas) nos esquemas de cores do Konsole</li>
           <li xml:lang="ru">Kwi теперь поддерживает набор «бледных» цветов из цветовых схем Konsole</li>
           <li xml:lang="sl">Kwi zdaj podpira nabor bledih barv v barvnih shemah programa Konsole</li>
+          <li xml:lang="sr">Kwi сада подржава скуп „бледих“ боја у шемама боја Конзоле</li>
+          <li xml:lang="sr-Latn">Kwi sada podržava skup „bledih“ boja u šemama boja Konsole</li>
+          <li xml:lang="sr-ijekavian">Kwi сада подржава скуп „блиједих“ боја у шемама боја Конзоле</li>
+          <li xml:lang="sr-ijekavianlatin">Kwi sada podržava skup „blijedih“ boja u šemama boja Konsole</li>
           <li xml:lang="tr">Kwi artık, Konsole renk şemalarındaki “soluk” renkleri destekliyor.</li>
           <li xml:lang="uk">У новій версії Kwi передбачено підтримку набору кольорів «faint» (тьмяні кольори) у схемах кольорів Konsole</li>
           <li>The cursor is now colored to match the cell background color, making for more pleasant user experience e.g. in editors with syntax highlighting (feature request #529170)</li>
@@ -187,6 +203,10 @@
           <li xml:lang="pt-BR">O cursor agora possui uma cor que combina com a cor de fundo da célula, proporcionando uma experiência de usuário mais agradável — por exemplo, em editores com destaque de sintaxe (solicitação de recurso nº 529170).</li>
           <li xml:lang="ru">Цвет курсора теперь соответствует цвету фона ячейки, что удобнее, например, в редакторах с подсветкой синтаксиса (запрос #529170)</li>
           <li xml:lang="sl">Kazalka je zdaj obarvana skladno z barvo ozadja celice, kar zagotavlja prijetnejšo uporabniško izkušnjo, npr. v urejevalnikih s poudarjanjem sintakse (zahteva za novo zmožnost št. 529170).</li>
+          <li xml:lang="sr">Курсор је сада обојен према боји позадине ћелије, што чини рад пријатнијим, нпр. у уређивачима са истицањем синтаксе (захтев за могућност #529170)</li>
+          <li xml:lang="sr-Latn">Kursor je sada obojen prema boji pozadine ćelije, što čini rad prijatnijim, npr. u uređivačima sa isticanjem sintakse (zahtev za mogućnost #529170)</li>
+          <li xml:lang="sr-ijekavian">Курсор је сада обојен према боји позадине ћелије, што чини рад пријатнијим, нпр. у уређивачима са истицањем синтаксе (захтјев за могућност #529170)</li>
+          <li xml:lang="sr-ijekavianlatin">Kursor je sada obojen prema boji pozadine ćelije, što čini rad prijatnijim, npr. u uređivačima sa isticanjem sintakse (zahtjev za mogućnost #529170)</li>
           <li xml:lang="tr">İmleç artık hücre arka plan rengiyle eşleşecek şekilde renklendirildi; bu da daha hoş bir kullanıcı deneyimi sağlıyor; özellikle söz dizimi vurgulamalı düzenleyicilerde (#529170).</li>
           <li xml:lang="uk">У новій версії колір курсору збігається з кольором тла комірки, що робить роботу зручнішою — наприклад, у редакторах із підсвічуванням синтаксису (запит на додавання можливості 529170).</li>
           <li>Flatpak builds now allow choosing a bitmap font for the terminal (fixes bug #529204)</li>
@@ -201,6 +221,10 @@
           <li xml:lang="pt-BR">As compilações Flatpak agora permitem escolher uma fonte bitmap para o terminal (corrige o bug nº 529204)</li>
           <li xml:lang="ru">В сборках Flatpak теперь можно выбрать для терминала растровый шрифт (исправлена ошибка #529204)</li>
           <li xml:lang="sl">Različice Flatpak zdaj omogočajo izbiro bitne pisave za terminal (odpravlja napako št. 529204)</li>
+          <li xml:lang="sr">флатпак градње сада омогућавају избор битмапског фонта за терминал (исправља грешку #529204)</li>
+          <li xml:lang="sr-Latn">Flatpak gradnje sada omogućavaju izbor bitmapskog fonta za terminal (ispravlja grešku #529204)</li>
+          <li xml:lang="sr-ijekavian">флатпак градње сада омогућавају избор битмапског фонта за терминал (исправља грешку #529204)</li>
+          <li xml:lang="sr-ijekavianlatin">Flatpak gradnje sada omogućavaju izbor bitmapskog fonta za terminal (ispravlja grešku #529204)</li>
           <li xml:lang="tr">Flatpak yapıları artık uçbirim için bir biteşlem yazı tipi seçilmesine izin veriyor (#529204).</li>
           <li xml:lang="uk">У збірках Flatpak тепер можна вибрати растровий шрифт для термінала (виправлено ваду 529204)</li>
           <li>Mouse clicks will now also open the on-screen keyboard if it is configured to respond to them (fixes bug #529425)</li>
@@ -215,6 +239,10 @@
           <li xml:lang="pt-BR">Cliques do mouse agora também abrirão o teclado virtual, caso ele esteja configurado para responder a eles (corrige o bug nº 529425)</li>
           <li xml:lang="ru">Экранная клавиатура теперь открывается и по щелчку мыши, если она настроена на это (исправлена ошибка #529425)</li>
           <li xml:lang="sl">Klik z miško bo zdaj odprl tudi zaslonsko tipkovnico, če je ta nastavljena tako, da se na klike odziva (odpravlja napako št. 529425).</li>
+          <li xml:lang="sr">Кликови мишем сада отварају и тастатуру на екрану ако је подешена да на њих реагује (исправља грешку #529425)</li>
+          <li xml:lang="sr-Latn">Klikovi mišem sada otvaraju i tastaturu na ekranu ako je podešena da na njih reaguje (ispravlja grešku #529425)</li>
+          <li xml:lang="sr-ijekavian">Кликови мишем сада отварају и тастатуру на екрану ако је подешена да на њих реагује (исправља грешку #529425)</li>
+          <li xml:lang="sr-ijekavianlatin">Klikovi mišem sada otvaraju i tastaturu na ekranu ako je podešena da na njih reaguje (ispravlja grešku #529425)</li>
           <li xml:lang="tr">Fare tıklamaları, artık —bu şekilde yanıt verecek biçimde yapılandırılmışsa— ekran klavyesini de açacaktır (#529425).</li>
           <li xml:lang="uk">У новій версії клацання кнопкою миші також відкриває екранну клавіатуру, якщо її налаштовано реагувати на клацання (виправлено ваду 529425)</li>
           <li>Multi-colored ligatures now render correctly (fixes bug #529239)</li>
@@ -229,6 +257,10 @@
           <li xml:lang="pt-BR">Ligaduras multicoloridas agora são renderizadas corretamente (corrige o bug nº 529239)</li>
           <li xml:lang="ru">Многоцветные лигатуры теперь отрисовываются правильно (исправлена ошибка #529239)</li>
           <li xml:lang="sl">Večbarvne ligature se zdaj pravilno izrišejo (odpravlja napako št. 529239)</li>
+          <li xml:lang="sr">Вишебојне лигатуре се сада исправно рендерују (исправља грешку #529239)</li>
+          <li xml:lang="sr-Latn">Višebojne ligature se sada ispravno renderuju (ispravlja grešku #529239)</li>
+          <li xml:lang="sr-ijekavian">Вишебојне лигатуре се сада исправно рендерују (исправља грешку #529239)</li>
+          <li xml:lang="sr-ijekavianlatin">Višebojne ligature se sada ispravno renderuju (ispravlja grešku #529239)</li>
           <li xml:lang="tr">Çok renkli bitişik harfler artık doğru şekilde işleniyor (#529239).</li>
           <li xml:lang="uk">У новій версії належним чином  буде показано багатоколірні лігатури (виправлено ваду 529239)</li>
           <li>More efficient mouse motion reporting makes certain apps perform much better by not flooding them with events (fixes bug #529440)</li>
@@ -243,6 +275,10 @@
           <li xml:lang="pt-BR">Um relato mais eficiente do movimento do mouse faz com que certos aplicativos apresentem um desempenho muito melhor, ao evitar que sejam sobrecarregados com eventos (corrige o bug nº 529440)</li>
           <li xml:lang="ru">Более экономная передача движений мыши заметно ускоряет некоторые приложения: их больше не заваливает событиями (исправлена ошибка #529440)</li>
           <li xml:lang="sl">Učinkovitejše sporočanje premikanja miške zagotavlja boljše delovanje določenih aplikacij, saj jih ne preobremenjuje z dogodki (odpravlja napako št. 529440).</li>
+          <li xml:lang="sr">Ефикасније јављање кретања миша знатно убрзава неке програме, јер их више не засипа догађајима (исправља грешку #529440)</li>
+          <li xml:lang="sr-Latn">Efikasnije javljanje kretanja miša znatno ubrzava neke programe, jer ih više ne zasipa događajima (ispravlja grešku #529440)</li>
+          <li xml:lang="sr-ijekavian">Ефикасније јављање кретања миша знатно убрзава неке програме, јер их више не засипа догађајима (исправља грешку #529440)</li>
+          <li xml:lang="sr-ijekavianlatin">Efikasnije javljanje kretanja miša znatno ubrzava neke programe, jer ih više ne zasipa događajima (ispravlja grešku #529440)</li>
           <li xml:lang="tr">Daha verimli fare hareketi raporlaması, belirli uygulamaların etkinliklerle boğulmamasını sağlayarak çok daha iyi başarım göstermesini sağlar (#529440).</li>
           <li xml:lang="uk">Ефективніша передача даних про рух миші надає змогу певним програмам працювати значно краще, оскільки вони більше не перевантажуються подіями (виправлено ваду 529440)</li>
           <li>Performance improvements in text rendering, making e.g. the vital <code>cmatrix</code> be much speedier (user reported)</li>
@@ -256,6 +292,10 @@
           <li xml:lang="pt-BR">Melhorias de desempenho na renderização de texto, tornando, por exemplo, o elemento fundamental <code>cmatrix</code> muito mais rápido (relatado por usuário)</li>
           <li xml:lang="ru">Ускорена отрисовка текста — например, жизненно важная <code>cmatrix</code> теперь работает намного быстрее (по сообщению пользователя)</li>
           <li xml:lang="sl">Izboljšave zmogljivosti pri izrisovanju besedila, zaradi česar je na primer ključni <code>cmatrix</code> precej hitrejši (po navedbah uporabnikov)</li>
+          <li xml:lang="sr">Побољшане перформансе рендеровања текста, па је нпр. неизоставни <code>cmatrix</code> много бржи (пријавио корисник)</li>
+          <li xml:lang="sr-Latn">Poboljšane performanse renderovanja teksta, pa je npr. neizostavni <code>cmatrix</code> mnogo brži (prijavio korisnik)</li>
+          <li xml:lang="sr-ijekavian">Побољшане перформансе рендеровања текста, па је нпр. неизоставни <code>cmatrix</code> много бржи (пријавио корисник)</li>
+          <li xml:lang="sr-ijekavianlatin">Poboljšane performanse renderovanja teksta, pa je npr. neizostavni <code>cmatrix</code> mnogo brži (prijavio korisnik)</li>
           <li xml:lang="tr">Metin oluşturmada başarım iyileştirmeleri; hayati önem taşıyan <code>cmatrix</code> çok daha hızlı olacaktır.</li>
           <li xml:lang="uk">Удосконалено продуктивність візуалізації тексту, завдяки чому, наприклад, критично важливий елемент <code>cmatrix</code> працює значно швидше (за повідомленнями користувачів)</li>
           <li>Performance improvements when pasting large amounts of text</li>
@@ -270,6 +310,10 @@
           <li xml:lang="pt-BR">Melhorias de desempenho ao colar grandes quantidades de texto</li>
           <li xml:lang="ru">Ускорена вставка больших объёмов текста</li>
           <li xml:lang="sl">Izboljšave zmogljivosti pri lepljenju velikih količin besedila</li>
+          <li xml:lang="sr">Побољшане перформансе при налепљивању велике количине текста</li>
+          <li xml:lang="sr-Latn">Poboljšane performanse pri nalepljivanju velike količine teksta</li>
+          <li xml:lang="sr-ijekavian">Побољшане перформансе при наљепљивању велике количине текста</li>
+          <li xml:lang="sr-ijekavianlatin">Poboljšane performanse pri naljepljivanju velike količine teksta</li>
           <li xml:lang="tr">Çok büyük miktarda metin yapıştırırken başarım iyileştirmeleri</li>
           <li xml:lang="uk">Удосконалення продуктивності під час вставлення великих обсягів тексту</li>
           <li>PTYs now enable UTF-8 erasure</li>
@@ -284,6 +328,10 @@
           <li xml:lang="pt-BR">PTYs agora permitem a remoção de caracteres UTF-8</li>
           <li xml:lang="ru">В псевдотерминалах (PTY) теперь включено удаление символов UTF-8</li>
           <li xml:lang="sl">PTY-ji zdaj omogočajo brisanje znakov UTF-8</li>
+          <li xml:lang="sr">Псеудотерминали (ПТИ) сада укључују УТФ‑8 брисање</li>
+          <li xml:lang="sr-Latn">Pseudoterminali (PTY) sada uključuju UTF‑8 brisanje</li>
+          <li xml:lang="sr-ijekavian">Псеудотерминали (ПТИ) сада укључују УТФ‑8 брисање</li>
+          <li xml:lang="sr-ijekavianlatin">Pseudoterminali (PTY) sada uključuju UTF‑8 brisanje</li>
           <li xml:lang="tr">PTY’ler artık UTF-8 silmeyi etkinleştiriyor</li>
           <li xml:lang="uk">У новій версії у PTY передбачено підтримку витирання символів у кодуванні UTF-8</li>
           <li>Fixed an edge case crash in font fallback code (fixes bug #529671)</li>
@@ -298,6 +346,10 @@
           <li xml:lang="pt-BR">Corrigido um travamento em um caso limite no código de fallback de fontes (corrige o bug nº 529671)</li>
           <li xml:lang="ru">Исправлен редкий сбой в коде подбора запасного шрифта (исправлена ошибка #529671)</li>
           <li xml:lang="sl">Odpravljeno sesutje v posebnem primeru znotraj kode za nadomestne pisave (odpravlja napako št. 529671)</li>
+          <li xml:lang="sr">Исправљен пад у ретком случају у коду за резервне фонтове (исправља грешку #529671)</li>
+          <li xml:lang="sr-Latn">Ispravljen pad u retkom slučaju u kodu za rezervne fontove (ispravlja grešku #529671)</li>
+          <li xml:lang="sr-ijekavian">Исправљен пад у ријетком случају у коду за резервне фонтове (исправља грешку #529671)</li>
+          <li xml:lang="sr-ijekavianlatin">Ispravljen pad u rijetkom slučaju u kodu za rezervne fontove (ispravlja grešku #529671)</li>
           <li xml:lang="tr">Yazı tipi yedeğe dönüş kodundaki az görülen bir çökme onarıldı (#529671)</li>
           <li xml:lang="uk">Виправлено аварійне завершення роботи у коді резервних шрифтів, що виникало в окремих випадках (виправлено ваду 529671)</li>
         </ul>
@@ -313,6 +365,10 @@
         <p xml:lang="pt-BR">Abas:</p>
         <p xml:lang="ru">Вкладки:</p>
         <p xml:lang="sl">Zavihki:</p>
+        <p xml:lang="sr">Језичци:</p>
+        <p xml:lang="sr-Latn">Jezičci:</p>
+        <p xml:lang="sr-ijekavian">Језичци:</p>
+        <p xml:lang="sr-ijekavianlatin">Jezičci:</p>
         <p xml:lang="tr">Sekmeler:</p>
         <p xml:lang="uk">Вкладки:</p>
         <p xml:lang="zh-TW">分頁：</p>
@@ -329,6 +385,10 @@
           <li xml:lang="pt-BR">Uma nova opção de configuração para sempre abrir novas instâncias em abas de uma janela já existente (solicitação de recurso nº 529230)</li>
           <li xml:lang="ru">Новый параметр, позволяющий всегда открывать новые экземпляры во вкладках уже открытого окна (запрос #529230)</li>
           <li xml:lang="sl">Nova možnost konfiguracije za vedno odpiranje novih primerkov v zavihkih obstoječega okna (zahteva za novo zmožnost št. 529230)</li>
+          <li xml:lang="sr">Нова опција поставе да се нови примерци увек отварају у језичцима постојећег прозора (захтев за могућност #529230)</li>
+          <li xml:lang="sr-Latn">Nova opcija postave da se novi primerci uvek otvaraju u jezičcima postojećeg prozora (zahtev za mogućnost #529230)</li>
+          <li xml:lang="sr-ijekavian">Нова опција поставе да се нови примјерци увијек отварају у језичцима постојећег прозора (захтјев за могућност #529230)</li>
+          <li xml:lang="sr-ijekavianlatin">Nova opcija postave da se novi primjerci uvijek otvaraju u jezičcima postojećeg prozora (zahtjev za mogućnost #529230)</li>
           <li xml:lang="tr">Var olan bir pencerenin sekmelerinde her zaman yeni örnekler açmak için yeni bir yapılandırma seçeneği eklendi (#529230).</li>
           <li xml:lang="uk">Новий параметр налаштувань, що надає змогу завжди відкривати нові екземпляри у вкладках наявного вікна (запит на нову можливість 529230)</li>
           <li>Tabs are now kept open when the process running in them is killed, so you can inspect what happened - Kwi already did this for startup failures, but not later on (feature request #529113)</li>
@@ -343,6 +403,10 @@
           <li xml:lang="pt-BR">As abas agora permanecem abertas quando o processo que está sendo executado nelas é encerrado, permitindo que você verifique o que aconteceu — o Kwi já fazia isso em casos de falha na inicialização, mas não em situações posteriores (solicitação de recurso nº 529113).</li>
           <li xml:lang="ru">Вкладка теперь остаётся открытой, если запущенный в ней процесс был принудительно завершён, — можно посмотреть, что произошло. Раньше Kwi делал так только при сбое запуска (запрос #529113)</li>
           <li xml:lang="sl">Zavihki zdaj ostanejo odprti tudi po tem, ko je proces, ki teče v njih, ubit; tako lahko preverite, kaj se je zgodilo – Kwi je to že omogočil za primere neuspešnega zagona, ne pa tudi kasneje (zahteva za novo zmožnost št. 529113).</li>
+          <li xml:lang="sr">Језичци сада остају отворени кад се процес у њима убије, да бисте могли да видите шта се десило – Kwi је ово већ радио при неуспелом покретању, али не и касније (захтев за могућност #529113)</li>
+          <li xml:lang="sr-Latn">Jezičci sada ostaju otvoreni kad se proces u njima ubije, da biste mogli da vidite šta se desilo – Kwi je ovo već radio pri neuspelom pokretanju, ali ne i kasnije (zahtev za mogućnost #529113)</li>
+          <li xml:lang="sr-ijekavian">Језичци сада остају отворени кад се процес у њима убије, да бисте могли да видите шта се десило – Kwi је ово већ радио при неуспјелом покретању, али не и касније (захтјев за могућност #529113)</li>
+          <li xml:lang="sr-ijekavianlatin">Jezičci sada ostaju otvoreni kad se proces u njima ubije, da biste mogli da vidite šta se desilo – Kwi je ovo već radio pri neuspjelom pokretanju, ali ne i kasnije (zahtjev za mogućnost #529113)</li>
           <li xml:lang="tr">Sekmeler artık içlerinde çalışan işlem sonlandırıldığında açık tutuluyor, böylece ne olduğunu inceleyebilirsiniz; Kwi bunu başlatma hataları için zaten yapıyordu; ancak sonrası için değil (#529113).</li>
           <li xml:lang="uk">У новій версії вкладки залишаються відкритими, навіть якщо процес, що в них виконувався, було завершено; це дозволяє перевірити, що саме сталося. Раніше Kwi реалізував таку поведінку лише для випадків аварій під час запуску, але не для ситуацій, що виникають пізніше (запит на нову можливість 529113).</li>
         </ul>
@@ -358,6 +422,10 @@
         <p xml:lang="pt-BR">Interface geral:</p>
         <p xml:lang="ru">Интерфейс в целом:</p>
         <p xml:lang="sl">Splošni uporabniški vmesnik:</p>
+        <p xml:lang="sr">Опште корисничко сучеље:</p>
+        <p xml:lang="sr-Latn">Opšte korisničko sučelje:</p>
+        <p xml:lang="sr-ijekavian">Опште корисничко сучеље:</p>
+        <p xml:lang="sr-ijekavianlatin">Opšte korisničko sučelje:</p>
         <p xml:lang="tr">Genel arayüz:</p>
         <p xml:lang="uk">Загальний інтерфейс користувача:</p>
         <p xml:lang="zh-TW">一般介面：</p>
@@ -374,6 +442,10 @@
           <li xml:lang="pt-BR">Corrigido o problema em que a ativação/desativação do desfoque de fundo nem sempre surtia efeito imediato</li>
           <li xml:lang="ru">Исправлено: включение и отключение размытия фона не всегда применялось сразу</li>
           <li xml:lang="sl">Odpravljena je bila napaka, zaradi katere zameglitev ozadja ni vedno takojšnja</li>
+          <li xml:lang="sr">Исправљено да укључивање и искључивање замућења позадине није увек одмах деловало</li>
+          <li xml:lang="sr-Latn">Ispravljeno da uključivanje i isključivanje zamućenja pozadine nije uvek odmah delovalo</li>
+          <li xml:lang="sr-ijekavian">Исправљено да укључивање и искључивање замућења позадине није увијек одмах дјеловало</li>
+          <li xml:lang="sr-ijekavianlatin">Ispravljeno da uključivanje i isključivanje zamućenja pozadine nije uvijek odmah djelovalo</li>
           <li xml:lang="tr">Arka plan bulanıklığının her zaman anında etki etmemesi düzeltildi.</li>
           <li xml:lang="uk">Виправлено проблему, через яку ввімкнення або вимкнення розмиття тла не завжди спрацьовувало миттєво</li>
           <li>Improved the styling of e.g. error messages above the terminal area</li>
@@ -388,6 +460,10 @@
           <li xml:lang="pt-BR">Melhoria do estilo de, por exemplo. mensagens de erro acima da área do terminal</li>
           <li xml:lang="ru">Улучшено оформление сообщений над областью терминала, например сообщений об ошибках</li>
           <li xml:lang="sl">Izboljšan je videz, na primer sporočil o napakah nad območjem terminala</li>
+          <li xml:lang="sr">Побољшан изглед, нпр. порука о грешкама изнад области терминала</li>
+          <li xml:lang="sr-Latn">Poboljšan izgled, npr. poruka o greškama iznad oblasti terminala</li>
+          <li xml:lang="sr-ijekavian">Побољшан изглед, нпр. порука о грешкама изнад области терминала</li>
+          <li xml:lang="sr-ijekavianlatin">Poboljšan izgled, npr. poruka o greškama iznad oblasti terminala</li>
           <li xml:lang="tr">Uçbirim alanının üzerindeki; örneğin, hata iletilerinin stili iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено оформлення, зокрема повідомлень про помилки над областю термінала</li>
         </ul>
@@ -403,6 +479,10 @@
         <p xml:lang="pt-BR">Dependências:</p>
         <p xml:lang="ru">Зависимости:</p>
         <p xml:lang="sl">Odvisnosti:</p>
+        <p xml:lang="sr">Зависности:</p>
+        <p xml:lang="sr-Latn">Zavisnosti:</p>
+        <p xml:lang="sr-ijekavian">Зависности:</p>
+        <p xml:lang="sr-ijekavianlatin">Zavisnosti:</p>
         <p xml:lang="tr">Bağımlılıklar:</p>
         <p xml:lang="uk">Залежності:</p>
         <p xml:lang="zh-TW">依賴關係：</p>
@@ -419,6 +499,10 @@
           <li xml:lang="pt-BR">Atualizado o libghostty-vt para v1.0.2 nas compilações Flatpak</li>
           <li xml:lang="ru">В сборках Flatpak libghostty-vt обновлена до версии 1.0.2</li>
           <li xml:lang="sl">V gradnjah Flatpak je bila različica libghostty-vt posodobljena na v1.0.2</li>
+          <li xml:lang="sr">libghostty-vt подигнут на v1.0.2 у флатпак градњама</li>
+          <li xml:lang="sr-Latn">libghostty-vt podignut na v1.0.2 u Flatpak gradnjama</li>
+          <li xml:lang="sr-ijekavian">libghostty-vt подигнут на v1.0.2 у флатпак градњама</li>
+          <li xml:lang="sr-ijekavianlatin">libghostty-vt podignut na v1.0.2 u Flatpak gradnjama</li>
           <li xml:lang="tr">Flatpak yapılarında libghostty-vt 1.02 sürümüne yükseltildi.</li>
           <li xml:lang="uk">Підвищено версію libghostty-vt до v1.0.2 у збірках Flatpak</li>
           <li>Bumped Zig to v0.17.1 in Flatpak builds</li>
@@ -433,6 +517,10 @@
           <li xml:lang="pt-BR">Atualizado o Zig para a v0.17.1 nas compilações Flatpak</li>
           <li xml:lang="ru">В сборках Flatpak Zig обновлён до версии 0.17.1</li>
           <li xml:lang="sl">Posodobljen Zig na različico 0.17.1 v gradnjah Flatpak</li>
+          <li xml:lang="sr">Zig подигнут на v0.17.1 у флатпак градњама</li>
+          <li xml:lang="sr-Latn">Zig podignut na v0.17.1 u Flatpak gradnjama</li>
+          <li xml:lang="sr-ijekavian">Zig подигнут на v0.17.1 у флатпак градњама</li>
+          <li xml:lang="sr-ijekavianlatin">Zig podignut na v0.17.1 u Flatpak gradnjama</li>
           <li xml:lang="tr">Flatpak yapılarında Zig 0.17.1 sürümüne yükseltildi.</li>
           <li xml:lang="uk">Підвищено версію Zig до v0.17.1 у збірках Flatpak</li>
           <li>A change in Kirigami Application Components fixes binding standard shortcuts to actions, allowing e.g. <code>Ctrl+V</code> to be configured for "Paste" (MR #33).</li>
@@ -446,6 +534,10 @@
           <li xml:lang="pt-BR">Uma alteração nos componentes de aplicação do Kirigami corrige a vinculação de atalhos padrão a ações, permitindo, por exemplo, que <code>Ctrl+V</code> seja configurado para "Colar" (MR #33).</li>
           <li xml:lang="ru">Изменение в Kirigami Application Components исправляет назначение стандартных комбинаций клавиш действиям — например, теперь для действия «Вставить» можно задать <code>Ctrl+V</code> (MR #33).</li>
           <li xml:lang="sl">Sprememba v komponentah aplikacij Kirigami odpravlja težave pri vezavi standardnih bližnjic na dejanja, kar med drugim omogoča, da se npr. <code>Ctrl+V</code> nastavi za »Prilepi« (MR #33).</li>
+          <li xml:lang="sr">Измена у Kirigami Application Components исправља везивање стандардних пречица за радње, што омогућава да се нпр. <code>Ctrl+V</code> подеси за „Налепи“ (MR #33).</li>
+          <li xml:lang="sr-Latn">Izmena u Kirigami Application Components ispravlja vezivanje standardnih prečica za radnje, što omogućava da se npr. <code>Ctrl+V</code> podesi za „Nalepi“ (MR #33).</li>
+          <li xml:lang="sr-ijekavian">Измјена у Kirigami Application Components исправља везивање стандардних пречица за радње, што омогућава да се нпр. <code>Ctrl+V</code> подеси за „Налијепи“ (MR #33).</li>
+          <li xml:lang="sr-ijekavianlatin">Izmjena u Kirigami Application Components ispravlja vezivanje standardnih prečica za radnje, što omogućava da se npr. <code>Ctrl+V</code> podesi za „Nalijepi“ (MR #33).</li>
           <li xml:lang="tr">Kirigami Uygulama Bileşenlerindeki bir değişiklik, standart kısayolların eylemlere bağlanmasını düzeltti; örn. <code>Kontrol+V</code> “Yapıştır” için yapılandırılacak (MR #33).</li>
           <li xml:lang="uk">Зміна в компонентах програм Kirigami виправляє прив'язку стандартних клавіатурних скорочень до дій, дозволяючи, наприклад, налаштувати <code>Ctrl+V</code> для виконання дії «Вставити» (запит щодо об'єднання 33).</li>
         </ul>
@@ -461,6 +553,10 @@
         <p xml:lang="pt-BR">Elementos do projeto:</p>
         <p xml:lang="ru">О проекте:</p>
         <p xml:lang="sl">Kosi projekta:</p>
+        <p xml:lang="sr">Пројекат:</p>
+        <p xml:lang="sr-Latn">Projekat:</p>
+        <p xml:lang="sr-ijekavian">Пројекат:</p>
+        <p xml:lang="sr-ijekavianlatin">Projekat:</p>
         <p xml:lang="tr">Proje haberleri:</p>
         <p xml:lang="uk">Елементи проєкту:</p>
         <p xml:lang="zh-TW">專案本身的變化：</p>
@@ -477,6 +573,10 @@
           <li xml:lang="pt-BR">Adicionado o canal Matrix aos metadados do AppStream</li>
           <li xml:lang="ru">В метаданные AppStream добавлен канал Matrix</li>
           <li xml:lang="sl">V metapodatke AppStream je bil dodan kanal Matrix</li>
+          <li xml:lang="sr">Додат Matrix канал у апстрим метаподатке</li>
+          <li xml:lang="sr-Latn">Dodat Matrix kanal u apstrim metapodatke</li>
+          <li xml:lang="sr-ijekavian">Додат Matrix канал у апстрим метаподатке</li>
+          <li xml:lang="sr-ijekavianlatin">Dodat Matrix kanal u apstrim metapodatke</li>
           <li xml:lang="tr">Matrix kanalı, AppStream üst verisine eklendi.</li>
           <li xml:lang="uk">Додано канал Matrix до метаданих AppStream</li>
           <li xml:lang="zh-TW">將 Matrix 頻道加入 AppStream 中繼資料</li>
@@ -492,6 +592,10 @@
           <li xml:lang="pt-BR">Adicionado o rastreador de bugs aos metadados do AppStream</li>
           <li xml:lang="ru">В метаданные AppStream добавлена система отслеживания ошибок</li>
           <li xml:lang="sl">V metapodatke AppStream je bil dodan sledilnik napak</li>
+          <li xml:lang="sr">Додат пратилац грешака у апстрим метаподатке</li>
+          <li xml:lang="sr-Latn">Dodat pratilac grešaka u apstrim metapodatke</li>
+          <li xml:lang="sr-ijekavian">Додат пратилац грешака у апстрим метаподатке</li>
+          <li xml:lang="sr-ijekavianlatin">Dodat pratilac grešaka u apstrim metapodatke</li>
           <li xml:lang="tr">Hata izleyicisi, AppStream üst verisine eklendi.</li>
           <li xml:lang="uk">Додано адресу системи стеження за вадами до метаданих AppStream</li>
           <li xml:lang="zh-TW">將錯誤追蹤系統加入 AppStream 中繼資料</li>
@@ -528,6 +632,10 @@
         <p xml:lang="pt-BR">Versão inicial.</p>
         <p xml:lang="ru">Первый выпуск.</p>
         <p xml:lang="sl">Začetna izdaja.</p>
+        <p xml:lang="sr">Прво издање.</p>
+        <p xml:lang="sr-Latn">Prvo izdanje.</p>
+        <p xml:lang="sr-ijekavian">Прво издање.</p>
+        <p xml:lang="sr-ijekavianlatin">Prvo izdanje.</p>
         <p xml:lang="tr">İlk yayım</p>
         <p xml:lang="uk">Початковий випуск.</p>
         <p xml:lang="zh-CN">初始版本。</p>

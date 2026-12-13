@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:11+0000\n"
-"PO-Revision-Date: 2026-12-10 16:26+0100\n"
+"PO-Revision-Date: 2026-12-12 18:04+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -227,7 +227,7 @@ msgstr "Onderaan splitsen"
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "Automatisch splitsen"
 
 #: src/declarative/ActionDefinitions.qml:53
 #, kde-format
@@ -1067,7 +1067,7 @@ msgstr "Statuspictogrammen tonen"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "Paneelkoppen tonen"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format

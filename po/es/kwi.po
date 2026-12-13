@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:11+0000\n"
-"PO-Revision-Date: 2026-12-10 01:28+0100\n"
+"PO-Revision-Date: 2026-12-13 01:21+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -211,130 +211,115 @@ msgstr "Cambiar a la pestaña %1"
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "Paneles"
 
 #: src/declarative/ActionDefinitions.qml:50
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "Solarizado claro"
+msgstr "Dividir a la derecha"
 
 #: src/declarative/ActionDefinitions.qml:51
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "Dividir abajo"
 
 #: src/declarative/ActionDefinitions.qml:52
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "Dividir automáticamente"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Close Pane"
-msgstr "Cerrar pestaña"
+msgstr "Cerrar panel"
 
 #: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Maximizar panel"
 
 #: src/declarative/ActionDefinitions.qml:55
 #, kde-format
 msgctxt "@action"
 msgid "Equalize Panes"
-msgstr ""
+msgstr "Igualar paneles"
 
 #: src/declarative/ActionDefinitions.qml:56
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Detach Pane"
-msgstr "Desprender pestaña"
+msgstr "Desprender panel"
 
 #: src/declarative/ActionDefinitions.qml:57
 #, kde-format
 msgctxt "@action"
 msgid "Move Pane to New Tab"
-msgstr ""
+msgstr "Mover panel a una nueva pestaña"
 
 #: src/declarative/ActionDefinitions.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Next Pane"
-msgstr "Pestaña siguiente"
+msgstr "Panel siguiente"
 
 #: src/declarative/ActionDefinitions.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Previous Pane"
-msgstr "Pestaña anterior"
+msgstr "Panel anterior"
 
 #: src/declarative/ActionDefinitions.qml:60
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Left"
-msgstr ""
+msgstr "Foco en panel izquierdo"
 
 #: src/declarative/ActionDefinitions.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Focus Pane Right"
-msgstr "Mover pestaña a la derecha"
+msgstr "Foco en panel derecho"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Up"
-msgstr ""
+msgstr "Foco en panel superior"
 
 #: src/declarative/ActionDefinitions.qml:63
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Down"
-msgstr ""
+msgstr "Foco en panel inferior"
 
 #: src/declarative/ActionDefinitions.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Left"
-msgstr "Mover pestaña a la izquierda"
+msgstr "Mover divisor a la izquierda"
 
 #: src/declarative/ActionDefinitions.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Right"
-msgstr "Mover pestaña a la derecha"
+msgstr "Mover divisor a la derecha"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Up"
-msgstr ""
+msgstr "Mover divisor hacia arriba"
 
 #: src/declarative/ActionDefinitions.qml:67
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Down"
-msgstr ""
+msgstr "Mover divisor hacia abajo"
 
 #: src/declarative/ActionDefinitions.qml:72
 #, kde-format
@@ -540,7 +525,7 @@ msgstr "Salida"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "Paneles"
 
 #: src/declarative/Main.qml:887
 #, kde-format
@@ -622,11 +607,10 @@ msgid "Close All Terminals?"
 msgstr "¿Cerrar todos los terminales?"
 
 #: src/declarative/Main.qml:1587
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "Cerrar pestaña"
+msgstr "¿Cerrar pestaña?"
 
 #: src/declarative/Main.qml:1587
 #, kde-format
@@ -647,8 +631,7 @@ msgid "Close All Terminals"
 msgstr "Cerrar todos los terminales"
 
 #: src/declarative/Main.qml:1595
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Cerrar pestaña"
@@ -679,12 +662,10 @@ msgid "Closing this window will stop its running commands."
 msgstr "Si cierra esta ventana se detendrán las órdenes que está ejecutando."
 
 #: src/declarative/Main.qml:1616
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
-msgstr "Si cierra «%1» se detendrá la orden que está ejecutando."
+msgstr "Si cierra «%1» se detendrán las órdenes que está ejecutando."
 
 #: src/declarative/Main.qml:1616
 #, kde-format
@@ -824,26 +805,25 @@ msgstr "Proceso terminado."
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "Restaurar paneles"
 
 #: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Maximizar panel"
 
 #: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "Opciones del panel"
 
 #: src/declarative/PaneHeader.qml:181
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "Cerrar pestaña"
+msgstr "Cerrar panel"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -1086,7 +1066,7 @@ msgstr "Mostrar iconos de estado"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "Mostrar cabeceras de los paneles"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
@@ -2242,33 +2222,31 @@ msgid "--preset requires a preset name."
 msgstr "--preset requiere un nombre de preajuste."
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "--preset requiere un nombre de preajuste."
+msgstr "--split requiere --target."
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "--preset requiere un nombre de preajuste."
+msgstr "--target requiere --split."
 
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "Dirección de división desconocida: %1."
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "--preset requiere un nombre de preajuste."
+msgstr "--target requiere una ID de sesión válida."
 
 #: src/main.cpp:85
 #, kde-format
 msgid ""
 "--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
 msgstr ""
+"--split no se puede combinar con --new-tab, --fullscreen ni --tab-title."
 
 #: src/main.cpp:134
 #, kde-format
@@ -2342,26 +2320,24 @@ msgstr "Abrir la ventana a pantalla completa."
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "Dividir el panel de destino (%1)."
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "directorio"
+msgstr "dirección"
 
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr ""
+msgstr "Usar como destino el panel identificado por %1."
 
 #: src/main.cpp:161
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "id"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2714,8 +2690,6 @@ msgid "The terminal preset %1 is not available."
 msgstr "El preajuste de terminal %1 no está disponible."
 
 #: src/WindowManager.cpp:713
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "El preajuste de terminal ya no está disponible."
+msgstr "El panel de terminal de destino ya no está disponible."

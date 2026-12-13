@@ -209,130 +209,115 @@ msgstr "切换到标签页 %1"
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "窗格"
 
 #: src/declarative/ActionDefinitions.qml:50
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "Solarized 过曝浅色"
+msgstr "向右拆分"
 
 #: src/declarative/ActionDefinitions.qml:51
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "向下拆分"
 
 #: src/declarative/ActionDefinitions.qml:52
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "自动拆分"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Close Pane"
-msgstr "关闭标签页"
+msgstr "关闭窗格"
 
 #: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "最大化窗格"
 
 #: src/declarative/ActionDefinitions.qml:55
 #, kde-format
 msgctxt "@action"
 msgid "Equalize Panes"
-msgstr ""
+msgstr "等宽化窗格"
 
 #: src/declarative/ActionDefinitions.qml:56
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Detach Pane"
-msgstr "分离标签页"
+msgstr "分离窗格"
 
 #: src/declarative/ActionDefinitions.qml:57
 #, kde-format
 msgctxt "@action"
 msgid "Move Pane to New Tab"
-msgstr ""
+msgstr "移动窗格到新标签页"
 
 #: src/declarative/ActionDefinitions.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Next Pane"
-msgstr "下一个标签页"
+msgstr "下一个窗格"
 
 #: src/declarative/ActionDefinitions.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Previous Pane"
-msgstr "上一个标签页"
+msgstr "上一个窗格"
 
 #: src/declarative/ActionDefinitions.qml:60
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Left"
-msgstr ""
+msgstr "聚焦左侧窗格"
 
 #: src/declarative/ActionDefinitions.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Focus Pane Right"
-msgstr "右移标签页"
+msgstr "聚焦右侧窗格"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Up"
-msgstr ""
+msgstr "聚焦上方窗格"
 
 #: src/declarative/ActionDefinitions.qml:63
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Down"
-msgstr ""
+msgstr "聚焦下方窗格"
 
 #: src/declarative/ActionDefinitions.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Left"
-msgstr "左移标签页"
+msgstr "左移分隔线"
 
 #: src/declarative/ActionDefinitions.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Right"
-msgstr "右移标签页"
+msgstr "右移分隔线"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Up"
-msgstr ""
+msgstr "上移分隔线"
 
 #: src/declarative/ActionDefinitions.qml:67
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Down"
-msgstr ""
+msgstr "下移分隔线"
 
 #: src/declarative/ActionDefinitions.qml:72
 #, kde-format
@@ -536,7 +521,7 @@ msgstr "输出"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "窗格"
 
 #: src/declarative/Main.qml:887
 #, kde-format
@@ -618,11 +603,10 @@ msgid "Close All Terminals?"
 msgstr "关闭所有终端？"
 
 #: src/declarative/Main.qml:1587
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "关闭标签页"
+msgstr "关闭标签页？"
 
 #: src/declarative/Main.qml:1587
 #, kde-format
@@ -643,8 +627,7 @@ msgid "Close All Terminals"
 msgstr "关闭所有终端"
 
 #: src/declarative/Main.qml:1595
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "关闭标签页"
@@ -675,9 +658,7 @@ msgid "Closing this window will stop its running commands."
 msgstr "关闭此窗口将停止其正在运行的命令。"
 
 #: src/declarative/Main.qml:1616
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
 msgstr "关闭“%1”将停止它正在运行的命令。"
@@ -819,26 +800,25 @@ msgstr "进程已完成。"
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "恢复窗格"
 
 #: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "最大化窗格"
 
 #: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "窗格选项"
 
 #: src/declarative/PaneHeader.qml:181
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "关闭标签页"
+msgstr "关闭窗格"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -893,7 +873,7 @@ msgstr "文本"
 #, kde-format
 msgctxt "@option:check"
 msgid "Use system fixed-width font"
-msgstr "使用系统固定宽度字体"
+msgstr "使用系统等宽字体"
 
 #: src/declarative/settings/AppearanceSettings.qml:63
 #, kde-format
@@ -905,27 +885,25 @@ msgstr "字体："
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Bold text:"
-msgstr ""
+msgstr "加粗文本："
 
 #: src/declarative/settings/AppearanceSettings.qml:86
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font"
-msgstr ""
+msgstr "加粗字体"
 
 #: src/declarative/settings/AppearanceSettings.qml:87
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bright colors"
-msgstr "亮黄"
+msgstr "浅色"
 
 #: src/declarative/settings/AppearanceSettings.qml:88
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font and bright colors"
-msgstr ""
+msgstr "加粗字体和浅色"
 
 #: src/declarative/settings/AppearanceSettings.qml:99
 #, kde-format
@@ -937,7 +915,7 @@ msgstr "大小 (pt)："
 #, kde-format
 msgctxt "@info font preview. Include letters, digits and shell punctuation."
 msgid "Aa Bb 0123456789 — ~/Documents $"
-msgstr "Aa Bb 0123456789 — ~/Documents $"
+msgstr "Aa Bb 0123456789 — ~/Documents $ 示例文本"
 
 #: src/declarative/settings/AppearanceSettings.qml:141
 #, kde-format
@@ -1016,20 +994,16 @@ msgid "Blur"
 msgstr "模糊"
 
 #: src/declarative/settings/AppearanceSettings.qml:310
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@title:group"
 msgid "Scrollbar"
-msgstr "回滚"
+msgstr "滚动条"
 
 #: src/declarative/settings/AppearanceSettings.qml:316
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show scrollbar"
-msgstr "回滚"
+msgstr "显示滚动条"
 
 #: src/declarative/settings/AppearanceSettings.qml:329
 #, kde-format
@@ -1059,7 +1033,7 @@ msgstr "底部"
 #, kde-format
 msgctxt "@option:check"
 msgid "Hide for single tabs"
-msgstr "单个标签页时隐藏"
+msgstr "只有单个标签页时隐藏"
 
 #: src/declarative/settings/AppearanceSettings.qml:371
 #, kde-format
@@ -1085,7 +1059,7 @@ msgstr "显示状态图标"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "显示窗格标题"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
@@ -1157,13 +1131,13 @@ msgstr "请求确认"
 #, kde-format
 msgctxt "@option:check"
 msgid "Confirm quit when a command is running"
-msgstr "命令运行中退出时请求确认"
+msgstr "命令运行过程中退出时请求确认"
 
 #: src/declarative/settings/BehaviorSettings.qml:124
 #, kde-format
 msgctxt "@option:check"
 msgid "Confirm pasting multiple lines"
-msgstr "确认粘贴多行"
+msgstr "粘贴多行时请求确认"
 
 #: src/declarative/settings/BehaviorSettings.qml:137
 #, kde-format
@@ -1292,76 +1266,58 @@ msgid "Bright White"
 msgstr "亮白"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Black"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Black"
-msgstr "亮黑"
+msgstr "淡黑"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Red"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Red"
-msgstr "亮红"
+msgstr "淡红"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Green"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Green"
-msgstr "亮绿"
+msgstr "淡绿"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Yellow"
-msgstr "亮黄"
+msgstr "淡黄"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Blue"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Blue"
-msgstr "亮蓝"
+msgstr "淡蓝"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Magenta"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Magenta"
-msgstr "亮品红"
+msgstr "淡品红"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Cyan"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Cyan"
-msgstr "亮青"
+msgstr "淡青"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright White"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint White"
-msgstr "亮白"
+msgstr "淡白"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@info:accessibility"
-#| msgid "Current color: %1. Opens a color chooser."
+#, kde-format
 msgctxt "@info:accessibility"
 msgid "Uses the normal color, %1. Opens a color chooser."
-msgstr "当前颜色：%1。打开颜色选择器。"
+msgstr "使用正常颜色，%1。打开颜色选择器。"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:44
 #, kde-format
@@ -1373,13 +1329,13 @@ msgstr "当前颜色：%1。打开颜色选择器。"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uses the normal color"
-msgstr ""
+msgstr "使用正常颜色"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:102
 #, kde-format
 msgctxt "@action:button %1 is a color name"
 msgid "Use normal color for %1"
-msgstr ""
+msgstr "使用 %1 的正常颜色"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:130
 #, kde-format
@@ -1429,7 +1385,7 @@ msgstr "user@host:~/Documents $ echo \"Hello, world\""
 #, kde-format
 msgctxt "@info color scheme preview"
 msgid "Bold text"
-msgstr ""
+msgstr "加粗文本"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:320
 #, kde-format
@@ -1466,27 +1422,25 @@ msgstr "文本"
 #, kde-format
 msgctxt "@label:color"
 msgid "Bold text:"
-msgstr ""
+msgstr "加粗文本："
 
 #: src/declarative/settings/ColorSchemeEditor.qml:367
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Text"
+#, kde-format
 msgctxt "@label:color"
 msgid "Bold Text"
-msgstr "文本"
+msgstr "粗体文本"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:375
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint text:"
-msgstr ""
+msgstr "淡色文本："
 
 #: src/declarative/settings/ColorSchemeEditor.qml:377
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Text"
-msgstr ""
+msgstr "淡色文本"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:383
 #, kde-format
@@ -1507,20 +1461,16 @@ msgid "Background"
 msgstr "背景"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:393
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background:"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint background:"
-msgstr "背景："
+msgstr "淡色背景："
 
 #: src/declarative/settings/ColorSchemeEditor.qml:395
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Background"
-msgstr "背景"
+msgstr "淡色背景"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:400
 #, kde-format
@@ -1544,7 +1494,7 @@ msgstr "亮色"
 #, kde-format
 msgctxt "@label:column"
 msgid "Faint"
-msgstr ""
+msgstr "淡色"
 
 #: src/declarative/settings/PresetsSettings.qml:23
 #, kde-format
@@ -1961,7 +1911,7 @@ msgstr "下划线"
 #, kde-format
 msgctxt "@option:check"
 msgid "Blink cursor"
-msgstr "闪烁光标"
+msgstr "光标闪烁"
 
 #: src/declarative/TerminalPane.qml:18
 #, kde-format
@@ -2261,33 +2211,30 @@ msgid "--preset requires a preset name."
 msgstr "--preset 需要一个预设名称。"
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "--preset 需要一个预设名称。"
+msgstr "--split 需要 --target。"
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "--preset 需要一个预设名称。"
+msgstr "--target 需要 --split。"
 
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "未知拆分方向：%1。"
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "--preset 需要一个预设名称。"
+msgstr "--target 需要一个有效的会话 ID。"
 
 #: src/main.cpp:85
 #, kde-format
 msgid ""
 "--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
-msgstr ""
+msgstr "--split 不能与 --new-tab、--fullscreen 或 --tab-title 组合使用。"
 
 #: src/main.cpp:134
 #, kde-format
@@ -2361,26 +2308,24 @@ msgstr "在全屏模式下打开窗口。"
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "拆分目标窗格 (%1)。"
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "directory"
+msgstr "方向"
 
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr ""
+msgstr "目标设为由 %1 标识的窗格。"
 
 #: src/main.cpp:161
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "ID"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2583,12 +2528,10 @@ msgid "%1 (Modified)"
 msgstr "%1 (已修改)"
 
 #: src/settings/TerminalPaletteModel.cpp:348
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Choose an opaque foreground, background, and all 16 terminal colors."
+#, kde-format
 msgctxt "@info"
 msgid "Choose opaque text, background, and terminal colors."
-msgstr "选择不透明的前景色、背景色以及全部 16 种终端颜色。"
+msgstr "选择不透明的文本颜色、背景颜色以及终端颜色。"
 
 #: src/settings/TerminalPaletteModel.cpp:364
 #, kde-format
@@ -2717,8 +2660,6 @@ msgid "The terminal preset %1 is not available."
 msgstr "终端预设 %1 不可用。"
 
 #: src/WindowManager.cpp:713
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "终端预设已不可用。"
+msgstr "目标终端窗格已不可用。"

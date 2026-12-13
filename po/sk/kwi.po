@@ -210,130 +210,115 @@ msgstr "Prepnúť na kartu %1"
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "Panely"
 
 #: src/declarative/ActionDefinitions.qml:50
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "Solarizované svetlo"
+msgstr "Rozdeliť vpravo"
 
 #: src/declarative/ActionDefinitions.qml:51
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "Rozdeliť nižšie"
 
 #: src/declarative/ActionDefinitions.qml:52
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "Split Automatically"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Close Pane"
-msgstr "Zavrieť kartu"
+msgstr "Zavrieť panel"
 
 #: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Maximalizovať panel"
 
 #: src/declarative/ActionDefinitions.qml:55
 #, kde-format
 msgctxt "@action"
 msgid "Equalize Panes"
-msgstr ""
+msgstr "Vyrovnať panely"
 
 #: src/declarative/ActionDefinitions.qml:56
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Detach Pane"
-msgstr "Oddeliť kartu"
+msgstr "Oddeliť panel"
 
 #: src/declarative/ActionDefinitions.qml:57
 #, kde-format
 msgctxt "@action"
 msgid "Move Pane to New Tab"
-msgstr ""
+msgstr "Presunúť panel na novú kartu"
 
 #: src/declarative/ActionDefinitions.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Next Pane"
-msgstr "Nasledujúca karta"
+msgstr "Nasledujúci panel"
 
 #: src/declarative/ActionDefinitions.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Previous Pane"
-msgstr "Predchádzajúca karta"
+msgstr "Predchádzajúci panel"
 
 #: src/declarative/ActionDefinitions.qml:60
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Left"
-msgstr ""
+msgstr "Zamerať panel vľavo"
 
 #: src/declarative/ActionDefinitions.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Focus Pane Right"
-msgstr "Presunúť kartu vpravo"
+msgstr "Zamerať panel vpravo"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Up"
-msgstr ""
+msgstr "Zamerať panel hore"
 
 #: src/declarative/ActionDefinitions.qml:63
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Down"
-msgstr ""
+msgstr "Zamerať panel dole"
 
 #: src/declarative/ActionDefinitions.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Left"
-msgstr "Presunúť kartu vľavo"
+msgstr "Posunúť deliacu čiaru doľava"
 
 #: src/declarative/ActionDefinitions.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Right"
-msgstr "Presunúť kartu vpravo"
+msgstr "Posunúť deliacu čiaru doprava"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Up"
-msgstr ""
+msgstr "Posunúť deliacu čiaru hore"
 
 #: src/declarative/ActionDefinitions.qml:67
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Down"
-msgstr ""
+msgstr "Posunúť deliacu čiaru dole"
 
 #: src/declarative/ActionDefinitions.qml:72
 #, kde-format
@@ -537,7 +522,7 @@ msgstr "Výstup"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "Panely"
 
 #: src/declarative/Main.qml:887
 #, kde-format
@@ -619,11 +604,10 @@ msgid "Close All Terminals?"
 msgstr "Zavrieť všetky terminály?"
 
 #: src/declarative/Main.qml:1587
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "Zavrieť kartu"
+msgstr "Zavrieť kartu?"
 
 #: src/declarative/Main.qml:1587
 #, kde-format
@@ -644,8 +628,7 @@ msgid "Close All Terminals"
 msgstr "Zavrieť všetky terminály"
 
 #: src/declarative/Main.qml:1595
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Zavrieť kartu"
@@ -676,12 +659,10 @@ msgid "Closing this window will stop its running commands."
 msgstr "Zatvorenie tohto okna zastaví jeho bežiace príkazy."
 
 #: src/declarative/Main.qml:1616
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
-msgstr "Zatvorenie „%1“ zastaví jeho bežiaci príkaz."
+msgstr "Zatvorenie „%1“ zastaví jeho bežiace príkazy."
 
 #: src/declarative/Main.qml:1616
 #, kde-format
@@ -822,26 +803,25 @@ msgstr "Proces skončil."
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "Obnoviť panely"
 
 #: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Maximalizovať panel"
 
 #: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "Možnosti panela"
 
 #: src/declarative/PaneHeader.qml:181
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "Zavrieť kartu"
+msgstr "Zavrieť panel"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -908,27 +888,25 @@ msgstr "Písmo:"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Bold text:"
-msgstr ""
+msgstr "Tučný text:"
 
 #: src/declarative/settings/AppearanceSettings.qml:86
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font"
-msgstr ""
+msgstr "Tučné písmo"
 
 #: src/declarative/settings/AppearanceSettings.qml:87
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bright colors"
-msgstr "Jasná žltá"
+msgstr "Jasné farby"
 
 #: src/declarative/settings/AppearanceSettings.qml:88
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font and bright colors"
-msgstr ""
+msgstr "Tučné písmo a jasné farby"
 
 #: src/declarative/settings/AppearanceSettings.qml:99
 #, kde-format
@@ -1019,20 +997,16 @@ msgid "Blur"
 msgstr "Rozmazanie"
 
 #: src/declarative/settings/AppearanceSettings.qml:310
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@title:group"
 msgid "Scrollbar"
-msgstr "História posúvania"
+msgstr "Posúvač"
 
 #: src/declarative/settings/AppearanceSettings.qml:316
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show scrollbar"
-msgstr "História posúvania"
+msgstr "Zobraziť posuvník"
 
 #: src/declarative/settings/AppearanceSettings.qml:329
 #, kde-format
@@ -1090,7 +1064,7 @@ msgstr "Zobraziť stavové ikony"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "Zobraziť hlavičky panelov"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
@@ -1111,30 +1085,28 @@ msgid "Behavior"
 msgstr "Správanie"
 
 #: src/declarative/settings/BehaviorSettings.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Window"
+#, kde-format
 msgctxt "@title:group"
 msgid "Windows"
-msgstr "Okno"
+msgstr "Okná"
 
 #: src/declarative/settings/BehaviorSettings.qml:33
 #, kde-format
 msgctxt "@label:listbox"
 msgid "When opened by other applications:"
-msgstr ""
+msgstr "Pri otvorení inými aplikáciami:"
 
 #: src/declarative/settings/BehaviorSettings.qml:40
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Open a new window"
-msgstr ""
+msgstr "Otvoriť nové okno"
 
 #: src/declarative/settings/BehaviorSettings.qml:40
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Open a new tab"
-msgstr ""
+msgstr "Otvoriť novú kartu"
 
 #: src/declarative/settings/BehaviorSettings.qml:54
 #, kde-format
@@ -1299,76 +1271,58 @@ msgid "Bright White"
 msgstr "Jasná biela"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Black"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Black"
-msgstr "Jasná čierna"
+msgstr "Bledá čierna"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Red"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Red"
-msgstr "Jasná červená"
+msgstr "Bledá červená"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Green"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Green"
-msgstr "Jasná zelená"
+msgstr "Bledá zelená"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Yellow"
-msgstr "Jasná žltá"
+msgstr "Bledá žltá"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Blue"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Blue"
-msgstr "Jasná modrá"
+msgstr "Bledá modrá"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Magenta"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Magenta"
-msgstr "Jasná purpurová"
+msgstr "Bledá purpurová"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Cyan"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Cyan"
-msgstr "Jasná azúrová"
+msgstr "Bledá azúrová"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright White"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint White"
-msgstr "Jasná biela"
+msgstr "Bledá biela"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@info:accessibility"
-#| msgid "Current color: %1. Opens a color chooser."
+#, kde-format
 msgctxt "@info:accessibility"
 msgid "Uses the normal color, %1. Opens a color chooser."
-msgstr "Aktuálna farba: %1. Otvorí výber farby."
+msgstr "Používa bežnú farbu, %1. Otvorí výber farby."
 
 #: src/declarative/settings/ColorSchemeEditor.qml:44
 #, kde-format
@@ -1380,13 +1334,13 @@ msgstr "Aktuálna farba: %1. Otvorí výber farby."
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uses the normal color"
-msgstr ""
+msgstr "Používa bežnú farbu"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:102
 #, kde-format
 msgctxt "@action:button %1 is a color name"
 msgid "Use normal color for %1"
-msgstr ""
+msgstr "Použiť bežnú farbu pre %1"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:130
 #, kde-format
@@ -1436,7 +1390,7 @@ msgstr "user@host:~/Dokumenty $ echo \"Ahoj, svet\""
 #, kde-format
 msgctxt "@info color scheme preview"
 msgid "Bold text"
-msgstr ""
+msgstr "Tučný text"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:320
 #, kde-format
@@ -1473,27 +1427,25 @@ msgstr "Text"
 #, kde-format
 msgctxt "@label:color"
 msgid "Bold text:"
-msgstr ""
+msgstr "Tučný text:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:367
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Text"
+#, kde-format
 msgctxt "@label:color"
 msgid "Bold Text"
-msgstr "Text"
+msgstr "Tučný text"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:375
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint text:"
-msgstr ""
+msgstr "Bledý text:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:377
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Text"
-msgstr ""
+msgstr "Bledý text"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:383
 #, kde-format
@@ -1514,20 +1466,16 @@ msgid "Background"
 msgstr "Pozadie"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:393
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background:"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint background:"
-msgstr "Pozadie:"
+msgstr "Bledé pozadie:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:395
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Background"
-msgstr "Pozadie"
+msgstr "Bledé pozadie"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:400
 #, kde-format
@@ -1551,7 +1499,7 @@ msgstr "Jasné"
 #, kde-format
 msgctxt "@label:column"
 msgid "Faint"
-msgstr ""
+msgstr "Bledé"
 
 #: src/declarative/settings/PresetsSettings.qml:23
 #, kde-format
@@ -2272,33 +2220,30 @@ msgid "--preset requires a preset name."
 msgstr "--preset vyžaduje názov predvoľby."
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "--preset vyžaduje názov predvoľby."
+msgstr "--split vyžaduje --target."
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "--preset vyžaduje názov predvoľby."
+msgstr "--target vyžaduje --split."
 
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "Neznámy smer rozdelenia: %1."
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "--preset vyžaduje názov predvoľby."
+msgstr "--target vyžaduje platné ID sedenia."
 
 #: src/main.cpp:85
 #, kde-format
 msgid ""
 "--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
-msgstr ""
+msgstr "--split nemožno kombinovať s --new-tab, --fullscreen ani --tab-title."
 
 #: src/main.cpp:134
 #, kde-format
@@ -2372,26 +2317,24 @@ msgstr "Otvoriť okno na celú obrazovku."
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "Rozdeliť cieľový panel (%1)."
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "priečinok"
+msgstr "smer"
 
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr ""
+msgstr "Cieliť na panel identifikovaný %1."
 
 #: src/main.cpp:161
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "id"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2600,12 +2543,10 @@ msgid "%1 (Modified)"
 msgstr "%1 (zmenené)"
 
 #: src/settings/TerminalPaletteModel.cpp:348
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Choose an opaque foreground, background, and all 16 terminal colors."
+#, kde-format
 msgctxt "@info"
 msgid "Choose opaque text, background, and terminal colors."
-msgstr "Zvoľte nepriehľadné popredie, pozadie a všetkých 16 farieb terminálu."
+msgstr "Zvoľte nepriehľadné farby textu, pozadia a terminálu."
 
 #: src/settings/TerminalPaletteModel.cpp:364
 #, kde-format
@@ -2737,8 +2678,6 @@ msgid "The terminal preset %1 is not available."
 msgstr "Predvoľba terminálu %1 nie je dostupná."
 
 #: src/WindowManager.cpp:713
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "Predvoľba terminálu už nie je dostupná."
+msgstr "Cieľový panel terminálu už nie je dostupný."

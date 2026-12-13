@@ -170,7 +170,7 @@ msgstr "Terminál"
 #: libs/kwi-terminal/src/Session.cpp:388
 #, kde-format
 msgid "Program '%1' crashed."
-msgstr ""
+msgstr "Program '%1' spadol."
 
 #: libs/kwi-terminal/src/Session.cpp:671
 #, kde-format

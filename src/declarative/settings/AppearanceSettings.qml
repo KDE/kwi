@@ -61,18 +61,38 @@ SettingsPage {
 
             Forms.FormEntry {
                 title: KI18n.i18nc("@label:listbox", "Font:")
-                enabled: !root.appSettings.useSystemFont && !root.appSettings.isFontFamilyImmutable
 
-                contentItem: Controls.ComboBox {
-                    objectName: "fontFamilySetting"
-                    Layout.fillWidth: true
-                    Layout.minimumWidth: 0
-                    model: root.appSettings.fixedWidthFonts
-                    currentIndex: root.appSettings.fixedWidthFonts.indexOf(root.appSettings.fontFamily)
+                contentItem: RowLayout {
+                    Kirigami.FormData.buddyFor: fontSelector
+                    spacing: Kirigami.Units.smallSpacing
 
-                    onActivated: index => {
-                        root.appSettings.fontFamily = root.appSettings.fixedWidthFonts[index];
-                        root.appSettings.save();
+                    Controls.ComboBox {
+                        id: fontSelector
+
+                        objectName: "fontFamilySetting"
+                        Layout.fillWidth: true
+                        Layout.minimumWidth: 0
+                        enabled: !root.appSettings.useSystemFont && !root.appSettings.isFontFamilyImmutable
+                        model: root.appSettings.fixedWidthFonts
+                        currentIndex: root.appSettings.fixedWidthFonts.indexOf(root.appSettings.fontFamily)
+
+                        onActivated: index => {
+                            root.appSettings.fontFamily = root.appSettings.fixedWidthFonts[index];
+                            root.appSettings.save();
+                        }
+                    }
+
+                    SettingsMenuButton {
+                        objectName: "fontActionsButton"
+                        text: KI18n.i18nc("@action:button", "More Font Actions")
+                        enabled: !root.appSettings.isFontOptionsImmutable
+
+                        menu: Controls.Menu {
+                            Controls.MenuItem {
+                                text: KI18n.i18nc("@action:inmenu", "Specify font options…")
+                                onTriggered: fontOptionsDialog.open()
+                            }
+                        }
                     }
                 }
             }
@@ -134,8 +154,7 @@ SettingsPage {
                     Layout.preferredWidth: Kirigami.Units.gridUnit * 24
                     Layout.minimumWidth: 0
                     text: KI18n.i18nc("@info font preview. Include letters, digits and shell punctuation.", "Aa Bb 0123456789 — ~/Documents $")
-                    font.family: root.appSettings.fontFamily
-                    font.pointSize: root.appSettings.fontPointSize
+                    font: root.appSettings.terminalFont
                     horizontalAlignment: Text.AlignHCenter
                     elide: Text.ElideRight
                     Accessible.name: KI18n.i18nc("@info:accessibility", "Terminal font preview")
@@ -201,25 +220,12 @@ SettingsPage {
                         onClicked: root.editScheme(false)
                     }
 
-                    Controls.ToolButton {
-                        id: paletteMenuButton
-
+                    SettingsMenuButton {
                         objectName: "colorSchemeActionsButton"
                         text: KI18n.i18nc("@action:button", "More Color Scheme Actions")
-                        icon.name: "overflow-menu"
-                        display: Controls.AbstractButton.IconOnly
-                        down: pressed || paletteMenu.visible
-                        Controls.ToolTip.text: text
-                        Controls.ToolTip.visible: hovered && !paletteMenu.visible
-                        Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-                        onClicked: paletteMenu.open()
-
-                        Controls.Menu {
-                            id: paletteMenu
-
+                        menu: Controls.Menu {
                             objectName: "colorSchemeActionsMenu"
-                            y: paletteMenuButton.height
 
                             Controls.MenuItem {
                                 text: KI18n.i18nc("@action:inmenu", "Duplicate…")
@@ -405,6 +411,52 @@ SettingsPage {
                     }
                 }
             }
+        }
+    }
+
+    Kirigami.PromptDialog {
+        id: fontOptionsDialog
+
+        parent: Controls.Overlay.overlay
+        title: KI18n.i18nc("@title:window", "Specify Font Options")
+        preferredWidth: Kirigami.Units.gridUnit * 20
+        closePolicy: Controls.Popup.CloseOnEscape
+        focus: true
+
+        Controls.TextField {
+            id: fontOptionsField
+
+            objectName: "fontOptionsField"
+            Layout.fillWidth: true
+            placeholderText: KI18n.i18nc("@info:placeholder %1 is a list of OpenType font features", "e.g. %1", "ss01, calt=0")
+            Accessible.name: KI18n.i18nc("@label:textbox", "Font options")
+
+            onAccepted: saveOptions.trigger()
+        }
+
+        footer: PromptDialogFooter {
+            onRejected: fontOptionsDialog.reject()
+
+            action: Kirigami.Action {
+                id: saveOptions
+
+                text: KI18n.i18nc("@action:button", "Save")
+                icon.name: "document-save"
+                enabled: root.appSettings.validFontOptions(fontOptionsField.text)
+
+                onTriggered: fontOptionsDialog.accept()
+            }
+        }
+
+        onAboutToShow: fontOptionsField.text = root.appSettings.fontOptions
+        onOpened: {
+            fontOptionsField.forceActiveFocus(Qt.PopupFocusReason);
+            fontOptionsField.selectAll();
+        }
+
+        onAccepted: {
+            root.appSettings.fontOptions = fontOptionsField.text.trim();
+            root.appSettings.save();
         }
     }
 

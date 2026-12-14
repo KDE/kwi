@@ -13,6 +13,8 @@
 #include <QFontDatabase>
 #include <QFontInfo>
 #include <QGuiApplication>
+#include <QRegularExpression>
+#include <QStringView>
 
 #include <algorithm>
 #include <cmath>
@@ -20,6 +22,34 @@
 
 namespace Kwi
 {
+namespace
+{
+bool parseFontOptions(QStringView options, QFont *font = nullptr)
+{
+    static const QRegularExpression feature{QStringLiteral(R"(^([a-zA-Z0-9]{4})(?:\s*=\s*([0-9]+))?$)")};
+    bool valid{true};
+
+    for (auto option : options.tokenize(u',')) {
+        option = option.trimmed();
+
+        if (option.isEmpty()) {
+            continue;
+        }
+
+        const auto match = feature.matchView(option);
+        bool ok{true};
+        const auto value = match.hasCaptured(2) ? match.capturedView(2).toUInt(&ok) : 1;
+
+        if (!match.hasMatch() || !ok) {
+            valid = false;
+        } else if (font) {
+            font->setFeature(*QFont::Tag::fromString(match.capturedView(1)), value);
+        }
+    }
+
+    return valid;
+}
+}
 
 TerminalSettings::TerminalSettings(QObject *parent)
     : TerminalPreferences{KSharedConfig::openConfig(QStringLiteral("kwiterminalrc"), KConfig::NoGlobals), parent}
@@ -30,6 +60,7 @@ TerminalSettings::TerminalSettings(QObject *parent)
 
     const auto changeSignals = {&TerminalPreferences::useSystemFontChanged,
                                 &TerminalPreferences::fontFamilyChanged,
+                                &TerminalPreferences::fontOptionsChanged,
                                 &TerminalPreferences::fontPointSizeChanged,
                                 &TerminalPreferences::colorSchemeChanged,
                                 &TerminalPreferences::boldTextStyleChanged,
@@ -64,6 +95,9 @@ TerminalSettings::TerminalSettings(QObject *parent)
     connect(this, &TerminalPreferences::useSystemFontChanged, this, &TerminalPreferences::fontFamilyChanged);
     connect(this, &TerminalPreferences::useSystemFontChanged, this, &TerminalPreferences::fontPointSizeChanged);
     connect(this, &TerminalSettings::fixedWidthFontsChanged, this, &TerminalPreferences::fontFamilyChanged);
+    connect(this, &TerminalPreferences::fontFamilyChanged, this, &TerminalSettings::terminalFontChanged);
+    connect(this, &TerminalPreferences::fontPointSizeChanged, this, &TerminalSettings::terminalFontChanged);
+    connect(this, &TerminalPreferences::fontOptionsChanged, this, &TerminalSettings::terminalFontChanged);
 
     read();
     m_watcher = KConfigWatcher::create(sharedConfig());
@@ -118,6 +152,20 @@ qreal TerminalSettings::fontPointSize() const
     const QFont systemFont{QFontDatabase::systemFont(QFontDatabase::FixedFont)};
 
     return systemFont.pointSizeF() > 0 ? systemFont.pointSizeF() : QFontInfo(systemFont).pointSizeF();
+}
+
+QFont TerminalSettings::terminalFont() const
+{
+    QFont font = useSystemFont() ? QFontDatabase::systemFont(QFontDatabase::FixedFont) : QFont{fontFamily()};
+    font.setPointSizeF(fontPointSize());
+    parseFontOptions(fontOptions(), &font);
+
+    return font;
+}
+
+bool TerminalSettings::validFontOptions(const QString &options) const
+{
+    return parseFontOptions(options);
 }
 
 qreal TerminalSettings::backgroundOpacity() const

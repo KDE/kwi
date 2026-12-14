@@ -292,6 +292,7 @@ Controls.Dialog {
                         text: KI18n.i18nc("@info color scheme preview. Keep the shell command syntax intact.", "user@host:~/Documents $ echo \"Hello, world\"")
                         color: root.foregroundColor
                         font.family: root.appSettings.fontFamily
+                        font.features: root.appSettings.terminalFont.features
                         elide: Text.ElideRight
                     }
 
@@ -301,6 +302,7 @@ Controls.Dialog {
                         text: KI18n.i18nc("@info color scheme preview", "Bold text")
                         color: root.boldForegroundColor.valid ? root.boldForegroundColor : root.foregroundColor
                         font.family: root.appSettings.fontFamily
+                        font.features: root.appSettings.terminalFont.features
                         font.bold: true
                         elide: Text.ElideRight
                     }
@@ -320,6 +322,7 @@ Controls.Dialog {
                                 text: KI18n.i18nc("@info short color sample", "Aa")
                                 color: index < 16 ? root.ansi[index] : root.faintColor("Color" + (index - 16), root.ansi[index - 16])
                                 font.family: root.appSettings.fontFamily
+                                font.features: root.appSettings.terminalFont.features
                                 font.bold: index >= 8 && index < 16
                                 Accessible.name: index < 8 ? root.colorNames[index] : index < 16 ? root.brightColorNames[index - 8] : root.faintColorNames[index - 16]
                             }

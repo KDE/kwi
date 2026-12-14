@@ -37,6 +37,7 @@ set(kwi_qml_files
     declarative/settings/BehaviorSettings.qml
     declarative/settings/ColorSchemeEditor.qml
     declarative/settings/PresetsSettings.qml
+    declarative/settings/SettingsMenuButton.qml
     declarative/settings/SettingsPage.qml
     declarative/settings/TerminalSettings.qml)
 

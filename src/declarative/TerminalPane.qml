@@ -18,6 +18,7 @@ TerminalComponents.Terminal {
     view.Accessible.name: applicationSession ? KI18n.i18nc("@info:accessibility", "Terminal: %1", applicationSession.title) : KI18n.i18nc("@info:accessibility", "Terminal")
     view.fontFamily: settings && !settings.useSystemFont ? settings.fontFamily : ""
     view.fontPointSize: settings && !settings.useSystemFont ? settings.fontPointSize : 0
+    view.fontFeatures: settings ? settings.terminalFont.features : ({})
     view.colorScheme: settings ? settings.colorScheme : "system"
     view.boldFontEnabled: !settings || settings.boldTextStyle !== AppSettings.BrightColors
     view.boldIsBright: settings ? settings.boldTextStyle !== AppSettings.BoldFont : false

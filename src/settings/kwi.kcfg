@@ -12,6 +12,7 @@
         <entry name="fontFamily" key="FontFamily" type="String">
             <default></default>
         </entry>
+        <entry name="fontOptions" key="FontOptions" type="String"/>
         <entry name="fontPointSize" key="FontPointSize" type="Double">
             <default>0.0</default>
         </entry>

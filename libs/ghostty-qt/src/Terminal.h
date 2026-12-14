@@ -204,6 +204,7 @@ public:
     [[nodiscard]] bool isModeEnabled(Mode mode) const;
     [[nodiscard]] Qt::CursorShape mouseCursorShape() const;
     [[nodiscard]] bool mouseTracking() const;
+    [[nodiscard]] std::optional<bool> mouseShiftCapture() const;
 
     [[nodiscard]] static QString version();
 

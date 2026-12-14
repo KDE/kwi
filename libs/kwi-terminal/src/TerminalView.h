@@ -561,6 +561,7 @@ private:
     [[nodiscard]] QPointF terminalPosition(QPointF position) const;
     [[nodiscard]] QUrl linkAtPosition(QPointF position, QRegion *cells = nullptr) const;
     bool reportMouse(QMouseEvent *event, bool release, bool motion);
+    bool shouldReportMouse(Qt::KeyboardModifiers modifiers) const;
     void sendMouse(GhosttyQt::MouseEvent event);
     void updateSelection(GhosttyQt::SelectionEvent::Type type, QPointF position, quint64 timestamp = 0);
     void updateHoveredLink(std::optional<QPointF> position, Qt::KeyboardModifiers modifiers);

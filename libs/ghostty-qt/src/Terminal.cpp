@@ -1985,6 +1985,18 @@ bool Terminal::mouseTracking() const
     return enabled;
 }
 
+std::optional<bool> Terminal::mouseShiftCapture() const
+{
+    d->assertThread();
+    bool capture{false};
+
+    if (ghostty_terminal_get(d->terminal, GHOSTTY_TERMINAL_DATA_MOUSE_SHIFT_CAPTURE, &capture) != GHOSTTY_SUCCESS) {
+        return std::nullopt;
+    }
+
+    return capture;
+}
+
 void Terminal::endSynchronizedOutput()
 {
     d->assertThread();

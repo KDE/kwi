@@ -1695,13 +1695,20 @@ void TerminalView::sendMouse(GhosttyQt::MouseEvent event)
         m_session->send(bytes);
 }
 
-bool TerminalView::reportMouse(QMouseEvent *event, bool release, bool motion)
+bool TerminalView::shouldReportMouse(Qt::KeyboardModifiers modifiers) const
 {
-    if (!m_session || !m_session->terminal() || m_session->isReadOnly() || event->modifiers().testFlag(Qt::ShiftModifier)) {
+    if (!m_session || !m_session->terminal() || m_session->isReadOnly()) {
         return false;
     }
 
-    if (!m_session->terminal()->mouseTracking()) {
+    const auto *terminal = m_session->terminal();
+
+    return terminal->mouseTracking() && (!modifiers.testFlag(Qt::ShiftModifier) || terminal->mouseShiftCapture().value_or(false));
+}
+
+bool TerminalView::reportMouse(QMouseEvent *event, bool release, bool motion)
+{
+    if (!shouldReportMouse(event->modifiers())) {
         return false;
     }
 
@@ -1933,8 +1940,7 @@ void TerminalView::hoverMoveEvent(QHoverEvent *event)
 {
     updateHoveredLink(event->position(), event->modifiers());
 
-    if (m_session && m_session->terminal() && !m_session->isReadOnly() && !event->modifiers().testFlag(Qt::ShiftModifier)
-        && m_session->terminal()->mouseTracking()) {
+    if (shouldReportMouse(event->modifiers())) {
         // Don't send mouse motion updates on frame changes when the pointer pos didn't
         // change. Sending updates would not be wrong per-se, but other terminals tend
         // to not do this, and it confuses some clients who can't handle complex mixed
@@ -2002,9 +2008,7 @@ void TerminalView::wheelEvent(QWheelEvent *event)
         return;
     }
 
-    const bool reportsMouse{!m_session->isReadOnly() && m_session->terminal()->mouseTracking() && !event->modifiers().testFlag(Qt::ShiftModifier)};
-
-    if (reportsMouse) {
+    if (shouldReportMouse(event->modifiers())) {
         const int steps{wheelSteps(event->pixelDelta(), event->angleDelta(), 1)};
 
         for (int i{0}; i < qAbs(steps); ++i) {

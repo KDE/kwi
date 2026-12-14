@@ -168,6 +168,8 @@ private Q_SLOTS:
     void confirmsAndSanitizesPaste();
     void reportsMouseTrackingModes_data();
     void reportsMouseTrackingModes();
+    void mouseShiftCapture_data();
+    void mouseShiftCapture();
     void alternateScrollHonorsMode();
     void readOnlyBlocksWheelInput();
     void linkHoverAndActivation();
@@ -424,6 +426,75 @@ void TerminalInputTest::reportsMouseTrackingModes()
     fixture.session.send("!");
     QTRY_VERIFY(fixture.captured().endsWith('!'));
     QCOMPARE(fixture.captured(), expected + '!');
+}
+
+void TerminalInputTest::mouseShiftCapture_data()
+{
+    QTest::addColumn<QByteArray>("sequence");
+    QTest::addColumn<bool>("tracking");
+    QTest::addColumn<bool>("readOnly");
+    QTest::addColumn<bool>("capture");
+    QTest::newRow("default") << QByteArray() << true << false << false;
+    QTest::newRow("enabled") << QByteArray("\x1b[>1s") << true << false << true;
+    QTest::newRow("disabled") << QByteArray("\x1b[>0s") << true << false << false;
+    QTest::newRow("disabled-after-enabled") << QByteArray("\x1b[>1s\x1b[>0s") << true << false << false;
+    QTest::newRow("reset") << QByteArray(
+        "\x1b[>1s\x1b"
+        "c") << true << false
+                           << false;
+    QTest::newRow("without-tracking") << QByteArray("\x1b[>1s") << false << false << false;
+    QTest::newRow("read-only") << QByteArray("\x1b[>1s") << true << true << false;
+}
+
+// Shift selects and scrolls locally unless the process requests mouse capture.
+void TerminalInputTest::mouseShiftCapture()
+{
+    QFETCH(QByteArray, sequence);
+    QFETCH(bool, tracking);
+    QFETCH(bool, readOnly);
+    QFETCH(bool, capture);
+    InputFixture fixture;
+    QVERIFY(fixture.start());
+    fixture.session.feed(sequence);
+    fixture.session.feed(QByteArray("line\r\n").repeated(200) + "\x1b[2J\x1b[Halpha beta");
+    QTRY_VERIFY(fixture.view.scrollSize() < 1);
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+    fixture.session.setReadOnly(readOnly);
+
+    if (tracking) {
+        fixture.session.feed("\x1b[?1003h\x1b[?1006h");
+    }
+
+    const QPointF start{fixture.position()};
+    const QPointF dragged{fixture.position(1.5)};
+    const QPointF hovered{fixture.position(2.5)};
+    QMouseEvent press{QEvent::MouseButtonPress, start, start, Qt::LeftButton, Qt::LeftButton, Qt::ShiftModifier};
+    fixture.mouse(press);
+    QMouseEvent move{QEvent::MouseMove, dragged, dragged, Qt::NoButton, Qt::LeftButton, Qt::ShiftModifier};
+    fixture.mouse(move);
+    QMouseEvent release{QEvent::MouseButtonRelease, dragged, dragged, Qt::LeftButton, Qt::NoButton, Qt::ShiftModifier};
+    fixture.mouse(release);
+    QCOMPARE(fixture.view.hasSelection(), !capture);
+    QHoverEvent hover{QEvent::HoverMove, hovered, fixture.view.mapToGlobal(hovered), dragged, Qt::ShiftModifier};
+    QCoreApplication::sendEvent(&fixture.view, &hover);
+    QSignalSpy menus{&fixture.view, &TerminalView::contextMenuRequested};
+    QMouseEvent rightPress{QEvent::MouseButtonPress, start, start, Qt::RightButton, Qt::RightButton, Qt::ShiftModifier};
+    fixture.mouse(rightPress);
+    QMouseEvent rightRelease{QEvent::MouseButtonRelease, start, start, Qt::RightButton, Qt::NoButton, Qt::ShiftModifier};
+    fixture.mouse(rightRelease);
+    QCOMPARE(menus.size(), capture ? 0 : 1);
+    const qreal bottom{fixture.view.scrollPosition()};
+    fixture.wheel({}, {0, 120}, Qt::ShiftModifier);
+
+    if (capture) {
+        QCOMPARE(fixture.view.scrollPosition(), bottom);
+    } else {
+        QTRY_VERIFY(fixture.view.scrollPosition() < bottom);
+    }
+
+    fixture.session.feed("\x1b[5n");
+    const QByteArray expected{capture ? "\x1b[<4;1;1M\x1b[<36;2;1M\x1b[<4;2;1m\x1b[<39;3;1M\x1b[<6;1;1M\x1b[<6;1;1m\x1b[<68;1;1M\x1b[0n" : "\x1b[0n"};
+    QTRY_COMPARE(fixture.captured(), expected);
 }
 
 // Wheel events produce cursor keys on the alternate screen only when alternate scrolling is enabled.

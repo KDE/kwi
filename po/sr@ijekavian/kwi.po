@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:11+0000\n"
-"PO-Revision-Date: 2026-11-16 12:41+0100\n"
+"PO-Revision-Date: 2026-12-13 15:12+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -209,130 +209,115 @@ msgstr "Пребаци на језичак %1"
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "Окна"
 
 #: src/declarative/ActionDefinitions.qml:50
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "Осунчано свијетло"
+msgstr "Подијели удесно"
 
 #: src/declarative/ActionDefinitions.qml:51
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "Подијели надоље"
 
 #: src/declarative/ActionDefinitions.qml:52
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "Подијели аутоматски"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Close Pane"
-msgstr "Затвори језичак"
+msgstr "Затвори окно"
 
 #: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Максимизуј окно"
 
 #: src/declarative/ActionDefinitions.qml:55
 #, kde-format
 msgctxt "@action"
 msgid "Equalize Panes"
-msgstr ""
+msgstr "Изједначи окна"
 
 #: src/declarative/ActionDefinitions.qml:56
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Detach Pane"
-msgstr "Откачи језичак"
+msgstr "Откачи окно"
 
 #: src/declarative/ActionDefinitions.qml:57
 #, kde-format
 msgctxt "@action"
 msgid "Move Pane to New Tab"
-msgstr ""
+msgstr "Премјести окно у нови језичак"
 
 #: src/declarative/ActionDefinitions.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Next Pane"
-msgstr "Сљедећи језичак"
+msgstr "Сљедеће окно"
 
 #: src/declarative/ActionDefinitions.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Previous Pane"
-msgstr "Претходни језичак"
+msgstr "Претходно окно"
 
 #: src/declarative/ActionDefinitions.qml:60
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Left"
-msgstr ""
+msgstr "Фокусирај лијево окно"
 
 #: src/declarative/ActionDefinitions.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Focus Pane Right"
-msgstr "Помјери језичак удесно"
+msgstr "Фокусирај десно окно"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Up"
-msgstr ""
+msgstr "Фокусирај горње окно"
 
 #: src/declarative/ActionDefinitions.qml:63
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Down"
-msgstr ""
+msgstr "Фокусирај доње окно"
 
 #: src/declarative/ActionDefinitions.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Left"
-msgstr "Помјери језичак улијево"
+msgstr "Помјери раздвајач улијево"
 
 #: src/declarative/ActionDefinitions.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Right"
-msgstr "Помјери језичак удесно"
+msgstr "Помјери раздвајач удесно"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Up"
-msgstr ""
+msgstr "Помјери раздвајач нагоре"
 
 #: src/declarative/ActionDefinitions.qml:67
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Down"
-msgstr ""
+msgstr "Помјери раздвајач надоље"
 
 #: src/declarative/ActionDefinitions.qml:72
 #, kde-format
@@ -536,7 +521,7 @@ msgstr "Излаз"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "Окна"
 
 #: src/declarative/Main.qml:887
 #, kde-format
@@ -618,11 +603,10 @@ msgid "Close All Terminals?"
 msgstr "Затворити све терминале?"
 
 #: src/declarative/Main.qml:1587
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "Затвори језичак"
+msgstr "Затворити језичак?"
 
 #: src/declarative/Main.qml:1587
 #, kde-format
@@ -643,8 +627,7 @@ msgid "Close All Terminals"
 msgstr "Затвори све терминале"
 
 #: src/declarative/Main.qml:1595
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Затвори језичак"
@@ -675,12 +658,10 @@ msgid "Closing this window will stop its running commands."
 msgstr "Затварање овог прозора зауставиће наредбе које се у њему извршавају."
 
 #: src/declarative/Main.qml:1616
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
-msgstr "Затварање „%1“ зауставиће наредбу која се у њему извршава."
+msgstr "Затварање „%1“ зауставиће наредбе које се у њему извршавају."
 
 #: src/declarative/Main.qml:1616
 #, kde-format
@@ -822,26 +803,25 @@ msgstr "Процес је завршен."
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "Врати окна"
 
 #: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Максимизуј окно"
 
 #: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "Опције окна"
 
 #: src/declarative/PaneHeader.qml:181
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "Затвори језичак"
+msgstr "Затвори окно"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -908,27 +888,25 @@ msgstr "Фонт:"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Bold text:"
-msgstr ""
+msgstr "Подебљан текст:"
 
 #: src/declarative/settings/AppearanceSettings.qml:86
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font"
-msgstr ""
+msgstr "подебљан фонт"
 
 #: src/declarative/settings/AppearanceSettings.qml:87
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bright colors"
-msgstr "Изразита жута"
+msgstr "изразите боје"
 
 #: src/declarative/settings/AppearanceSettings.qml:88
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font and bright colors"
-msgstr ""
+msgstr "подебљан фонт и изразите боје"
 
 #: src/declarative/settings/AppearanceSettings.qml:99
 #, kde-format
@@ -1019,20 +997,16 @@ msgid "Blur"
 msgstr "Замућење"
 
 #: src/declarative/settings/AppearanceSettings.qml:310
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@title:group"
 msgid "Scrollbar"
-msgstr "Препис"
+msgstr "Клизачка трака"
 
 #: src/declarative/settings/AppearanceSettings.qml:316
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show scrollbar"
-msgstr "Препис"
+msgstr "Прикажи клизачку траку"
 
 #: src/declarative/settings/AppearanceSettings.qml:329
 #, kde-format
@@ -1090,7 +1064,7 @@ msgstr "Прикажи иконице стања"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "Прикажи заглавља окана"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
@@ -1111,30 +1085,28 @@ msgid "Behavior"
 msgstr "Понашање"
 
 #: src/declarative/settings/BehaviorSettings.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Window"
+#, kde-format
 msgctxt "@title:group"
 msgid "Windows"
-msgstr "Прозор"
+msgstr "Прозори"
 
 #: src/declarative/settings/BehaviorSettings.qml:33
 #, kde-format
 msgctxt "@label:listbox"
 msgid "When opened by other applications:"
-msgstr ""
+msgstr "При отварању из других програма:"
 
 #: src/declarative/settings/BehaviorSettings.qml:40
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Open a new window"
-msgstr ""
+msgstr "отвори нови прозор"
 
 #: src/declarative/settings/BehaviorSettings.qml:40
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Open a new tab"
-msgstr ""
+msgstr "отвори нови језичак"
 
 #: src/declarative/settings/BehaviorSettings.qml:54
 #, kde-format
@@ -1299,76 +1271,58 @@ msgid "Bright White"
 msgstr "Изразита бијела"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Black"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Black"
-msgstr "Изразита црна"
+msgstr "Блиједа црна"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Red"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Red"
-msgstr "Изразита црвена"
+msgstr "Блиједа црвена"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Green"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Green"
-msgstr "Изразита зелена"
+msgstr "Блиједа зелена"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Yellow"
-msgstr "Изразита жута"
+msgstr "Блиједа жута"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Blue"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Blue"
-msgstr "Изразита плава"
+msgstr "Блиједа плава"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Magenta"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Magenta"
-msgstr "Изразита пурпурна"
+msgstr "Блиједа пурпурна"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Cyan"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Cyan"
-msgstr "Изразита тиркизна"
+msgstr "Блиједа тиркизна"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright White"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint White"
-msgstr "Изразита бијела"
+msgstr "Блиједа бијела"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@info:accessibility"
-#| msgid "Current color: %1. Opens a color chooser."
+#, kde-format
 msgctxt "@info:accessibility"
 msgid "Uses the normal color, %1. Opens a color chooser."
-msgstr "Тренутна боја: %1. Отвара бирач боја."
+msgstr "Користи се нормална боја, %1. Отвара бирач боја."
 
 #: src/declarative/settings/ColorSchemeEditor.qml:44
 #, kde-format
@@ -1380,13 +1334,13 @@ msgstr "Тренутна боја: %1. Отвара бирач боја."
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uses the normal color"
-msgstr ""
+msgstr "Користи се нормална боја"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:102
 #, kde-format
 msgctxt "@action:button %1 is a color name"
 msgid "Use normal color for %1"
-msgstr ""
+msgstr "Користи нормалну боју за „%1“"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:130
 #, kde-format
@@ -1436,7 +1390,7 @@ msgstr "корисник@домаћин:~/Документи $ echo \"Здрав
 #, kde-format
 msgctxt "@info color scheme preview"
 msgid "Bold text"
-msgstr ""
+msgstr "Подебљан текст"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:320
 #, kde-format
@@ -1473,27 +1427,25 @@ msgstr "Текст"
 #, kde-format
 msgctxt "@label:color"
 msgid "Bold text:"
-msgstr ""
+msgstr "Подебљан текст:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:367
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Text"
+#, kde-format
 msgctxt "@label:color"
 msgid "Bold Text"
-msgstr "Текст"
+msgstr "Подебљан текст"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:375
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint text:"
-msgstr ""
+msgstr "Блиједи текст:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:377
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Text"
-msgstr ""
+msgstr "Блиједи текст"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:383
 #, kde-format
@@ -1514,20 +1466,16 @@ msgid "Background"
 msgstr "Позадина"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:393
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background:"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint background:"
-msgstr "Позадина:"
+msgstr "Блиједа позадина:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:395
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background"
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Background"
-msgstr "Позадина"
+msgstr "Блиједа позадина"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:400
 #, kde-format
@@ -1551,7 +1499,7 @@ msgstr "Изразита"
 #, kde-format
 msgctxt "@label:column"
 msgid "Faint"
-msgstr ""
+msgstr "Блиједа"
 
 #: src/declarative/settings/PresetsSettings.qml:23
 #, kde-format
@@ -2276,33 +2224,31 @@ msgid "--preset requires a preset name."
 msgstr "--preset захтијева име претподешавања."
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "--preset захтијева име претподешавања."
+msgstr "--split захтијева --target."
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "--preset захтијева име претподешавања."
+msgstr "--target захтијева --split."
 
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "Непознат смјер подјеле: %1."
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "--preset захтијева име претподешавања."
+msgstr "--target захтијева исправан ИД сесије."
 
 #: src/main.cpp:85
 #, kde-format
 msgid ""
 "--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
 msgstr ""
+"--split не може да се комбинује са --new-tab, --fullscreen или --tab-title."
 
 #: src/main.cpp:134
 #, kde-format
@@ -2376,26 +2322,24 @@ msgstr "Отвори прозор преко цијелог екрана."
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "Подијели циљно окно (%1)."
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "фасцикла"
+msgstr "смјер"
 
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr ""
+msgstr "Изабери циљно окно које означава %1."
 
 #: src/main.cpp:161
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "ИД"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2603,12 +2547,10 @@ msgid "%1 (Modified)"
 msgstr "%1 (измијењена)"
 
 #: src/settings/TerminalPaletteModel.cpp:348
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Choose an opaque foreground, background, and all 16 terminal colors."
+#, kde-format
 msgctxt "@info"
 msgid "Choose opaque text, background, and terminal colors."
-msgstr "Изаберите непрозирне боје за испис, позадину и свих 16 боја терминала."
+msgstr "Изаберите непрозирне боје текста, позадине и терминала."
 
 #: src/settings/TerminalPaletteModel.cpp:364
 #, kde-format
@@ -2741,8 +2683,6 @@ msgid "The terminal preset %1 is not available."
 msgstr "Претподешавање терминала %1 није доступно."
 
 #: src/WindowManager.cpp:713
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "Претподешавање терминала више није доступно."
+msgstr "Циљно окно терминала више није доступно."

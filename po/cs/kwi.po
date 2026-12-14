@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:11+0000\n"
-"PO-Revision-Date: 2026-12-09 17:21+0100\n"
+"PO-Revision-Date: 2026-12-13 22:53+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: schemas.cpp:1
 #, kde-format
@@ -209,130 +209,115 @@ msgstr "Přepnout na kartu %1"
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "Panely"
 
 #: src/declarative/ActionDefinitions.qml:50
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "Solarized světlé"
+msgstr "Rozdělit vpravo"
 
 #: src/declarative/ActionDefinitions.qml:51
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "Rozdělit dolů"
 
 #: src/declarative/ActionDefinitions.qml:52
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "Automaticky rozdělit"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Close Pane"
-msgstr "Zavřít kartu"
+msgstr "Zavřít panel"
 
 #: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Maximalizovat panel"
 
 #: src/declarative/ActionDefinitions.qml:55
 #, kde-format
 msgctxt "@action"
 msgid "Equalize Panes"
-msgstr ""
+msgstr "Vyrovnat panely"
 
 #: src/declarative/ActionDefinitions.qml:56
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Detach Pane"
-msgstr "Odpojit kartu"
+msgstr "Odpojit panel"
 
 #: src/declarative/ActionDefinitions.qml:57
 #, kde-format
 msgctxt "@action"
 msgid "Move Pane to New Tab"
-msgstr ""
+msgstr "Přesunout panel do nové karty"
 
 #: src/declarative/ActionDefinitions.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Next Pane"
-msgstr "Následující karta"
+msgstr "Další panel"
 
 #: src/declarative/ActionDefinitions.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Previous Pane"
-msgstr "Předchozí karta"
+msgstr "Předchozí panel"
 
 #: src/declarative/ActionDefinitions.qml:60
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Left"
-msgstr ""
+msgstr "Zaměřit panel vlevo"
 
 #: src/declarative/ActionDefinitions.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Focus Pane Right"
-msgstr "Přesunout kartu doprava"
+msgstr "Zaměřit panel vpravo"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Up"
-msgstr ""
+msgstr "Zaměřit panel nahoře"
 
 #: src/declarative/ActionDefinitions.qml:63
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Down"
-msgstr ""
+msgstr "Zaměřit panel dole"
 
 #: src/declarative/ActionDefinitions.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Left"
-msgstr "Přesunout kartu doleva"
+msgstr "Přesunout oddělovač vlevo"
 
 #: src/declarative/ActionDefinitions.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Right"
-msgstr "Přesunout kartu doprava"
+msgstr "Přesunout oddělovač vpravo"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Up"
-msgstr ""
+msgstr "Přesunout oddělovač nahoru"
 
 #: src/declarative/ActionDefinitions.qml:67
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Down"
-msgstr ""
+msgstr "Přesunout oddělovač dolů"
 
 #: src/declarative/ActionDefinitions.qml:72
 #, kde-format
@@ -538,7 +523,7 @@ msgstr "Výstup"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "Panely"
 
 #: src/declarative/Main.qml:887
 #, kde-format
@@ -620,11 +605,10 @@ msgid "Close All Terminals?"
 msgstr "Zavřít všechny terminály?"
 
 #: src/declarative/Main.qml:1587
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "Zavřít kartu"
+msgstr "Zavřít kartu?"
 
 #: src/declarative/Main.qml:1587
 #, kde-format
@@ -645,8 +629,7 @@ msgid "Close All Terminals"
 msgstr "Zavřít všechny terminály"
 
 #: src/declarative/Main.qml:1595
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Zavřít kartu"
@@ -677,9 +660,7 @@ msgid "Closing this window will stop its running commands."
 msgstr "Zavřením tohoto okna se zastaví provádění příkazů v něm."
 
 #: src/declarative/Main.qml:1616
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
 msgstr "Ukončením \"%1\" se zastaví jeho spuštěný příkaz."
@@ -823,26 +804,25 @@ msgstr "Proces dokončen."
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "Obnovit panely"
 
 #: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Maximalizovat panel"
 
 #: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "Možnosti panelu"
 
 #: src/declarative/PaneHeader.qml:181
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "Zavřít kartu"
+msgstr "Zavřít panel"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -1085,7 +1065,7 @@ msgstr "Zobrazit ikony stavu"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "Ukázat záhlaví panelu"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
@@ -2243,33 +2223,31 @@ msgid "--preset requires a preset name."
 msgstr "--preset vyžaduje zadání názvu přednastavení."
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "--preset vyžaduje zadání názvu přednastavení."
+msgstr "--preset vyžaduje --target."
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "--preset vyžaduje zadání názvu přednastavení."
+msgstr "--preset vyžaduje --split."
 
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "Neznámý směr rozdělení: %1."
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "--preset vyžaduje zadání názvu přednastavení."
+msgstr "--target vyžaduje platné ID relace."
 
 #: src/main.cpp:85
 #, kde-format
 msgid ""
 "--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
 msgstr ""
+"--split nelze kombinovat s parametry --new-tab, --fullscreen ani --tab-title."
 
 #: src/main.cpp:134
 #, kde-format
@@ -2343,26 +2321,24 @@ msgstr "Otevřít okno v režimu celé obrazovky."
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "Rozdělit cílový panel (%1)."
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "adresář"
+msgstr "směr"
 
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr ""
+msgstr "Zaměřit se na panel označený jako %1."
 
 #: src/main.cpp:161
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "id"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2709,8 +2685,6 @@ msgid "The terminal preset %1 is not available."
 msgstr "Přednastavení terminálu %1 není k dispozici."
 
 #: src/WindowManager.cpp:713
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "Přednastavení terminálu již není k dispozici."
+msgstr "Panel cílového terminálu již není k dispozici."

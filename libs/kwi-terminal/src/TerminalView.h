@@ -21,6 +21,7 @@
 #include <QTimer>
 #include <QUrl>
 #include <QVariant>
+#include <QVariantMap>
 #include <QtQmlIntegration/qqmlintegration.h>
 #include <optional>
 
@@ -84,6 +85,16 @@ class KWI_TERMINAL_EXPORT TerminalView : public QQuickItem
      * \sa zoomIn(), zoomOut(), resetZoom()
      */
     Q_PROPERTY(qreal fontPointSize READ fontPointSize WRITE setFontPointSize NOTIFY fontChanged)
+    /*!
+     * \qmlproperty var TerminalView::fontFeatures
+     * OpenType features to override in the terminal font. Each key is a
+     * four-character tag and each value is a non-negative integer. For example,
+     * \c {fontFeatures: ({ "calt": 0, "ss01": 1 })} disables contextual
+     * alternates and enables the first stylistic set.
+     *
+     * The default is an empty map, which leaves the font's features unchanged.
+     */
+    Q_PROPERTY(QVariantMap fontFeatures READ fontFeatures WRITE setFontFeatures NOTIFY fontChanged)
     /*!
      * \qmlproperty string TerminalView::colorScheme
      * The terminal color scheme identifier. The default, \c system, follows the
@@ -293,6 +304,8 @@ public:
     void setFontFamily(const QString &family);
     [[nodiscard]] qreal fontPointSize() const;
     void setFontPointSize(qreal size);
+    [[nodiscard]] QVariantMap fontFeatures() const;
+    void setFontFeatures(const QVariantMap &features);
     /*!
      * \qmlmethod size TerminalView::sizeForGrid(int columns, int rows)
      * Returns the logical view size needed for \a columns and \a rows with the
@@ -574,6 +587,7 @@ private:
     quint64 m_frameRevision{0};
     QFont m_font;
     QString m_fontFamily;
+    QVariantMap m_fontFeatures;
     QString m_colorScheme{QStringLiteral("system")};
     bool m_boldFontEnabled{true};
     bool m_boldIsBright{false};

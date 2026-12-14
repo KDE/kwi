@@ -451,6 +451,23 @@ void TerminalView::setFontPointSize(qreal size)
     Q_EMIT fontChanged();
 }
 
+QVariantMap TerminalView::fontFeatures() const
+{
+    return m_fontFeatures;
+}
+
+void TerminalView::setFontFeatures(const QVariantMap &features)
+{
+    if (features == m_fontFeatures) {
+        return;
+    }
+
+    m_fontFeatures = features;
+    updateMetrics();
+
+    Q_EMIT fontChanged();
+}
+
 QString TerminalView::colorScheme() const
 {
     return m_colorScheme;
@@ -708,6 +725,17 @@ void TerminalView::updateMetrics()
     m_font = m_fontFamily.isEmpty() ? QFontDatabase::systemFont(QFontDatabase::FixedFont) : QFont(m_fontFamily);
     m_font.setStyleHint(QFont::Monospace, m_font.styleStrategy());
     m_font.setPointSizeF(qBound(6.0, fontPointSize() + m_zoom, 72.0));
+
+    for (const auto &[name, value] : std::as_const(m_fontFeatures).asKeyValueRange()) {
+        const auto tag = QFont::Tag::fromString(name);
+        bool ok{false};
+        const auto number = value.toUInt(&ok);
+
+        if (tag && ok) {
+            m_font.setFeature(*tag, number);
+        }
+    }
+
     const qreal dpr{window() ? window()->effectiveDevicePixelRatio() : 1};
     const auto metrics = GhosttyQt::Quick::fontMetrics(m_font, dpr);
     m_cellWidth = metrics.cellSize.width();

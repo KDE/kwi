@@ -82,7 +82,7 @@ AC.ActionCollectionManager {
         AC.ActionData { name: "find"; text: KI18n.i18nc("@action", "Find…"); icon.name: "edit-find"; defaultShortcut: "Ctrl+Shift+F" }
         AC.StandardActionData { standardAction: AC.StandardActionData.FindNext }
         AC.StandardActionData { standardAction: AC.StandardActionData.FindPrev }
-        AC.StandardActionData { standardAction: AC.StandardActionData.ZoomIn }
+        AC.StandardActionData { standardAction: AC.StandardActionData.ZoomIn; defaultAlternateShortcut: "Ctrl+=" }
         AC.StandardActionData { standardAction: AC.StandardActionData.ZoomOut }
         AC.ActionData { name: "reset_zoom"; text: KI18n.i18nc("@action", "Reset Zoom"); icon.name: "zoom-original"; defaultShortcut: "Ctrl+0" }
         AC.ActionData { name: "scroll_line_up"; text: KI18n.i18nc("@action", "Scroll Up One Line"); icon.name: "go-up"; defaultShortcut: "Shift+Up" }

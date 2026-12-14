@@ -91,23 +91,28 @@ void DesktopIntegration::watchSession(TerminalSession *session)
     });
 }
 
-void DesktopIntegration::setWindow(QWindow *window)
+void DesktopIntegration::setWindow(QWindow *newWindow)
 {
     if (m_window) {
         m_window->removeEventFilter(this);
         disconnect(m_window, nullptr, this, nullptr);
     }
 
-    m_window = window;
+    m_window = newWindow;
     if (m_windowBlocked) {
         m_windowBlocked = false;
         Q_EMIT windowBlockedChanged();
     }
 
-    if (window) {
-        window->installEventFilter(this);
-        connect(window, &QWindow::activeChanged, this, &DesktopIntegration::dismissCurrentNotification);
+    if (newWindow) {
+        newWindow->installEventFilter(this);
+        connect(newWindow, &QWindow::activeChanged, this, &DesktopIntegration::dismissCurrentNotification);
     }
+}
+
+QWindow *DesktopIntegration::window() const
+{
+    return m_window;
 }
 
 bool DesktopIntegration::windowBlocked() const
@@ -252,9 +257,14 @@ void DesktopIntegration::launchHostCommand(const QString &program, const QString
     }
 }
 
+bool DesktopIntegration::canOpenUrl(const QUrl &url)
+{
+    return url.isValid() && !url.scheme().isEmpty() && url.toEncoded().size() <= maximumUrlLength;
+}
+
 void DesktopIntegration::openUrl(const QUrl &url)
 {
-    if (!url.isValid() || url.scheme().isEmpty() || url.toEncoded().size() > maximumUrlLength) {
+    if (!canOpenUrl(url)) {
         return;
     }
 

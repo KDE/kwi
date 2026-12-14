@@ -11,6 +11,7 @@
 #include "TerminalView.h"
 #include "settings/TerminalPresets.h"
 #include "settings/TerminalSettings.h"
+#include "ui/LinkActions.h"
 #include "ui/SettingsDialog.h"
 #include "ui/TerminalWidget.h"
 #include "ui/TextFormatting.h"
@@ -1049,9 +1050,17 @@ void Part::contextMenu(QPoint position, const QUrl &link)
     };
 
     if (!link.isEmpty()) {
-        menu->addAction(QIcon::fromTheme(QStringLiteral("document-open")), i18ndc("kwi", "@action", "Open Link"), m_desktop, [this, link] {
-            m_desktop->openUrl(link);
-        });
+        auto *links = new LinkActions(menu);
+        links->refresh(link, m_desktop);
+
+        menu->addActions(links->actions());
+
+        if (!links->applications().isEmpty()) {
+            auto *openWith = menu->addMenu(QIcon::fromTheme(QStringLiteral("system-run")), links->menuTitle());
+            openWith->addActions(links->applications());
+            openWith->addSeparator();
+            openWith->addAction(links->chooserAction());
+        }
 
         menu->addAction(QIcon::fromTheme(QStringLiteral("edit-copy")), i18ndc("kwi", "@action", "Copy Link"), this, [this, link] {
             if (activeWidget()) {

@@ -1453,6 +1453,7 @@ Kirigami.ApplicationWindow {
 
                 onContextMenuRequested: (view, position) => {
                     terminalMenu.linkUrl = view.hoveredLink;
+                    linkActions.refresh(terminalMenu.linkUrl, root.desktopIntegration);
                     webShortcuts.refresh(view.selectedText);
                     terminalMenu.popup(view, position.x, position.y);
                 }
@@ -1491,18 +1492,47 @@ Kirigami.ApplicationWindow {
                         onConfigurationError: message => root.showPassiveNotification(TextFormatting.plainTextToHtml(message))
                     }
 
-                    Controls.MenuItem {
-                        text: KI18n.i18nc("@action", "Open Link")
-                        icon.name: "document-open"
-                        visible: terminalMenu.linkUrl.toString().length > 0
+                    LinkActions {
+                        id: linkActions
+                    }
 
-                        onTriggered: root.desktopIntegration.openUrl(terminalMenu.linkUrl)
+                    LinkMenuItems {
+                        id: linkItems
+
+                        menu: terminalMenu
+                        model: linkActions.actions
+                    }
+
+                    Instantiator {
+                        model: linkActions.applications.length > 0 ? 1 : 0
+
+                        delegate: Controls.Menu {
+                            id: openWithMenu
+
+                            title: linkActions.menuTitle
+                            icon.name: "system-run"
+
+                            LinkMenuItems {
+                                menu: openWithMenu
+                                model: linkActions.applications
+                            }
+
+                            Controls.MenuSeparator {}
+
+                            Controls.MenuItem {
+                                action: Kirigami.Action { fromQAction: linkActions.chooserAction }
+                            }
+                        }
+
+                        onObjectAdded: (index, object) => terminalMenu.insertMenu(linkItems.count, object)
+                        onObjectRemoved: (index, object) => terminalMenu.removeMenu(object)
                     }
 
                     Controls.MenuItem {
                         text: KI18n.i18nc("@action", "Copy Link")
                         icon.name: "edit-copy"
                         visible: terminalMenu.linkUrl.toString().length > 0
+                        enabled: visible
 
                         onTriggered: root.terminal.copyLink(terminalMenu.linkUrl)
                     }

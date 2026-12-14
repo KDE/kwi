@@ -42,10 +42,12 @@ public:
 
     explicit DesktopIntegration(TabModel *sessions, Mode mode = Mode::Standalone, QObject *parent = nullptr);
 
-    void setWindow(QWindow *window);
+    void setWindow(QWindow *newWindow);
+    [[nodiscard]] QWindow *window() const;
     [[nodiscard]] bool windowBlocked() const;
     void setSessionFocused(bool focused);
     Q_INVOKABLE void toggleFullScreen();
+    [[nodiscard]] static bool canOpenUrl(const QUrl &url);
     Q_INVOKABLE void openUrl(const QUrl &url);
     Q_INVOKABLE void saveOutput(const QUrl &url, Kwi::TerminalSession *session);
     Q_INVOKABLE void openCurrentDirectory(Kwi::TerminalSession *session);

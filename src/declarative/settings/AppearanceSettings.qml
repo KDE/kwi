@@ -74,11 +74,20 @@ SettingsPage {
                         Layout.minimumWidth: 0
                         enabled: !root.appSettings.useSystemFont && !root.appSettings.isFontFamilyImmutable
                         model: root.appSettings.fixedWidthFonts
-                        currentIndex: root.appSettings.fixedWidthFonts.indexOf(root.appSettings.fontFamily)
+                        currentIndex: {
+                            const families = root.appSettings.fixedWidthFonts;
+                            const index = families.indexOf(root.appSettings.fontFamily);
+                            return index >= 0 ? index : families.indexOf(terminalFontInfo.family);
+                        }
 
                         onActivated: index => {
                             root.appSettings.fontFamily = root.appSettings.fixedWidthFonts[index];
                             root.appSettings.save();
+                        }
+
+                        FontInfo {
+                            id: terminalFontInfo
+                            font: root.appSettings.terminalFont
                         }
                     }
 

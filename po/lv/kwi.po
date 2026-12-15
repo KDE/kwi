@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:11+0000\n"
-"PO-Revision-Date: 2026-12-09 11:27+0200\n"
+"PO-Revision-Date: 2026-12-13 10:34+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -209,130 +209,115 @@ msgstr "Pārslēgties uz cilni %1"
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "Rūtis"
 
 #: src/declarative/ActionDefinitions.qml:50
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "Solarizēts gaišs"
+msgstr "Sadalīt pa labi"
 
 #: src/declarative/ActionDefinitions.qml:51
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "Sadalīt uz leju"
 
 #: src/declarative/ActionDefinitions.qml:52
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "Sadalīt automātiski"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Close Pane"
-msgstr "Aizvērt cilni"
+msgstr "Aizvērt rūti"
 
 #: src/declarative/ActionDefinitions.qml:54
 #, kde-format
 msgctxt "@action"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Maksimizēt rūti"
 
 #: src/declarative/ActionDefinitions.qml:55
 #, kde-format
 msgctxt "@action"
 msgid "Equalize Panes"
-msgstr ""
+msgstr "Izlīdzināt rūtis"
 
 #: src/declarative/ActionDefinitions.qml:56
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Detach Pane"
-msgstr "Atdalīt cilni"
+msgstr "Atdalīt rūti"
 
 #: src/declarative/ActionDefinitions.qml:57
 #, kde-format
 msgctxt "@action"
 msgid "Move Pane to New Tab"
-msgstr ""
+msgstr "Pārvietot rūti uz jaunu cilni"
 
 #: src/declarative/ActionDefinitions.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Next Pane"
-msgstr "Nākamā cilne"
+msgstr "Nākamā rūts"
 
 #: src/declarative/ActionDefinitions.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Previous Pane"
-msgstr "Iepriekšējā cilne"
+msgstr "Iepriekšējā rūts"
 
 #: src/declarative/ActionDefinitions.qml:60
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Left"
-msgstr ""
+msgstr "Fokusēt kreiso rūti"
 
 #: src/declarative/ActionDefinitions.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Focus Pane Right"
-msgstr "Pārvietot cilni pa labi"
+msgstr "Fokusēt labo rūti"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Up"
-msgstr ""
+msgstr "Fokusēt augšējo rūti"
 
 #: src/declarative/ActionDefinitions.qml:63
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Down"
-msgstr ""
+msgstr "Fokusēt apakšējo rūti"
 
 #: src/declarative/ActionDefinitions.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Left"
-msgstr "Pārvietot cilni pa kreisi"
+msgstr "Pārvietot atdalītāju pa kreisi"
 
 #: src/declarative/ActionDefinitions.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Right"
-msgstr "Pārvietot cilni pa labi"
+msgstr "Pārvietot atdalītāju pa labi"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Up"
-msgstr ""
+msgstr "Pārvietot atdalītāju uz augšu"
 
 #: src/declarative/ActionDefinitions.qml:67
 #, kde-format
 msgctxt "@action"
 msgid "Move Divider Down"
-msgstr ""
+msgstr "Pārvietot atdalītāju uz leju"
 
 #: src/declarative/ActionDefinitions.qml:72
 #, kde-format
@@ -536,7 +521,7 @@ msgstr "Izvade"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "Rūtis"
 
 #: src/declarative/Main.qml:887
 #, kde-format
@@ -618,11 +603,10 @@ msgid "Close All Terminals?"
 msgstr "Aizvērt visus termināļus?"
 
 #: src/declarative/Main.qml:1587
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "Aizvērt cilni"
+msgstr "Aizvērt cilni?"
 
 #: src/declarative/Main.qml:1587
 #, kde-format
@@ -643,8 +627,7 @@ msgid "Close All Terminals"
 msgstr "Aizvērt visus termināļus"
 
 #: src/declarative/Main.qml:1595
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Aizvērt cilni"
@@ -675,12 +658,10 @@ msgid "Closing this window will stop its running commands."
 msgstr "Aizverot šo logu, tiks apturētas tajā palaistās komandas."
 
 #: src/declarative/Main.qml:1616
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
-msgstr "Aizverot „%1“, tiks apturēta tajā palaistā komanda."
+msgstr "Aizverot „%1“, tiks apturētas tajā palaistās komandas."
 
 #: src/declarative/Main.qml:1616
 #, kde-format
@@ -821,26 +802,25 @@ msgstr "Process pabeigts."
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "Atjaunot rūtis"
 
 #: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "Maksimizēt rūti"
 
 #: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "Rūts opcijas"
 
 #: src/declarative/PaneHeader.qml:181
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "Aizvērt cilni"
+msgstr "Aizvērt rūti"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -1083,7 +1063,7 @@ msgstr "Rādīt statusa ikonas"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "Rādīt rūšu galvenes"
 
 #: src/declarative/settings/AppearanceSettings.qml:433
 #, kde-format
@@ -2241,33 +2221,31 @@ msgid "--preset requires a preset name."
 msgstr "Opcijai --preset jānorāda sagataves nosaukums."
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "Opcijai --preset jānorāda sagataves nosaukums."
+msgstr "Opcijai --split jānorāda --target."
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "Opcijai --preset jānorāda sagataves nosaukums."
+msgstr "Opcijai --target jānorāda --split."
 
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "Nezināms sadalīšanas virziens: %1."
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "Opcijai --preset jānorāda sagataves nosaukums."
+msgstr "Opcijai --target jānorāda derīgs sesijas ID."
 
 #: src/main.cpp:85
 #, kde-format
 msgid ""
 "--split cannot be combined with --new-tab, --fullscreen, or --tab-title."
 msgstr ""
+"Opciju --split nevar apvienot ar --new-tab, --fullscreen vai --tab-title."
 
 #: src/main.cpp:134
 #, kde-format
@@ -2341,26 +2319,24 @@ msgstr "Atvērt logu pilnekrāna režīmā."
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "Sadalīt mērķa rūti (%1)."
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "mape"
+msgstr "virziens"
 
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr ""
+msgstr "Darboties ar rūti, ko identificē %1."
 
 #: src/main.cpp:161
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "id"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2706,8 +2682,6 @@ msgid "The terminal preset %1 is not available."
 msgstr "Termināļa sagatave %1 nav pieejama."
 
 #: src/WindowManager.cpp:713
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "Termināļa sagatave vairs nav pieejama."
+msgstr "Mērķa termināļa rūts vairs nav pieejama."

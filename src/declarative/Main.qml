@@ -1617,7 +1617,6 @@ Kirigami.ApplicationWindow {
         property bool doNotAskAgain: false
 
         parent: Controls.Overlay.overlay
-        anchors.centerIn: parent
         preferredWidth: Kirigami.Units.gridUnit * 28
         maximumWidth: Math.min(preferredWidth, absoluteMaximumWidth)
         closePolicy: Controls.Popup.CloseOnEscape
@@ -1694,9 +1693,6 @@ Kirigami.ApplicationWindow {
         property bool doNotAskAgain: false
 
         parent: Controls.Overlay.overlay
-        // Relies on Kirigami.Dialog's own x/y bindings for centering: they round to a whole
-        // pixel, unlike anchors.centerIn, which must not be added here. A half-pixel position
-        // made the preview's 1px native-style border vanish on one edge.
         preferredWidth: Kirigami.Units.gridUnit * 34
         contentBottomPadding: Kirigami.Units.smallSpacing
         closePolicy: Controls.Popup.CloseOnEscape
@@ -1856,7 +1852,6 @@ Kirigami.ApplicationWindow {
         property TerminalTab targetTab: null
 
         parent: Controls.Overlay.overlay
-        anchors.centerIn: parent
         preferredWidth: Kirigami.Units.gridUnit * 26
         closePolicy: Controls.Popup.CloseOnEscape
         title: KI18n.i18nc("@title:window", "Rename Tab")

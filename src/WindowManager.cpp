@@ -110,6 +110,9 @@ WindowManager::WindowManager(TerminalSettings *settings, TerminalPresets *preset
     if (m_engine->rootObjects().isEmpty()) {
         qFatal("Could not initialize application actions.");
     }
+
+    connect(presets, &TerminalPresets::changed, this, &WindowManager::updatePresetActions);
+    updatePresetActions();
 }
 
 WindowManager::~WindowManager()
@@ -123,6 +126,47 @@ WindowManager::~WindowManager()
 
     qDeleteAll(m_paneContents);
     m_paneContents.clear();
+}
+
+void WindowManager::updatePresetActions()
+{
+    // Use the preset ID in the collection name so saved shortcuts survive a rename.
+    // Reuse the action because Kirigami tracks unsaved edits by ActionData pointer.
+    QQmlComponent component{m_engine.get(), QStringLiteral("org.kde.kwi"), QStringLiteral("ActionDefinitions.PresetAction")};
+    const auto entries = m_presets->entries();
+    QHash<QString, QObject *> actions;
+    bool changed{false};
+
+    for (const auto &entry : entries) {
+        const auto preset = entry.toMap();
+        const auto id = preset.value(QStringLiteral("id")).toString();
+        const auto label = preset.value(QStringLiteral("label")).toString();
+        auto *action = m_presetActions.take(id);
+
+        if (!action) {
+            action = component.createWithInitialProperties({{QStringLiteral("presetId"), id}, {QStringLiteral("label"), label}});
+
+            if (!action) {
+                qFatal("Could not initialize preset action: %s", qPrintable(component.errorString()));
+            }
+
+            action->setParent(m_engine.get());
+            changed = true;
+        } else if (action->property("label").toString() != label) {
+            action->setProperty("label", label);
+            changed = true;
+        }
+
+        actions.insert(id, action);
+    }
+
+    const bool removed{!m_presetActions.isEmpty()};
+    qDeleteAll(m_presetActions);
+    m_presetActions = std::move(actions);
+
+    if (changed || removed) {
+        Q_EMIT presetActionsChanged();
+    }
 }
 
 int WindowManager::count() const

@@ -60,12 +60,27 @@ Kirigami.ApplicationWindow {
     readonly property TerminalTab currentTab: root.sessionModel.currentTab
     readonly property TerminalSession currentSession: currentTab ? currentTab.currentSession : null
 
-    function launchPreset(name: string): void {
-        if (root.sessionModel.newTabWithPreset(name)) {
-            root.focusTerminal();
+    Instantiator {
+        id: presetActions
 
-        } else {
-            root.showPassiveNotification(KI18n.i18nc("@info", "The terminal preset is no longer available."));
+        readonly property list<Kirigami.Action> actions: Array.from({length: count}, (_, index) => objectAt(index))
+
+        model: root.terminalPresets.entries
+
+        delegate: Kirigami.Action {
+            required property var modelData
+
+            objectName: "launchPreset_" + modelData.name
+            AC.ActionCollection.collection: "org.kde.kwi.presets." + modelData.id
+            AC.ActionCollection.action: "new_tab_with_preset"
+            enabled: root.terminalActionsEnabled
+
+            onTriggered: {
+                if (root.sessionModel.newTabWithPreset(modelData.name))
+                    root.focusTerminal();
+                else
+                    root.showPassiveNotification(KI18n.i18nc("@info", "The terminal preset is no longer available."));
+            }
         }
     }
 
@@ -75,17 +90,13 @@ Kirigami.ApplicationWindow {
         title: KI18n.i18nc("@title:menu", "New Tab with Preset")
 
         Instantiator {
-            model: root.terminalPresets.entries
+            model: presetActions.actions
 
             delegate: Controls.MenuItem {
-                required property var modelData
+                required property Kirigami.Action modelData
 
-                objectName: "launchPreset_" + modelData.name
-                text: modelData.label
-                icon.name: "utilities-terminal"
-                enabled: root.terminalActionsEnabled
-
-                onTriggered: root.launchPreset(modelData.name)
+                objectName: modelData.objectName
+                action: modelData
             }
 
             onObjectAdded: (index, object) => presetMenu.insertItem(index, object)
@@ -809,16 +820,12 @@ Kirigami.ApplicationWindow {
                     title: KI18n.i18nc("@title:menu", "New Tab with Preset")
 
                     Instantiator {
-                        model: root.terminalPresets.entries
+                        model: presetActions.actions
 
-                        delegate: Platform.MenuItem {
-                            required property var modelData
+                        delegate: NativeMenuItem {
+                            required property Kirigami.Action modelData
 
-                            text: modelData.label
-                            icon.name: "utilities-terminal"
-                            enabled: root.terminalActionsEnabled
-
-                            onTriggered: root.launchPreset(modelData.name)
+                            action: modelData
                         }
 
                         onObjectAdded: (index, object) => nativePresetsMenu.insertItem(index, object)
@@ -967,6 +974,7 @@ Kirigami.ApplicationWindow {
                 text: KI18n.i18nc("@title", "Keyboard")
                 icon.name: "input-keyboard"
                 page: () => Qt.createComponent("org.kde.kwi", "KeyboardSettings")
+                initialProperties: () => ({ windowManager: root.windowManager })
             }
         ]
     }

@@ -43,6 +43,18 @@ AC.ActionCollectionManager {
         AC.ActionData { name: "tab_9"; text: KI18n.i18nc("@action", "Switch to Tab %1", 9); icon.name: "tab"; defaultShortcut: "Alt+9" }
     }
 
+    component PresetAction: AC.ActionCollection {
+        id: preset
+
+        required property string presetId
+        required property string label
+
+        name: "org.kde.kwi.presets." + presetId
+        text: KI18n.i18nc("@title:group", "Presets")
+
+        AC.ActionData { name: "new_tab_with_preset"; text: preset.label.replace(/&/g, "&&"); icon.name: "utilities-terminal" }
+    }
+
     AC.ActionCollection {
         name: "org.kde.kwi.panes"
         text: KI18n.i18nc("@title:group", "Panes")

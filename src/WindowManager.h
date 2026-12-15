@@ -77,6 +77,7 @@ public:
 
 Q_SIGNALS:
     void dragChanged();
+    void presetActionsChanged();
 
 private:
     class WindowContext;
@@ -91,6 +92,7 @@ private:
     void clearDrag();
     void disposeWindow(WindowContext *context);
     void updateProgress();
+    void updatePresetActions();
     void requestQuit(WindowContext *context, bool force);
     void cancelQuit(const TabModel *source);
     [[nodiscard]] QList<QPointer<TerminalSession>> sessionSnapshot() const;
@@ -99,6 +101,7 @@ private:
     TerminalPresets *m_presets;
     TerminalPaletteModel *m_palettes;
     std::unique_ptr<QQmlApplicationEngine> m_engine;
+    QHash<QString, QObject *> m_presetActions{};
     QHash<PaneNode *, QQuickItem *> m_paneContents{};
     QList<WindowContext *> m_windows{};
     QPointer<QQuickWindow> m_activeWindow{};

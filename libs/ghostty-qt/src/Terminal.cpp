@@ -65,6 +65,7 @@ public:
 };
 
 constexpr size_t ImageLimit = 64 * 1024 * 1024;
+constexpr uint32_t WordSeparators[]{0, ' ', '\t', '!', '"', '$', '\'', '(', ')', '*', ',', ';', '<', '>', '[', '\\', ']', '^', '`', '{', '|', '}', U'\u2502'};
 
 QString string(GhosttyString value)
 {
@@ -177,6 +178,37 @@ constexpr GhosttyCursorStyle cursorStyle(CursorStyle value)
     }
 
     return GHOSTTY_CURSOR_STYLE_BLOCK;
+}
+
+QByteArray hyperlinkUri(const GhosttyGridRef &ref)
+{
+    size_t size{0};
+
+    if (!ref.node || ghostty_grid_ref_hyperlink_uri(&ref, nullptr, 0, &size) != GHOSTTY_OUT_OF_SPACE)
+        return {};
+
+    QByteArray text(qsizetype(size), Qt::Uninitialized);
+
+    if (ghostty_grid_ref_hyperlink_uri(&ref, reinterpret_cast<uint8_t *>(text.data()), size, &size) != GHOSTTY_SUCCESS)
+        return {};
+
+    return text;
+}
+
+bool sameCell(const GhosttyGridRef &a, const GhosttyGridRef &b)
+{
+    return a.node == b.node && a.x == b.x && a.y == b.y;
+}
+
+uint32_t codepoint(const GhosttyGridRef &ref)
+{
+    GhosttyCell cell{};
+    uint32_t value{0};
+
+    if (ghostty_grid_ref_cell(&ref, &cell) == GHOSTTY_SUCCESS)
+        ghostty_cell_get(cell, GHOSTTY_CELL_DATA_CODEPOINT, &value);
+
+    return value;
 }
 
 GhosttyPoint point(QPoint p, GhosttyPointTag tag = GHOSTTY_POINT_TAG_VIEWPORT)
@@ -326,7 +358,117 @@ public:
 
     void resetGesture()
     {
+        wordAnchor.reset();
         ghostty_selection_gesture_reset(gesture, terminal);
+    }
+
+    GhosttySelectionGestureBehavior gestureBehavior() const
+    {
+        GhosttySelectionGestureBehavior behavior{GHOSTTY_SELECTION_GESTURE_BEHAVIOR_CELL};
+        ghostty_selection_gesture_get(gesture, terminal, GHOSTTY_SELECTION_GESTURE_DATA_BEHAVIOR, &behavior);
+
+        return behavior;
+    }
+
+    GhosttyGridRef linkEndpoint(QPoint cell, GhosttySelectionAdjust direction, const GhosttyGridRef &fallback) const
+    {
+        auto edge = ref(cell);
+
+        if (cell != (direction == GHOSTTY_SELECTION_ADJUST_LEFT ? QPoint(0, 0) : QPoint(columns - 1, rows - 1)))
+            return edge;
+
+        const auto uri = hyperlinkUri(edge);
+
+        if (uri.isEmpty())
+            return ghostty_terminal_point_from_grid_ref(terminal, &fallback, GHOSTTY_POINT_TAG_VIEWPORT, nullptr) == GHOSTTY_NO_VALUE ? fallback : edge;
+
+        GhosttySelection scan{edge, edge, false};
+
+        while (ghostty_terminal_selection_adjust(terminal, &scan, direction) == GHOSTTY_SUCCESS && !sameCell(edge, scan.end) && hyperlinkUri(scan.end) == uri)
+            edge = scan.end;
+
+        return edge;
+    }
+
+    void adjustWordBounds(const SelectionEvent &input, GhosttySelection &selection) const
+    {
+        if (input.word.contains(input.cell)) {
+            selection.start = linkEndpoint(input.word.begin()->topLeft(), GHOSTTY_SELECTION_ADJUST_LEFT, selection.start);
+            selection.end = linkEndpoint(input.word.rbegin()->bottomRight(), GHOSTTY_SELECTION_ADJUST_RIGHT, selection.end);
+            return;
+        }
+
+        const auto hit = ref(input.cell);
+        const auto ch = codepoint(hit);
+
+        if (ch && std::ranges::contains(WordSeparators, ch)) {
+            const GhosttyTerminalSelectWordOptions options{sizeof(options), hit, &ch, 1};
+            GhosttySelection run{};
+
+            if (ghostty_terminal_select_word(terminal, &options, &run) == GHOSTTY_SUCCESS)
+                selection = run;
+
+            return;
+        }
+
+        const auto last = codepoint(selection.end);
+
+        if ((last != ':' && last != '@') || sameCell(hit, selection.end))
+            return;
+
+        auto shorter = selection;
+
+        if (ghostty_terminal_selection_adjust(terminal, &shorter, GHOSTTY_SELECTION_ADJUST_LEFT) == GHOSTTY_SUCCESS
+            && (last != ':' || codepoint(shorter.end) != ':'))
+            selection = shorter;
+    }
+
+    bool track(const GhosttyGridRef &ref, GhosttyTrackedGridRef *out) const
+    {
+        GhosttyPoint p{GHOSTTY_POINT_TAG_SCREEN, {}};
+
+        return ghostty_terminal_point_from_grid_ref(terminal, &ref, p.tag, &p.value.coordinate) == GHOSTTY_SUCCESS
+            && ghostty_terminal_grid_ref_track(terminal, p, out) == GHOSTTY_SUCCESS;
+    }
+
+    void startWordSelection(const SelectionEvent &input, GhosttySelection &selection)
+    {
+        adjustWordBounds(input, selection);
+        auto &anchor = wordAnchor.emplace();
+
+        if (!track(selection.start, anchor.start.out()) || !track(selection.end, anchor.end.out()))
+            wordAnchor.reset();
+    }
+
+    void extendWordSelection(const SelectionEvent &input, GhosttySelection &selection)
+    {
+        GhosttySelection word{};
+
+        if (ghostty_tracked_grid_ref_snapshot(wordAnchor->start, &word.start) != GHOSTTY_SUCCESS
+            || ghostty_tracked_grid_ref_snapshot(wordAnchor->end, &word.end) != GHOSTTY_SUCCESS) {
+            wordAnchor.reset();
+            return;
+        }
+
+        bool inside{false};
+
+        if (ghostty_terminal_selection_contains(terminal, &word, point(input.cell), &inside) == GHOSTTY_SUCCESS && inside) {
+            selection = word;
+            return;
+        }
+
+        const GhosttySelection range{word.start, ref(input.cell), false};
+        GhosttySelectionOrder order{};
+
+        if (ghostty_terminal_selection_order(terminal, &range, &order) != GHOSTTY_SUCCESS)
+            return;
+
+        adjustWordBounds(input, selection);
+
+        if (order == GHOSTTY_SELECTION_ORDER_REVERSE)
+            selection.end = word.end;
+        else
+            selection.start = word.start;
     }
 
     bool selectionEquals(const GhosttySelection *selection) const
@@ -775,6 +917,11 @@ public:
     Handle<GhosttyMouseEncoder, ghostty_mouse_encoder_free> mouseEncoder;
     Handle<GhosttyMouseEvent, ghostty_mouse_event_free> mouseEvent;
     GhosttySelectionGesture gesture{nullptr};
+    struct WordAnchor {
+        Handle<GhosttyTrackedGridRef, ghostty_tracked_grid_ref_free> start;
+        Handle<GhosttyTrackedGridRef, ghostty_tracked_grid_ref_free> end;
+    };
+    std::optional<WordAnchor> wordAnchor;
     Error error{Error::None};
     QByteArray identity{"libghostty-qt"};
     int columns{80};
@@ -1283,12 +1430,20 @@ bool Terminal::selectionGesture(const SelectionEvent &input)
 
     const GhosttySurfacePosition position{input.position.x(), input.position.y()};
 
+    if (input.type != SelectionEvent::Type::Release) {
+        constexpr GhosttyCodepoints boundaries{WordSeparators, std::size(WordSeparators)};
+
+        if (ghostty_selection_gesture_event_set(event, GHOSTTY_SELECTION_GESTURE_EVENT_OPT_WORD_BOUNDARY_CODEPOINTS, &boundaries) != GHOSTTY_SUCCESS)
+            return false;
+    }
+
     if (input.type != SelectionEvent::Type::Autoscroll) {
         const auto ref = d->ref(input.cell);
         ghostty_selection_gesture_event_set(event, GHOSTTY_SELECTION_GESTURE_EVENT_OPT_REF, ref.node ? &ref : nullptr);
     }
 
     if (input.type == SelectionEvent::Type::Press) {
+        d->wordAnchor.reset();
         const uint64_t time{input.timestamp * 1000000};
         const uint64_t interval{quint64(input.repeatInterval) * 1000000};
         const double distance{double(input.repeatDistance)};
@@ -1297,10 +1452,9 @@ bool Terminal::selectionGesture(const SelectionEvent &input)
         ghostty_selection_gesture_event_set(event, GHOSTTY_SELECTION_GESTURE_EVENT_OPT_REPEAT_DISTANCE, &distance);
         ghostty_selection_gesture_event_set(event, GHOSTTY_SELECTION_GESTURE_EVENT_OPT_POSITION, &position);
 
-        if (input.rectangle) {
-            const GhosttySelectionGestureBehaviors behavior{GHOSTTY_SELECTION_GESTURE_BEHAVIOR_CELL,
-                                                            GHOSTTY_SELECTION_GESTURE_BEHAVIOR_CELL,
-                                                            GHOSTTY_SELECTION_GESTURE_BEHAVIOR_CELL};
+        if (input.rectangle || d->gestureBehavior() == GHOSTTY_SELECTION_GESTURE_BEHAVIOR_LINE) {
+            const auto repeat = input.rectangle ? GHOSTTY_SELECTION_GESTURE_BEHAVIOR_CELL : GHOSTTY_SELECTION_GESTURE_BEHAVIOR_WORD;
+            const GhosttySelectionGestureBehaviors behavior{GHOSTTY_SELECTION_GESTURE_BEHAVIOR_CELL, repeat, repeat};
             ghostty_selection_gesture_event_set(event, GHOSTTY_SELECTION_GESTURE_EVENT_OPT_BEHAVIORS, &behavior);
         }
     } else if (input.type != SelectionEvent::Type::Release) {
@@ -1330,12 +1484,16 @@ bool Terminal::selectionGesture(const SelectionEvent &input)
         return true;
 
     if (result == GHOSTTY_NO_VALUE && input.type == SelectionEvent::Type::Drag) {
-        GhosttySelectionGestureBehavior behavior{GHOSTTY_SELECTION_GESTURE_BEHAVIOR_CELL};
-        ghostty_selection_gesture_get(d->gesture, d->terminal, GHOSTTY_SELECTION_GESTURE_DATA_BEHAVIOR, &behavior);
-
         // A word or line drag without a new range should retain the selection.
-        if (behavior != GHOSTTY_SELECTION_GESTURE_BEHAVIOR_CELL)
+        if (d->gestureBehavior() != GHOSTTY_SELECTION_GESTURE_BEHAVIOR_CELL)
             return true;
+    }
+
+    if (result == GHOSTTY_SUCCESS) {
+        if (input.type == SelectionEvent::Type::Press && d->gestureBehavior() == GHOSTTY_SELECTION_GESTURE_BEHAVIOR_WORD)
+            d->startWordSelection(input, selection);
+        else if (d->wordAnchor)
+            d->extendWordSelection(input, selection);
     }
 
     bool viewportChanged{false};
@@ -1362,6 +1520,13 @@ bool Terminal::canExtendSelectionGesture() const
     GhosttyGridRef anchor{};
 
     return hasSelection() && ghostty_selection_gesture_get(d->gesture, d->terminal, GHOSTTY_SELECTION_GESTURE_DATA_ANCHOR, &anchor) == GHOSTTY_SUCCESS;
+}
+
+bool Terminal::isSelectingWord() const
+{
+    d->assertThread();
+
+    return d->wordAnchor.has_value();
 }
 
 bool Terminal::selectionAutoscroll() const
@@ -1666,8 +1831,7 @@ QString Terminal::commandOutput() const
 
         const auto previous = search.end;
 
-        if (ghostty_terminal_selection_adjust(d->terminal, &search, GHOSTTY_SELECTION_ADJUST_LEFT) != GHOSTTY_SUCCESS
-            || (search.end.node == previous.node && search.end.x == previous.x && search.end.y == previous.y))
+        if (ghostty_terminal_selection_adjust(d->terminal, &search, GHOSTTY_SELECTION_ADJUST_LEFT) != GHOSTTY_SUCCESS || sameCell(search.end, previous))
             return {};
     }
 }
@@ -1675,18 +1839,7 @@ QString Terminal::commandOutput() const
 QString Terminal::linkAt(QPoint cell) const
 {
     d->assertThread();
-    const auto ref = d->ref(cell);
-    size_t size{0};
-
-    if (!ref.node || ghostty_grid_ref_hyperlink_uri(&ref, nullptr, 0, &size) != GHOSTTY_OUT_OF_SPACE)
-        return {};
-
-    QByteArray text(qsizetype(size), Qt::Uninitialized);
-
-    if (ghostty_grid_ref_hyperlink_uri(&ref, reinterpret_cast<uint8_t *>(text.data()), size, &size) != GHOSTTY_SUCCESS)
-        return {};
-
-    return QString::fromUtf8(text);
+    return QString::fromUtf8(hyperlinkUri(d->ref(cell)));
 }
 
 QString Terminal::workingDirectoryUrl() const

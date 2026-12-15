@@ -1688,6 +1688,7 @@ void TerminalView::updateSelection(GhosttyQt::SelectionEvent::Type type, QPointF
         .repeatInterval = qGuiApp->styleHints()->mouseDoubleClickInterval(),
         .repeatDistance = qRound(qGuiApp->styleHints()->mouseDoubleClickDistance() * dpr),
         .rectangle = m_selectionRectangle,
+        .word = type == GhosttyQt::SelectionEvent::Type::Autoscroll ? QRegion{} : m_highlightedLink,
     });
 
     if (m_session->terminal()->selectionAutoscroll()) {
@@ -1874,6 +1875,12 @@ void TerminalView::mouseMoveEvent(QMouseEvent *event)
     }
 
     if (m_selecting) {
+        const auto cell = cellAt(event->position());
+        if (m_session && m_session->terminal() && m_session->terminal()->isSelectingWord() && cell != cellAt(m_selectionPointer)
+            && !m_highlightedLink.contains(cell)) {
+            updateHoveredLink(event->position(), event->modifiers());
+        }
+
         updateSelection(GhosttyQt::SelectionEvent::Type::Drag, event->position());
         event->accept();
 

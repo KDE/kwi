@@ -303,6 +303,60 @@ private Q_SLOTS:
         QCOMPARE(tail.defaultBackground, lead.defaultBackground);
     }
 
+    void repeatedClicks()
+    {
+        Terminal terminal{48, 3};
+        terminal.feed("\x1b]133;A\x07$ \x1b]133;B\x07ip 12:34:56:78:9a:bc 2001:db8::1");
+        const QPoint address{8, 0};
+        QVERIFY(gesture(terminal, SelectionEvent::Type::Press, address));
+
+        for (int click = 2; click <= 6; ++click) {
+            QVERIFY(gesture(terminal, SelectionEvent::Type::Release, address));
+            QVERIFY(gesture(terminal, SelectionEvent::Type::Press, address));
+            QCOMPARE(terminal.selectionText(), click % 2 ? QStringLiteral("ip 12:34:56:78:9a:bc 2001:db8::1") : QStringLiteral("12:34:56:78:9a:bc"));
+        }
+
+        QVERIFY(gesture(terminal, SelectionEvent::Type::Drag, {27, 0}));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("12:34:56:78:9a:bc 2001:db8::1"));
+
+        terminal.feed("\r\nkey: 2001:db8::");
+        QVERIFY(clickSelection(terminal, {1, 1}, 2));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("key"));
+        QVERIFY(gesture(terminal, SelectionEvent::Type::Drag, {1, 1}));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("key"));
+        QVERIFY(clickSelection(terminal, {3, 1}, 2));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("key:"));
+        QVERIFY(clickSelection(terminal, {6, 1}, 2));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("2001:db8::"));
+    }
+
+    void wordDragPunctuation()
+    {
+        Terminal terminal{32, 2};
+        terminal.feed("left !!!$$ user@ right");
+        QVERIFY(clickSelection(terminal, {6, 0}, 2));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("!!!"));
+        QVERIFY(gesture(terminal, SelectionEvent::Type::Drag, {9, 0}));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("!!!$$"));
+        QVERIFY(gesture(terminal, SelectionEvent::Type::Drag, {12, 0}));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("!!!$$ user"));
+        QVERIFY(clickSelection(terminal, {8, 0}, 2));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("$$"));
+        QVERIFY(gesture(terminal, SelectionEvent::Type::Drag, {2, 0}));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("left !!!$$"));
+    }
+
+    void wordDragAcrossBlankLines()
+    {
+        Terminal terminal{16, 3};
+        terminal.feed("first\r\n\r\nlast");
+        QVERIFY(clickSelection(terminal, {1, 0}, 2));
+        QVERIFY(gesture(terminal, SelectionEvent::Type::Drag, {3, 1}));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("first"));
+        QVERIFY(gesture(terminal, SelectionEvent::Type::Drag, {2, 2}));
+        QCOMPARE(terminal.selectionText(), QStringLiteral("first\n\nlast"));
+    }
+
     // Word and line drags retain their anchors through scrolling and reflow, and reset clears the selection.
     void selectionGestures()
     {

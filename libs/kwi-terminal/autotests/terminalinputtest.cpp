@@ -173,6 +173,8 @@ private Q_SLOTS:
     void alternateScrollHonorsMode();
     void readOnlyBlocksWheelInput();
     void linkHoverAndActivation();
+    void linkSelection();
+    void linkSelectionAcrossViewport();
     void dropsQuotedPathsAndTextWithoutExecuting_data();
     void dropsQuotedPathsAndTextWithoutExecuting();
     void confirmsMultilineDropsAndRejectsMoveOnly();
@@ -551,6 +553,67 @@ void TerminalInputTest::linkHoverAndActivation()
     QCoreApplication::sendEvent(&fixture.view, &leave);
     QVERIFY(fixture.view.hoveredLink().isEmpty());
     QVERIFY(!fixture.session.isActive());
+}
+
+void TerminalInputTest::linkSelection()
+{
+    InputFixture fixture;
+    fixture.session.feed(
+        "left \x1b]8;;https://example.org\x07two words\x1b]8;;\x07 right\r\n"
+        "see https://example.org/a_(b).\r\n"
+        "open '/tmp/path with spaces'");
+    QVERIFY(QTest::qWaitForWindowExposed(&fixture.window));
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+
+    const auto at = [&](int x, int y = 0) {
+        return fixture.position(x + 0.5, y + 0.5).toPoint();
+    };
+    QTest::mouseClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, at(11), 8);
+    QTest::mousePress(&fixture.window, Qt::LeftButton, Qt::NoModifier, at(11), 8);
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("two words"));
+    QTest::mouseMove(&fixture.window, at(17));
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("two words right"));
+    QTest::mouseMove(&fixture.window, at(9, 1));
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("two words right\nsee https://example.org/a_(b)"));
+    QTest::mouseMove(&fixture.window, at(1));
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("left two words"));
+    QTest::mouseRelease(&fixture.window, Qt::LeftButton, Qt::NoModifier, at(1));
+    QTest::mouseClick(&fixture.window, Qt::LeftButton, Qt::ShiftModifier, at(9, 1));
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("two words right\nsee https://example.org/a_(b)"));
+
+    QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, at(9, 1));
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("https://example.org/a_(b)"));
+    QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, at(17, 2));
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("/tmp/path with spaces"));
+
+    QTest::mouseClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, at(17), 8);
+    QTest::mousePress(&fixture.window, Qt::LeftButton, Qt::NoModifier, at(17), 8);
+    QTest::mouseMove(&fixture.window, at(11));
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("two words right"));
+    QTest::mouseRelease(&fixture.window, Qt::LeftButton, Qt::NoModifier, at(11));
+}
+
+void TerminalInputTest::linkSelectionAcrossViewport()
+{
+    InputFixture fixture;
+    fixture.view.setSize(fixture.view.sizeForGrid(10, 2));
+    QVERIFY(QTest::qWaitForWindowExposed(&fixture.window));
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+    fixture.session.feed("left \x1b]8;;https://example.org\x07up front middle end\x1b]8;;\x07 right");
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+
+    QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, fixture.position(6.5, 0.5).toPoint());
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("up front middle end"));
+    fixture.view.scrollTo(0);
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+    QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, fixture.position(8.5, 0.5).toPoint());
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("up front middle end"));
+
+    fixture.view.scrollTo(1);
+    fixture.session.feed("\r\nhttps://ab/path/to/file.");
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+    QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, fixture.position(2.5, 0.5).toPoint());
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("https://ab/path/to/file"));
 }
 
 void TerminalInputTest::dropsQuotedPathsAndTextWithoutExecuting_data()

@@ -59,6 +59,7 @@ struct SelectionEvent {
     int repeatInterval{0};
     int repeatDistance{0};
     bool rectangle{false};
+    QRegion word{};
 };
 
 enum class SelectionAdjustment {
@@ -175,6 +176,7 @@ public:
     bool select(QPoint first, QPoint last, bool rectangle = false);
     bool selectionGesture(const SelectionEvent &event);
     [[nodiscard]] bool canExtendSelectionGesture() const;
+    [[nodiscard]] bool isSelectingWord() const;
     [[nodiscard]] bool selectionAutoscroll() const;
     void cancelSelectionGesture();
     [[nodiscard]] std::optional<QPoint> adjustSelection(SelectionAdjustment adjustment, bool extendSelection);

@@ -98,8 +98,8 @@ class KWI_TERMINAL_EXPORT TerminalView : public QQuickItem
     /*!
      * \qmlproperty string TerminalView::colorScheme
      * The terminal color scheme identifier. The default, \c system, follows the
-     * application palette's text and base colors. ANSI colors remain a separate
-     * terminal palette.
+     * application palette's text and base colors. The 16 ANSI colors adapt to
+     * the background.
      *
      * \table
      * \header \li Identifier \li Source

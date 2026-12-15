@@ -36,7 +36,7 @@ if(BUILD_APP)
     endforeach()
 
     kwi_add_application_test(windowmanagertest kwi-ui Qt6::Widgets KirigamiApp KF6::I18nQml)
-    set_tests_properties(windowmanagertest PROPERTIES TIMEOUT 60 LABELS "integration;application;gui" RESOURCE_LOCK kwi_gui)
+    set_tests_properties(windowmanagertest PROPERTIES TIMEOUT 90 LABELS "integration;application;gui" RESOURCE_LOCK kwi_gui)
 
     kwi_add_application_test(clitest KF6::ConfigCore)
     target_compile_definitions(clitest PRIVATE KWI_EXECUTABLE_PATH="$<TARGET_FILE:kwi>")

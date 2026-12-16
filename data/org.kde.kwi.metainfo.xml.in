@@ -159,6 +159,7 @@
           <li xml:lang="tr">Uçbirim metninin ne kadar “kalın/yoğun” olduğunu denetlemek için yapılandırma seçeneği: Kalın, yoğun rentler veya her ikisi (#529169, #529277)</li>
           <li xml:lang="uk">Новий параметр налаштувань керування виглядом «жирного» або «яскравого» тексту у терміналі: жирне накреслення, яскраві кольори або і те, й інше (запити на нові можливості 529169 і 529277)</li>
           <li xml:lang="zh-CN">新增一个配置选项，用于控制终端中“加粗/高亮”文本的显示效果：加粗、高亮颜色，或两者兼有 (功能请求 #529169、#529277)</li>
+          <li xml:lang="zh-TW">新增控制指定為粗體/強烈的終端機文字實際要如何顯示的選項：可選擇粗體、亮色，或是粗體加亮色（功能請求 #529169、#529277）</li>
           <li>A new config option to hide the scrollbar (feature requests #529434)</li>
           <li xml:lang="ar">خيار ضبط جديد لإخفاء شريط التمرير (طلب ميزة #529434)</li>
           <li xml:lang="ca">Una opció nova de configuració per a ocultar la barra de desplaçament (sol·licitud de funcionalitats núm. 529434)</li>
@@ -179,6 +180,7 @@
           <li xml:lang="tr">Sarma çubuğunu gizlemek için yeni bir yapılandırma seçeneği (#529434)</li>
           <li xml:lang="uk">Новий параметр налаштувань для приховування смужки гортання (запит на нову можливість 529434)</li>
           <li xml:lang="zh-CN">新增隐藏滚动条的配置选项 (功能请求 #529434)</li>
+          <li xml:lang="zh-TW">新增隱藏捲軸列的選項（功能請求 #529434）</li>
           <li>Kwi now supports the "faint" color set in Konsole color schemes</li>
           <li xml:lang="ar">يدعم كوي الآن مجموعة الألوان "الباهتة" في مخططات ألوان كونسول</li>
           <li xml:lang="ca">El Kwi ara admet el color «faint» establert als esquemes de colors del Konsole</li>
@@ -199,6 +201,7 @@
           <li xml:lang="tr">Kwi artık, Konsole renk şemalarındaki “soluk” renkleri destekliyor.</li>
           <li xml:lang="uk">У новій версії Kwi передбачено підтримку набору кольорів «faint» (тьмяні кольори) у схемах кольорів Konsole</li>
           <li xml:lang="zh-CN">Kwi 现在支持 Konsole 配色方案中的“淡色”配色集</li>
+          <li xml:lang="zh-TW">Kwi 現在支援 Konsole 配色方案的「淡色」色彩集</li>
           <li>The cursor is now colored to match the cell background color, making for more pleasant user experience e.g. in editors with syntax highlighting (feature request #529170)</li>
           <li xml:lang="ar">أصبح المؤشر الآن ملوّنًا ليطابق لون خلفية الخلية، مما يوفر تجربة مستخدم أكثر متعة، مثلًا في المحررات ذات إبراز الصياغة (طلب ميزة #529170)</li>
           <li xml:lang="ca">El cursor ara s'acoloreix perquè coincideixi amb el color de fons de la cel·la, fent que l'experiència d'usuari sigui més agradable, p. ex. en editors amb ressaltat de sintaxi (sol·licitud de funcionalitats núm. 529170)</li>
@@ -219,6 +222,7 @@
           <li xml:lang="tr">İmleç artık hücre arka plan rengiyle eşleşecek şekilde renklendirildi; bu da daha hoş bir kullanıcı deneyimi sağlıyor; özellikle söz dizimi vurgulamalı düzenleyicilerde (#529170).</li>
           <li xml:lang="uk">У новій версії колір курсору збігається з кольором тла комірки, що робить роботу зручнішою — наприклад, у редакторах із підсвічуванням синтаксису (запит на додавання можливості 529170).</li>
           <li xml:lang="zh-CN">光标现在会采用与单元格背景色相同的颜色，从而带来更愉悦的用户体验，例如在带有语法高亮的编辑器中 (功能请求 #529170)。</li>
+          <li xml:lang="zh-TW">讓游標色彩符合文字格背景色彩，改善例如在提供語法突顯的編輯器裡的使用者體驗（功能請求 #529170）</li>
           <li>Flatpak builds now allow choosing a bitmap font for the terminal (fixes bug #529204)</li>
           <li xml:lang="ar">تسمح بنيات Flatpak الآن باختيار خط نقطي للطرفية (يصلح العلة #529204)</li>
           <li xml:lang="ca">Les construccions Flatpak ara permeten triar una lletra de mapa de bits per al terminal (correcció d'error núm. 529204)</li>
@@ -239,6 +243,7 @@
           <li xml:lang="tr">Flatpak yapıları artık uçbirim için bir biteşlem yazı tipi seçilmesine izin veriyor (#529204).</li>
           <li xml:lang="uk">У збірках Flatpak тепер можна вибрати растровий шрифт для термінала (виправлено ваду 529204)</li>
           <li xml:lang="zh-CN">Flatpak 构建现在允许为终端选择位图字体 (修复了 bug #529204)</li>
+          <li xml:lang="zh-TW">Flatpak 版本現在支援為終端機選擇點陣字型（修正錯誤 #529204）</li>
           <li>Mouse clicks will now also open the on-screen keyboard if it is configured to respond to them (fixes bug #529425)</li>
           <li xml:lang="ar">ستفتح نقرات الفأرة الآن لوحة المفاتيح على الشاشة أيضًا إذا كانت مضبوطة للاستجابة لها (يصلح العلة #529425)</li>
           <li xml:lang="ca">Els clics del ratolí ara també obriran el teclat en pantalla si està configurat per respondre-hi (correcció d'error núm. 529425)</li>
@@ -259,6 +264,7 @@
           <li xml:lang="tr">Fare tıklamaları, artık —bu şekilde yanıt verecek biçimde yapılandırılmışsa— ekran klavyesini de açacaktır (#529425).</li>
           <li xml:lang="uk">У новій версії клацання кнопкою миші також відкриває екранну клавіатуру, якщо її налаштовано реагувати на клацання (виправлено ваду 529425)</li>
           <li xml:lang="zh-CN">如果已配置屏幕键盘响应鼠标点击，现在鼠标点击也会打开屏幕键盘(修复了 bug #529425)。</li>
+          <li xml:lang="zh-TW">修正已設定以滑鼠點擊開啟螢幕鍵盤時仍不會開啟螢幕鍵盤的問題（修正問題 #529425）</li>
           <li>Multi-colored ligatures now render correctly (fixes bug #529239)</li>
           <li xml:lang="ar">تُعرض الروابط متعددة الألوان الآن بشكل صحيح (يصلح العلة #529239)</li>
           <li xml:lang="ca">Les lligadures multicolor ara es renderitzen correctament (correcció d'error núm. 529239)</li>
@@ -279,6 +285,7 @@
           <li xml:lang="tr">Çok renkli bitişik harfler artık doğru şekilde işleniyor (#529239).</li>
           <li xml:lang="uk">У новій версії належним чином  буде показано багатоколірні лігатури (виправлено ваду 529239)</li>
           <li xml:lang="zh-CN">多色连字现在可正确渲染 (修复了 bug #529239)</li>
+          <li xml:lang="zh-TW">修正有多個色彩的連字的算繪（修正問題 #529239）</li>
           <li>More efficient mouse motion reporting makes certain apps perform much better by not flooding them with events (fixes bug #529440)</li>
           <li xml:lang="ar">إبلاغ أكثر كفاءة عن حركة الفأرة يجعل تطبيقات معينة تعمل بشكل أفضل بكثير عبر عدم إغراقها بالأحداث (يصلح العلة #529440)</li>
           <li xml:lang="ca">Un informe de moviment del ratolí més eficient fa que certes aplicacions funcionin molt millor sense inundar-les amb esdeveniments (correcció d'error núm. 529440)</li>

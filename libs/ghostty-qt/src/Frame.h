@@ -11,6 +11,7 @@
 #include <QString>
 #include <QVector>
 #include <array>
+#include <optional>
 
 namespace GhosttyQt
 {
@@ -80,6 +81,7 @@ struct Frame {
 
     int columns{0};
     QSize cellPixels{1, 1};
+    std::optional<QPoint> selectionEnd;
     QPoint cursor{-1, -1};
     bool cursorVisible{false};
     bool cursorBlinking{false};

@@ -176,6 +176,7 @@ public:
     bool select(QPoint first, QPoint last, bool rectangle = false);
     bool selectionGesture(const SelectionEvent &event);
     [[nodiscard]] bool canExtendSelectionGesture() const;
+    [[nodiscard]] bool isSelectionClick() const;
     [[nodiscard]] bool isSelectingWord() const;
     [[nodiscard]] bool selectionAutoscroll() const;
     void cancelSelectionGesture();

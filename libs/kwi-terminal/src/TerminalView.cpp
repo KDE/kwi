@@ -237,6 +237,7 @@ TerminalView::TerminalView(QQuickItem *parent)
     });
 
     connect(QGuiApplication::styleHints(), &QStyleHints::cursorFlashTimeChanged, this, &TerminalView::resetCursorBlink);
+    m_selectionScrollTimer.setSingleShot(true);
     connect(&m_selectionScrollTimer, &QTimer::timeout, this, &TerminalView::scrollSelection);
     connect(this, &QQuickItem::visibleChanged, this, &TerminalView::resetCursorBlink);
     qGuiApp->installEventFilter(this);
@@ -666,6 +667,7 @@ void TerminalView::updatePolish()
     const QColor previousForeground{m_frame.foreground};
     const QColor previousBackground{m_frame.background};
     const bool cursorWasVisible{m_frame.cursorVisible};
+    const bool atLineEnd{m_keyboardSelectionMode && m_keyboardCursor.x() == m_frame.columns};
     const QRectF previousSelectionCursor{m_keyboardSelectionMode ? selectionCursorRectangle() : QRectF()};
 
     // Change width and height together, even if Qt updates them one by one.
@@ -679,12 +681,19 @@ void TerminalView::updatePolish()
             Q_EMIT colorsChanged();
         }
 
-        if (m_keyboardSelectionMode && !m_session->terminal()->hasSelection()) {
+        if (m_keyboardSelectionMode && !m_frame.selectionEnd) {
             setKeyboardSelectionMode(false);
-        }
+        } else if (m_keyboardSelectionMode) {
+            const QPoint end{glyphStart(*m_frame.selectionEnd)};
 
-        if (m_keyboardSelectionMode && selectionCursorRectangle() != previousSelectionCursor) {
-            Q_EMIT keyboardSelectionChanged();
+            // QAccessibleTextInterface allows the cursor to be one past the last character.
+            if (atLineEnd && end == glyphStart({m_frame.columns - 1, end.y()}))
+                m_keyboardCursor = {m_frame.columns, end.y()};
+            else
+                m_keyboardCursor = end;
+
+            if (selectionCursorRectangle() != previousSelectionCursor)
+                Q_EMIT keyboardSelectionChanged();
         }
 
         m_hasBlinkingText = std::ranges::any_of(std::as_const(m_frame.rows), [](const auto &row) {
@@ -1357,10 +1366,13 @@ QPoint TerminalView::glyphStart(QPoint cell) const
 
 QRectF TerminalView::selectionCursorRectangle() const
 {
+    if (!m_keyboardSelectionMode || m_keyboardCursor.y() < 0 || m_keyboardCursor.y() >= m_frame.rows.size())
+        return {};
+
     const QPoint cell{qMin(m_keyboardCursor.x(), m_frame.columns - 1), m_keyboardCursor.y()};
     int width{1};
 
-    if (cell.y() >= 0 && cell.y() < m_frame.rows.size() && cell.x() >= 0 && cell.x() < m_frame.rows[cell.y()].size()) {
+    if (cell.x() >= 0 && cell.x() < m_frame.rows[cell.y()].size()) {
         width = qMax(1, int(m_frame.rows[cell.y()][cell.x()].width));
     }
 
@@ -1674,15 +1686,15 @@ QPointF TerminalView::terminalPosition(QPointF position) const
     return {(position.x() - Padding) * m_frame.cellPixels.width() / m_cellWidth, (position.y() - Padding) * m_frame.cellPixels.height() / m_cellHeight};
 }
 
-void TerminalView::updateSelection(GhosttyQt::SelectionEvent::Type type, QPointF position, quint64 timestamp)
+bool TerminalView::updateSelection(GhosttyQt::SelectionEvent::Type type, QPointF position, quint64 timestamp)
 {
     if (!m_session || !m_session->terminal()) {
-        return;
+        return false;
     }
 
     m_selectionPointer = position;
     const qreal dpr{window() ? window()->effectiveDevicePixelRatio() : 1};
-    m_session->terminal()->selectionGesture({
+    const bool handled = m_session->terminal()->selectionGesture({
         .type = type,
         .cell = cellAt(position),
         .position = terminalPosition(position),
@@ -1698,13 +1710,13 @@ void TerminalView::updateSelection(GhosttyQt::SelectionEvent::Type type, QPointF
         const qreal distance{qMax(Padding - position.y(), position.y() - bottom)};
         const int acceleration{qBound(1, int(distance / m_cellHeight) + 1, 10)};
         // Ghostty scrolls one row per tick, so vary the tick rate to accelerate selection scrolling.
-        m_selectionScrollTimer.setInterval(30 / acceleration);
-
         if (!m_selectionScrollTimer.isActive())
-            m_selectionScrollTimer.start();
+            m_selectionScrollTimer.start(std::chrono::milliseconds{30 / acceleration});
     } else {
         m_selectionScrollTimer.stop();
     }
+
+    return handled;
 }
 
 void TerminalView::scrollSelection()
@@ -1923,11 +1935,11 @@ void TerminalView::mouseReleaseEvent(QMouseEvent *event)
     }
 
     if (m_selecting && m_session) {
-        updateSelection(GhosttyQt::SelectionEvent::Type::Release, event->position());
+        const bool released = updateSelection(GhosttyQt::SelectionEvent::Type::Release, event->position());
         m_selecting = false;
 
-        if (event->button() == Qt::LeftButton && !m_requireCtrlForLinks && !m_hoveredLink.isEmpty() && !hasSelection()
-            && linkActivationAllowed(event->modifiers()) && m_hoveredLink == linkAtPosition(event->position())) {
+        if (released && event->button() == Qt::LeftButton && !m_requireCtrlForLinks && !m_hoveredLink.isEmpty() && !hasSelection()
+            && m_session->terminal()->isSelectionClick() && linkActivationAllowed(event->modifiers()) && m_hoveredLink == linkAtPosition(event->position())) {
             openLink();
         }
 

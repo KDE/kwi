@@ -383,6 +383,17 @@ public:
         return behavior;
     }
 
+    QPoint viewportCell(GhosttyGridRef cell) const
+    {
+        GhosttyPointCoordinate pos{};
+
+        if (ghostty_terminal_point_from_grid_ref(terminal, &cell, GHOSTTY_POINT_TAG_VIEWPORT, &pos) != GHOSTTY_SUCCESS || pos.x >= columns
+            || pos.y >= quint32(rows))
+            return {-1, -1};
+
+        return {pos.x, int(pos.y)};
+    }
+
     GhosttyGridRef linkEndpoint(QPoint cell, GhosttySelectionAdjust direction, GhosttyGridRef fallback) const
     {
         const bool backwards = direction == GHOSTTY_SELECTION_ADJUST_LEFT;
@@ -677,6 +688,13 @@ public:
         frame.selectionForeground = selectionForeground;
         frame.selectionBackground = selectionBackground;
         frame.cursor = cursor.viewport_has_value ? QPoint(cursor.viewport_x, cursor.viewport_y) : QPoint(-1, -1);
+        GhosttySelection selection{};
+
+        if (ghostty_terminal_get(terminal, GHOSTTY_TERMINAL_DATA_SELECTION, &selection) == GHOSTTY_SUCCESS)
+            frame.selectionEnd = viewportCell(selection.end);
+        else
+            frame.selectionEnd.reset();
+
         frame.cursorVisible = cursor.visible;
         frame.cursorBlinking = cursor.blinking;
         frame.cursorWideTail = cursor.wide_tail;
@@ -1554,6 +1572,14 @@ bool Terminal::canExtendSelectionGesture() const
     GhosttyGridRef anchor{};
 
     return hasSelection() && ghostty_selection_gesture_get(d->gesture, d->terminal, GHOSTTY_SELECTION_GESTURE_DATA_ANCHOR, &anchor) == GHOSTTY_SUCCESS;
+}
+
+bool Terminal::isSelectionClick() const
+{
+    d->assertThread();
+    bool dragged{false};
+
+    return ghostty_selection_gesture_get(d->gesture, d->terminal, GHOSTTY_SELECTION_GESTURE_DATA_DRAGGED, &dragged) == GHOSTTY_SUCCESS && !dragged;
 }
 
 bool Terminal::isSelectingWord() const

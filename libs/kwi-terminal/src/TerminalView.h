@@ -288,8 +288,8 @@ class KWI_TERMINAL_EXPORT TerminalView : public QQuickItem
     /*!
      * \qmlproperty rect TerminalView::selectionCursorRectangle
      * \readonly
-     * The keyboard selection cursor's rectangle in view coordinates. Use it only
-     * while keyboardSelectionMode is true. \l Terminal uses this to draw the cursor.
+     * The keyboard selection cursor's rectangle in view coordinates.
+     * The rectangle is empty when the cursor is outside the viewport.
      */
     Q_PROPERTY(QRectF selectionCursorRectangle READ selectionCursorRectangle NOTIFY keyboardSelectionChanged)
 
@@ -576,7 +576,7 @@ private:
     bool reportMouse(QMouseEvent *event, bool release, bool motion);
     bool shouldReportMouse(Qt::KeyboardModifiers modifiers) const;
     void sendMouse(GhosttyQt::MouseEvent event);
-    void updateSelection(GhosttyQt::SelectionEvent::Type type, QPointF position, quint64 timestamp = 0);
+    bool updateSelection(GhosttyQt::SelectionEvent::Type type, QPointF position, quint64 timestamp = 0);
     void updateHoveredLink(std::optional<QPointF> position, Qt::KeyboardModifiers modifiers);
     [[nodiscard]] bool linkActivationAllowed(Qt::KeyboardModifiers modifiers) const;
     void openLink();

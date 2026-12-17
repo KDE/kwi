@@ -303,6 +303,7 @@ private Q_SLOTS:
         QCOMPARE(tail.defaultBackground, lead.defaultBackground);
     }
 
+    // Repeated clicks alternate between selecting a word and a line.
     void repeatedClicks()
     {
         Terminal terminal{48, 3};
@@ -330,6 +331,7 @@ private Q_SLOTS:
         QCOMPARE(terminal.selectionText(), QStringLiteral("2001:db8::"));
     }
 
+    // Dragging a word selection treats runs of identical punctuation as words.
     void wordDragPunctuation()
     {
         Terminal terminal{32, 2};
@@ -346,6 +348,7 @@ private Q_SLOTS:
         QCOMPARE(terminal.selectionText(), QStringLiteral("left !!!$$"));
     }
 
+    // Dragging across a blank line keeps the selection anchored to the first word.
     void wordDragAcrossBlankLines()
     {
         Terminal terminal{16, 3};

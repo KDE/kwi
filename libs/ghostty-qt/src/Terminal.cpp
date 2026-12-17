@@ -180,7 +180,15 @@ constexpr GhosttyCursorStyle cursorStyle(CursorStyle value)
     return GHOSTTY_CURSOR_STYLE_BLOCK;
 }
 
-QByteArray hyperlinkUri(const GhosttyGridRef &ref)
+bool readHyperlinkUri(GhosttyGridRef ref, QByteArray &uri)
+{
+    const auto size = size_t(uri.size());
+    size_t written{0};
+
+    return ghostty_grid_ref_hyperlink_uri(&ref, reinterpret_cast<uint8_t *>(uri.data()), size, &written) == GHOSTTY_SUCCESS && written == size;
+}
+
+QByteArray hyperlinkUri(GhosttyGridRef ref)
 {
     size_t size{0};
 
@@ -189,18 +197,23 @@ QByteArray hyperlinkUri(const GhosttyGridRef &ref)
 
     QByteArray text(qsizetype(size), Qt::Uninitialized);
 
-    if (ghostty_grid_ref_hyperlink_uri(&ref, reinterpret_cast<uint8_t *>(text.data()), size, &size) != GHOSTTY_SUCCESS)
+    if (!readHyperlinkUri(ref, text))
         return {};
 
     return text;
 }
 
-bool sameCell(const GhosttyGridRef &a, const GhosttyGridRef &b)
+bool sameRow(GhosttyGridRef a, GhosttyGridRef b)
 {
-    return a.node == b.node && a.x == b.x && a.y == b.y;
+    return a.node == b.node && a.y == b.y;
 }
 
-uint32_t codepoint(const GhosttyGridRef &ref)
+bool sameCell(GhosttyGridRef a, GhosttyGridRef b)
+{
+    return sameRow(a, b) && a.x == b.x;
+}
+
+uint32_t codepoint(GhosttyGridRef ref)
 {
     GhosttyCell cell{};
     uint32_t value{0};
@@ -370,11 +383,12 @@ public:
         return behavior;
     }
 
-    GhosttyGridRef linkEndpoint(QPoint cell, GhosttySelectionAdjust direction, const GhosttyGridRef &fallback) const
+    GhosttyGridRef linkEndpoint(QPoint cell, GhosttySelectionAdjust direction, GhosttyGridRef fallback) const
     {
+        const bool backwards = direction == GHOSTTY_SELECTION_ADJUST_LEFT;
         auto edge = ref(cell);
 
-        if (cell != (direction == GHOSTTY_SELECTION_ADJUST_LEFT ? QPoint(0, 0) : QPoint(columns - 1, rows - 1)))
+        if (cell != (backwards ? QPoint(0, 0) : QPoint(columns - 1, rows - 1)))
             return edge;
 
         const auto uri = hyperlinkUri(edge);
@@ -382,10 +396,30 @@ public:
         if (uri.isEmpty())
             return ghostty_terminal_point_from_grid_ref(terminal, &fallback, GHOSTTY_POINT_TAG_VIEWPORT, nullptr) == GHOSTTY_NO_VALUE ? fallback : edge;
 
-        GhosttySelection scan{edge, edge, false};
+        constexpr uint32_t emptyCell{0};
+        const GhosttyTerminalSelectLineOptions options{sizeof(options), edge, &emptyCell, 1, false};
+        GhosttySelection line{};
 
-        while (ghostty_terminal_selection_adjust(terminal, &scan, direction) == GHOSTTY_SUCCESS && !sameCell(edge, scan.end) && hyperlinkUri(scan.end) == uri)
+        if (ghostty_terminal_select_line(terminal, &options, &line) != GHOSTTY_SUCCESS)
+            return edge;
+
+        const auto &limit = backwards ? line.start : line.end;
+
+        if (sameRow(edge, limit))
+            return edge;
+
+        GhosttySelection scan{edge, edge, false};
+        QByteArray candidate(uri.size(), Qt::Uninitialized);
+
+        while (ghostty_terminal_selection_adjust(terminal, &scan, direction) == GHOSTTY_SUCCESS && !sameCell(edge, scan.end)) {
+            if (!readHyperlinkUri(scan.end, candidate) || candidate != uri)
+                break;
+
             edge = scan.end;
+
+            if (sameCell(edge, limit))
+                break;
+        }
 
         return edge;
     }
@@ -423,11 +457,11 @@ public:
             selection = shorter;
     }
 
-    bool track(const GhosttyGridRef &ref, GhosttyTrackedGridRef *out) const
+    bool track(GhosttyGridRef cell, GhosttyTrackedGridRef *out) const
     {
         GhosttyPoint p{GHOSTTY_POINT_TAG_SCREEN, {}};
 
-        return ghostty_terminal_point_from_grid_ref(terminal, &ref, p.tag, &p.value.coordinate) == GHOSTTY_SUCCESS
+        return ghostty_terminal_point_from_grid_ref(terminal, &cell, p.tag, &p.value.coordinate) == GHOSTTY_SUCCESS
             && ghostty_terminal_grid_ref_track(terminal, p, out) == GHOSTTY_SUCCESS;
     }
 

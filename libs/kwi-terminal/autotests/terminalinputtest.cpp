@@ -175,6 +175,7 @@ private Q_SLOTS:
     void linkHoverAndActivation();
     void linkSelection();
     void linkSelectionAcrossViewport();
+    void separateLinks();
     void dropsQuotedPathsAndTextWithoutExecuting_data();
     void dropsQuotedPathsAndTextWithoutExecuting();
     void confirmsMultilineDropsAndRejectsMoveOnly();
@@ -555,6 +556,7 @@ void TerminalInputTest::linkHoverAndActivation()
     QVERIFY(!fixture.session.isActive());
 }
 
+// Word selection treats a link as a single word.
 void TerminalInputTest::linkSelection()
 {
     InputFixture fixture;
@@ -593,6 +595,7 @@ void TerminalInputTest::linkSelection()
     QTest::mouseRelease(&fixture.window, Qt::LeftButton, Qt::NoModifier, at(11));
 }
 
+// Double-clicking a wrapped link also selects the part outside the viewport.
 void TerminalInputTest::linkSelectionAcrossViewport()
 {
     InputFixture fixture;
@@ -614,6 +617,32 @@ void TerminalInputTest::linkSelectionAcrossViewport()
     QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
     QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, fixture.position(2.5, 0.5).toPoint());
     QCOMPARE(fixture.view.selectedText(), QStringLiteral("https://ab/path/to/file"));
+}
+
+// Links to the same URL on separate lines can be selected independently.
+void TerminalInputTest::separateLinks()
+{
+    InputFixture fixture;
+    fixture.view.setSize(fixture.view.sizeForGrid(10, 2));
+    QVERIFY(QTest::qWaitForWindowExposed(&fixture.window));
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+    fixture.session.feed(
+        "head\r\n    \x1b]8;id=a;https://example.org\x07日本語\x1b]8;;\x07\r\n"
+        "\x1b]8;id=b;https://example.org\x07Italiano\x1b]8;;\x07\r\ntail");
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+
+    QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, fixture.position(2.5, 0.5).toPoint());
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("Italiano"));
+
+    fixture.view.scrollTo(0);
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+    QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, fixture.position(7.5, 1.5).toPoint());
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("日本語"));
+
+    fixture.view.scrollLines(1);
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+    QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, fixture.position(2.5, 1.5).toPoint());
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("Italiano"));
 }
 
 void TerminalInputTest::dropsQuotedPathsAndTextWithoutExecuting_data()

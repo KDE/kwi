@@ -920,6 +920,22 @@ QUrl TerminalView::linkAtPosition(QPointF position, QRegion *cells) const
     }
 
     const QPoint cell{glyphStart(cellAt(position))};
+
+    if (cell.y() >= m_frame.rows.size()) {
+        return {};
+    }
+
+    int firstRow{cell.y()};
+    int lastRow{cell.y()};
+
+    while (firstRow > 0 && m_frame.rowWrapped.value(firstRow - 1)) {
+        --firstRow;
+    }
+
+    while (lastRow + 1 < m_frame.rows.size() && m_frame.rowWrapped.value(lastRow)) {
+        ++lastRow;
+    }
+
     const QString uri{m_session->terminal()->linkAt(cell)};
 
     if (!uri.isEmpty()) {
@@ -937,11 +953,11 @@ QUrl TerminalView::linkAtPosition(QPointF position, QRegion *cells) const
                 return m_session->terminal()->linkAt(glyphStart({index % columns, index / columns}));
             };
 
-            while (first > 0 && uriAt(first - 1) == uri) {
+            while (first > firstRow * columns && uriAt(first - 1) == uri) {
                 --first;
             }
 
-            while (last + 1 < columns * m_frame.rows.size() && uriAt(last + 1) == uri) {
+            while (last + 1 < (lastRow + 1) * columns && uriAt(last + 1) == uri) {
                 ++last;
             }
 
@@ -955,22 +971,8 @@ QUrl TerminalView::linkAtPosition(QPointF position, QRegion *cells) const
         return link;
     }
 
-    if (cell.y() >= m_frame.rows.size()) {
-        return {};
-    }
-
     QString line;
     qsizetype offset{0};
-    int firstRow{cell.y()};
-    int lastRow{cell.y()};
-
-    while (firstRow > 0 && m_frame.rowWrapped.value(firstRow - 1)) {
-        --firstRow;
-    }
-
-    while (lastRow + 1 < m_frame.rows.size() && m_frame.rowWrapped.value(lastRow)) {
-        ++lastRow;
-    }
 
     for (int y{firstRow}; y <= lastRow; ++y) {
         const auto &row = m_frame.rows[y];

@@ -105,8 +105,12 @@ QString trimLinkPunctuation(QString text)
     return text;
 }
 
-QVector<TextLink> textLinks(const QString &line, const QString &directory, bool continuesBelowViewport, std::optional<qsizetype> position = std::nullopt)
+QVector<TextLink> textLinks(const QString &line, const QString &directory, bool clippedStart, bool clippedEnd, std::optional<qsizetype> position = std::nullopt)
 {
+    // A clipped quoted path can look like several complete paths.
+    if ((clippedStart || clippedEnd) && (line.count(QLatin1Char('"')) % 2 || line.count(QLatin1Char('\'')) % 2))
+        return {};
+
     QVector<TextLink> result;
     static const QRegularExpression urls(
         QStringLiteral(
@@ -117,7 +121,7 @@ QVector<TextLink> textLinks(const QString &line, const QString &directory, bool 
     while (matches.hasNext()) {
         const auto match = matches.next();
 
-        if (continuesBelowViewport && match.capturedEnd() == line.size()) {
+        if ((clippedStart && match.capturedStart() == 0) || (clippedEnd && match.capturedEnd() == line.size())) {
             continue;
         }
 
@@ -151,7 +155,7 @@ QVector<TextLink> textLinks(const QString &line, const QString &directory, bool 
             continue;
         }
 
-        if (continuesBelowViewport && match.capturedEnd(capture) == line.size()) {
+        if (capture == 3 && ((clippedStart && start == 0) || (clippedEnd && match.capturedEnd() == line.size()))) {
             continue;
         }
 
@@ -928,51 +932,46 @@ QUrl TerminalView::linkAtPosition(QPointF position, QRegion *cells) const
         return {};
     }
 
-    return linkAtCell(m_frame, cellAt(position), cells);
+    return linkAtCell(m_frame, cellAt(position), cells, LinkPurpose::Activation);
 }
 
-QUrl TerminalView::linkAtCell(const GhosttyQt::Frame &frame, QPoint cell, QRegion *cells) const
+QUrl TerminalView::linkAtCell(const GhosttyQt::Frame &frame, QPoint cell, QRegion *cells, LinkPurpose purpose) const
 {
     if (cell.y() >= frame.rows.size() || cell.x() >= frame.columns)
         return {};
 
     cell = frame.glyphStart(cell);
-    int firstRow{cell.y()};
-    int lastRow{cell.y()};
-
-    while (firstRow > 0 && frame.rowWrapped.value(firstRow - 1)) {
-        --firstRow;
-    }
-
-    while (lastRow + 1 < frame.rows.size() && frame.rowWrapped.value(lastRow)) {
-        ++lastRow;
-    }
-
+    const int columns{frame.columns};
+    const int index{cell.y() * columns + cell.x()};
+    const auto entryAt = [&frame, columns](int i) -> const GhosttyQt::Cell & {
+        return frame.rows[i / columns][i % columns];
+    };
     const QString uri{m_session->terminal()->linkAt(cell)};
+    const auto continues = [&](int i) {
+        return i % columns != 0 || frame.rowWrapped.at(i / columns - 1);
+    };
+    const auto sameSpan = [&](int i) {
+        if (uri.isEmpty())
+            return entryAt(i).prompt == entryAt(index).prompt;
+
+        return m_session->terminal()->linkAt(frame.glyphStart({i % columns, i / columns})) == uri;
+    };
+    int first{index};
+    int last{index};
+
+    while (first > 0 && continues(first) && sameSpan(first - 1))
+        --first;
+
+    while (last + 1 < frame.rows.size() * columns && continues(last + 1) && sameSpan(last + 1))
+        ++last;
 
     if (!uri.isEmpty()) {
         const QUrl link{uri, QUrl::StrictMode};
 
-        if (!link.isValid() || link.scheme().isEmpty()) {
+        if (!link.isValid() || link.scheme().isEmpty())
             return {};
-        }
 
         if (cells) {
-            const int columns{frame.columns};
-            int first{cell.y() * columns + cell.x()};
-            int last{first};
-            const auto uriAt = [&](int index) {
-                return m_session->terminal()->linkAt(frame.glyphStart({index % columns, index / columns}));
-            };
-
-            while (first > firstRow * columns && uriAt(first - 1) == uri) {
-                --first;
-            }
-
-            while (last + 1 < (lastRow + 1) * columns && uriAt(last + 1) == uri) {
-                ++last;
-            }
-
             for (int row{first / columns}; row <= last / columns; ++row) {
                 const int left{row == first / columns ? first % columns : 0};
                 const int right{row == last / columns ? last % columns : columns - 1};
@@ -986,50 +985,43 @@ QUrl TerminalView::linkAtCell(const GhosttyQt::Frame &frame, QPoint cell, QRegio
     QString line;
     qsizetype offset{0};
 
-    for (int y{firstRow}; y <= lastRow; ++y) {
-        const auto &row = frame.rows[y];
+    for (int i{first}; i <= last; ++i) {
+        const auto &entry = entryAt(i);
 
-        for (qsizetype column{0}; column < row.size(); ++column) {
-            if (y == cell.y() && column == cell.x()) {
-                offset = line.size();
-            }
+        if (i == index) {
+            offset = line.size();
+        }
 
-            if (row[column].width != 0) {
-                line += row[column].text.isEmpty() ? QStringLiteral(" ") : row[column].text;
-            }
+        if (entry.width != 0) {
+            line += entry.text.isEmpty() ? QStringLiteral(" ") : entry.text;
         }
     }
 
-    const auto matches = textLinks(line, m_session->workingDirectory(), frame.rowWrapped.value(lastRow), offset);
+    // Don't open a link if its start is offscreen. We can still select the text.
+    const bool clippedStart{purpose == LinkPurpose::Activation && first == 0 && frame.firstRowContinuation};
+    const bool clippedEnd{last + 1 == frame.rows.size() * columns && frame.rowWrapped.last()};
+    const auto matches = textLinks(line, m_session->workingDirectory(), clippedStart, clippedEnd, offset);
 
-    const auto match = std::ranges::find_if(matches, [offset](const auto &candidate) {
-        return offset >= candidate.start && offset < candidate.start + candidate.length;
-    });
-
-    if (match == matches.end()) {
+    if (matches.isEmpty())
         return {};
-    }
+
+    const auto &match = matches.first();
 
     if (cells) {
         qsizetype start{0};
 
-        for (int y{firstRow}; y <= lastRow; ++y) {
-            const auto &row = frame.rows[y];
+        for (int i{first}; i <= last && start < match.start + match.length; ++i) {
+            const auto &entry = entryAt(i);
+            const qsizetype length{entry.width ? qMax(qsizetype(1), entry.text.size()) : 0};
 
-            for (int x{0}; x < row.size(); ++x) {
-                const auto &entry = row[x];
-                const qsizetype length{entry.width ? qMax(qsizetype(1), entry.text.size()) : 0};
+            if (start + length > match.start)
+                *cells += QRect(i % columns, i / columns, entry.width, 1);
 
-                if (length && start < match->start + match->length && start + length > match->start) {
-                    *cells += QRect(x, y, entry.width, 1);
-                }
-
-                start += length;
-            }
+            start += length;
         }
     }
 
-    return match->url;
+    return match.url;
 }
 
 QVariantList TerminalView::links() const
@@ -1061,6 +1053,17 @@ QVariantList TerminalView::links() const
 
     QString logicalLine;
     const QString directory{m_session->workingDirectory()};
+    bool clippedStart{frame.firstRowContinuation};
+    bool prompt{false};
+    const auto finishLine = [&](bool clippedEnd) {
+        const auto matches = textLinks(logicalLine, directory, clippedStart, clippedEnd);
+
+        for (const auto &link : matches)
+            append(link.url, link.label);
+
+        logicalLine.clear();
+        clippedStart = false;
+    };
 
     for (int y{0}; y < frame.rows.size(); ++y) {
         const auto &row = frame.rows.at(y);
@@ -1074,6 +1077,10 @@ QVariantList TerminalView::links() const
                 continue;
             }
 
+            if (!logicalLine.isEmpty() && cell.prompt != prompt)
+                finishLine(false);
+
+            prompt = cell.prompt;
             const QString cellText{cell.text.isEmpty() ? QStringLiteral(" ") : cell.text};
             const QUrl explicitUrl{m_session->terminal()->linkAt({x, y}), QUrl::StrictMode};
             logicalLine += explicitUrl.isEmpty() ? cellText : QString(cellText.size(), QLatin1Char(' '));
@@ -1091,15 +1098,8 @@ QVariantList TerminalView::links() const
 
         append(previousExplicit, explicitLabel);
 
-        if (!frame.rowWrapped.value(y) || y + 1 == frame.rows.size()) {
-            const auto matches = textLinks(logicalLine, directory, frame.rowWrapped.value(y));
-
-            for (const auto &link : matches) {
-                append(link.url, link.label);
-            }
-
-            logicalLine.clear();
-        }
+        if (!frame.rowWrapped.value(y) || y + 1 == frame.rows.size())
+            finishLine(frame.rowWrapped.value(y));
     }
 
     return links;
@@ -1696,7 +1696,7 @@ bool TerminalView::updateSelection(GhosttyQt::SelectionEvent::Type type, QPointF
         .linkAt =
             [this](const GhosttyQt::Frame &frame, QPoint cell) {
                 QRegion cells;
-                linkAtCell(frame, cell, &cells);
+                linkAtCell(frame, cell, &cells, LinkPurpose::Selection);
                 return cells;
             },
     });

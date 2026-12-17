@@ -571,7 +571,11 @@ private:
     bool handleSelectionKey(QKeyEvent *event);
     [[nodiscard]] QPoint cellAt(QPointF position) const;
     [[nodiscard]] QPointF terminalPosition(QPointF position) const;
-    QUrl linkAtCell(const GhosttyQt::Frame &frame, QPoint cell, QRegion *cells) const;
+    enum class LinkPurpose {
+        Activation,
+        Selection,
+    };
+    QUrl linkAtCell(const GhosttyQt::Frame &frame, QPoint cell, QRegion *cells, LinkPurpose purpose) const;
     [[nodiscard]] QUrl linkAtPosition(QPointF position, QRegion *cells = nullptr) const;
     bool reportMouse(QMouseEvent *event, bool release, bool motion);
     bool shouldReportMouse(Qt::KeyboardModifiers modifiers) const;

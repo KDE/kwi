@@ -438,12 +438,14 @@ public:
             // Ghostty skips empty cells. Don't select across gaps between links to the same URL.
             const auto left = backwards ? scan.end : edge;
             const auto right = backwards ? edge : scan.end;
-            const int next{left.x + (isWide(left) ? 2 : 1)};
+            const int distance{right.x - left.x + (sameRow(left, right) ? 0 : columns)};
 
-            const bool adjacent = sameRow(left, right) ? next == right.x : right.x == 0 && (next == columns || (next == columns - 1 && isWide(right)));
+            if (distance > 1) {
+                const int width{isWide(left) ? 2 : 1};
 
-            if (!adjacent)
-                break;
+                if (distance != width && !(right.x == 0 && distance == width + 1 && isWide(right)))
+                    break;
+            }
 
             edge = scan.end;
 
@@ -790,6 +792,12 @@ public:
             bool wrap{false};
             ghostty_row_get(rawRow, GHOSTTY_ROW_DATA_WRAP, &wrap);
             frame.rowWrapped[y] = wrap;
+            GhosttyRowSemanticPrompt prompt{};
+            ghostty_row_get(rawRow, GHOSTTY_ROW_DATA_SEMANTIC_PROMPT, &prompt);
+
+            if (y == 0)
+                ghostty_row_get(rawRow, GHOSTTY_ROW_DATA_WRAP_CONTINUATION, &frame.firstRowContinuation);
+
             auto cellsHandle = rowCells.value;
             ghostty_render_state_row_get(rowIterator, GHOSTTY_RENDER_STATE_ROW_DATA_CELLS, &cellsHandle);
 
@@ -802,6 +810,13 @@ public:
                 ghostty_render_state_row_cells_get_multi(rowCells, std::size(cellKeys), cellKeys, cellValues, nullptr);
                 GhosttyCellWide wide{GHOSTTY_CELL_WIDE_NARROW};
                 ghostty_cell_get(raw, GHOSTTY_CELL_DATA_WIDE, &wide);
+
+                if (prompt != GHOSTTY_ROW_SEMANTIC_NONE) {
+                    GhosttyCellSemanticContent content{};
+                    ghostty_cell_get(raw, GHOSTTY_CELL_DATA_SEMANTIC_CONTENT, &content);
+                    cell.prompt = content == GHOSTTY_CELL_SEMANTIC_PROMPT;
+                }
+
                 cell.width = wide == GHOSTTY_CELL_WIDE_WIDE ? 2 : wide == GHOSTTY_CELL_WIDE_NARROW ? 1 : 0;
                 cell.text = cellText(rowCells, previous, cells.size());
 
@@ -1844,11 +1859,7 @@ std::optional<QRegion> Terminal::searchViewportMatches(const Search &search) con
         if (!start || !end)
             continue;
 
-        GhosttyCell cell{};
-        GhosttyCellWide wide{GHOSTTY_CELL_WIDE_NARROW};
-
-        if (ghostty_grid_ref_cell(&match.end, &cell) == GHOSTTY_SUCCESS && ghostty_cell_get(cell, GHOSTTY_CELL_DATA_WIDE, &wide) == GHOSTTY_SUCCESS
-            && wide == GHOSTTY_CELL_WIDE_WIDE)
+        if (isWide(match.end))
             end->rx() += 1;
 
         for (int y{qMax(0, start->y())}; y <= qMin(d->rows - 1, end->y()); ++y) {

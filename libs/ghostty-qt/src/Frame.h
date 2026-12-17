@@ -38,6 +38,7 @@ struct Cell {
     quint8 width{1}; // 0: wide spacer; 1: normal; 2: wide leader.
     quint8 underline{0}; // None, single, double, curly, dotted, dashed.
     bool defaultBackground{true};
+    bool prompt{false};
 
     bool operator==(const Cell &) const = default;
 };
@@ -73,6 +74,7 @@ struct Frame {
     quint64 terminalId{0}; // Producer identity. Generations are local to this terminal.
     QVector<QVector<Cell>> rows;
     QVector<bool> rowWrapped;
+    bool firstRowContinuation{false};
     QVector<quint64> rowVersions;
     QVector<std::array<quint64, 2>> rowIdentities;
     QVector<ImagePlacement> images; // Paint order: layer, z, imageId, placementId.

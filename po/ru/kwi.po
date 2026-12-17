@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-12-12 07:49+0200\n"
+"PO-Revision-Date: 2026-12-16 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -55,12 +55,12 @@ msgstr "Тёмная пастель"
 #: schemas.cpp:8
 #, kde-format
 msgid "Forge Dark High Contrast"
-msgstr ""
+msgstr "Forge (тёмный высококонтрастный вариант)"
 
 #: schemas.cpp:9
 #, kde-format
 msgid "Forge Light High Contrast"
-msgstr ""
+msgstr "Forge (светлый высококонтрастный вариант)"
 
 #: schemas.cpp:10
 #, kde-format
@@ -215,9 +215,7 @@ msgid "Switch to Tab %1"
 msgstr "Переключиться на вкладку %1"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Presets"
+#, kde-format
 msgctxt "@title:group"
 msgid "Presets"
 msgstr "Предустановки"
@@ -897,18 +895,16 @@ msgid "Font:"
 msgstr "Шрифт:"
 
 #: src/declarative/settings/AppearanceSettings.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "More Preset Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Font Actions"
-msgstr "Другие действия с предустановкой"
+msgstr "Другие действия со шрифтом"
 
 #: src/declarative/settings/AppearanceSettings.qml:101
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify font options…"
-msgstr ""
+msgstr "Задать параметры шрифта…"
 
 #: src/declarative/settings/AppearanceSettings.qml:110
 #, kde-format
@@ -1096,21 +1092,19 @@ msgstr "Показывать заголовки областей"
 #, kde-format
 msgctxt "@title:window"
 msgid "Specify Font Options"
-msgstr ""
+msgstr "Параметры шрифта"
 
 #: src/declarative/settings/AppearanceSettings.qml:440
 #, kde-format
 msgctxt "@info:placeholder %1 is a list of OpenType font features"
 msgid "e.g. %1"
-msgstr ""
+msgstr "например, %1"
 
 #: src/declarative/settings/AppearanceSettings.qml:441
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Pane Options"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Font options"
-msgstr "Параметры области"
+msgstr "Параметры шрифта"
 
 #: src/declarative/settings/AppearanceSettings.qml:452
 #: src/declarative/settings/ColorSchemeEditor.qml:234
@@ -2707,43 +2701,37 @@ msgstr "Открыть ссылку"
 #, kde-format
 msgctxt "@action:inmenu %1 is the application name"
 msgid "Open with %1"
-msgstr ""
+msgstr "Открыть в %1"
 
 #: src/ui/LinkActions.cpp:129
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Folder With…"
-msgstr ""
+msgstr "Открыть папку с помощью…"
 
 #: src/ui/LinkActions.cpp:129
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open With…"
-msgstr "Открыть ссылку…"
+msgstr "Открыть с помощью…"
 
 #: src/ui/LinkActions.cpp:131
 #, kde-format
 msgctxt "@title:menu"
 msgid "Open Folder With"
-msgstr ""
+msgstr "Открыть папку с помощью"
 
 #: src/ui/LinkActions.cpp:131
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Open With"
-msgstr "Открыть ссылку"
+msgstr "Открыть с помощью"
 
 #: src/ui/LinkActions.cpp:132
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Application"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Other Application…"
-msgstr "Приложение"
+msgstr "Другое приложение…"
 
 #: src/ui/SettingsDialog.cpp:35
 #, kde-format

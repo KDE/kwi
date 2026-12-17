@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-12-11 08:34-0300\n"
+"PO-Revision-Date: 2026-12-16 07:31-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: schemas.cpp:1
 #, kde-format
@@ -55,12 +55,12 @@ msgstr "Pastéis escuros"
 #: schemas.cpp:8
 #, kde-format
 msgid "Forge Dark High Contrast"
-msgstr ""
+msgstr "Forge Dark de alto contraste"
 
 #: schemas.cpp:9
 #, kde-format
 msgid "Forge Light High Contrast"
-msgstr ""
+msgstr "Forge Light de alto contraste"
 
 #: schemas.cpp:10
 #, kde-format
@@ -215,9 +215,7 @@ msgid "Switch to Tab %1"
 msgstr "Mudar para aba %1"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Presets"
+#, kde-format
 msgctxt "@title:group"
 msgid "Presets"
 msgstr "Predefinições"
@@ -896,18 +894,16 @@ msgid "Font:"
 msgstr "Fonte:"
 
 #: src/declarative/settings/AppearanceSettings.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "More Preset Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Font Actions"
-msgstr "Mais ações de predefinição"
+msgstr "Mais ações de fonte"
 
 #: src/declarative/settings/AppearanceSettings.qml:101
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify font options…"
-msgstr ""
+msgstr "Especificar opções de fonte…"
 
 #: src/declarative/settings/AppearanceSettings.qml:110
 #, kde-format
@@ -1097,21 +1093,19 @@ msgstr "Mostrar cabeçalhos de painel"
 #, kde-format
 msgctxt "@title:window"
 msgid "Specify Font Options"
-msgstr ""
+msgstr "Especificar opções de fonte"
 
 #: src/declarative/settings/AppearanceSettings.qml:440
 #, kde-format
 msgctxt "@info:placeholder %1 is a list of OpenType font features"
 msgid "e.g. %1"
-msgstr ""
+msgstr "por exemplo, %1"
 
 #: src/declarative/settings/AppearanceSettings.qml:441
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Pane Options"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Font options"
-msgstr "Opções do painel"
+msgstr "Opções de fonte"
 
 #: src/declarative/settings/AppearanceSettings.qml:452
 #: src/declarative/settings/ColorSchemeEditor.qml:234
@@ -2699,43 +2693,37 @@ msgstr "Abrir link"
 #, kde-format
 msgctxt "@action:inmenu %1 is the application name"
 msgid "Open with %1"
-msgstr ""
+msgstr "Abrir com %1"
 
 #: src/ui/LinkActions.cpp:129
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Folder With…"
-msgstr ""
+msgstr "Abrir pasta com…"
 
 #: src/ui/LinkActions.cpp:129
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open With…"
-msgstr "Abrir link…"
+msgstr "Abrir com…"
 
 #: src/ui/LinkActions.cpp:131
 #, kde-format
 msgctxt "@title:menu"
 msgid "Open Folder With"
-msgstr ""
+msgstr "Abrir pasta com"
 
 #: src/ui/LinkActions.cpp:131
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Open With"
-msgstr "Abrir link"
+msgstr "Abrir com"
 
 #: src/ui/LinkActions.cpp:132
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Application"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Other Application…"
-msgstr "Aplicativo"
+msgstr "Outro aplicativo…"
 
 #: src/ui/SettingsDialog.cpp:35
 #, kde-format

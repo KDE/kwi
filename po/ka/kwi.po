@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-12-11 05:57+0100\n"
+"PO-Revision-Date: 2026-12-16 16:37+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -56,12 +56,12 @@ msgstr "მუქი პასტელები"
 #: schemas.cpp:8
 #, kde-format
 msgid "Forge Dark High Contrast"
-msgstr ""
+msgstr "Forge მუქი მაღალი კონტრასტით"
 
 #: schemas.cpp:9
 #, kde-format
 msgid "Forge Light High Contrast"
-msgstr ""
+msgstr "Forge ღია მაღალი კონტრასტით"
 
 #: schemas.cpp:10
 #, kde-format
@@ -216,9 +216,7 @@ msgid "Switch to Tab %1"
 msgstr "%1-ე ჩანართზე გადართვა"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Presets"
+#, kde-format
 msgctxt "@title:group"
 msgid "Presets"
 msgstr "პრესეტები"
@@ -897,18 +895,16 @@ msgid "Font:"
 msgstr "ფონტი:"
 
 #: src/declarative/settings/AppearanceSettings.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "More Preset Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Font Actions"
-msgstr "მეტი პრესეტის ქმედება"
+msgstr "ფონტის მეტი ქმედება"
 
 #: src/declarative/settings/AppearanceSettings.qml:101
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify font options…"
-msgstr ""
+msgstr "ფონტის პარამეტრების მითითება…"
 
 #: src/declarative/settings/AppearanceSettings.qml:110
 #, kde-format
@@ -1096,21 +1092,19 @@ msgstr "პანელის სათაურების ჩვენებ�
 #, kde-format
 msgctxt "@title:window"
 msgid "Specify Font Options"
-msgstr ""
+msgstr "ფონტის პარამეტრების მითითება"
 
 #: src/declarative/settings/AppearanceSettings.qml:440
 #, kde-format
 msgctxt "@info:placeholder %1 is a list of OpenType font features"
 msgid "e.g. %1"
-msgstr ""
+msgstr "მაგ: %1"
 
 #: src/declarative/settings/AppearanceSettings.qml:441
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Pane Options"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Font options"
-msgstr "პანელის მორგება"
+msgstr "ფონტის მორგება"
 
 #: src/declarative/settings/AppearanceSettings.qml:452
 #: src/declarative/settings/ColorSchemeEditor.qml:234
@@ -2694,43 +2688,37 @@ msgstr "ბმულის გახსნა"
 #, kde-format
 msgctxt "@action:inmenu %1 is the application name"
 msgid "Open with %1"
-msgstr ""
+msgstr "%1-ით გახსნა"
 
 #: src/ui/LinkActions.cpp:129
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Folder With…"
-msgstr ""
+msgstr "საქაღალდის გახსნა პროგრამით…"
 
 #: src/ui/LinkActions.cpp:129
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open With…"
-msgstr "ბმულის გახსნა…"
+msgstr "გამხსნელი პროგრამა…"
 
 #: src/ui/LinkActions.cpp:131
 #, kde-format
 msgctxt "@title:menu"
 msgid "Open Folder With"
-msgstr ""
+msgstr "საქაღალდის გახსნა პროგრამით"
 
 #: src/ui/LinkActions.cpp:131
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Open With"
-msgstr "ბმულის გახსნა"
+msgstr "გახსნა პროგრამით"
 
 #: src/ui/LinkActions.cpp:132
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Application"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Other Application…"
-msgstr "აპლიკაცია"
+msgstr "სხვა პროგრამა…"
 
 #: src/ui/SettingsDialog.cpp:35
 #, kde-format

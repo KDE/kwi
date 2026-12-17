@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-12-11 10:08+0100\n"
+"PO-Revision-Date: 2026-12-16 13:37+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -57,12 +57,12 @@ msgstr "Pastels foscos"
 #: schemas.cpp:8
 #, kde-format
 msgid "Forge Dark High Contrast"
-msgstr ""
+msgstr "Forja fosca de contrast alt"
 
 #: schemas.cpp:9
 #, kde-format
 msgid "Forge Light High Contrast"
-msgstr ""
+msgstr "Forja clara de contrast alt"
 
 #: schemas.cpp:10
 #, kde-format
@@ -217,9 +217,7 @@ msgid "Switch to Tab %1"
 msgstr "Canvia a la pestanya %1"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Presets"
+#, kde-format
 msgctxt "@title:group"
 msgid "Presets"
 msgstr "Predefinits"
@@ -900,18 +898,16 @@ msgid "Font:"
 msgstr "Lletra:"
 
 #: src/declarative/settings/AppearanceSettings.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "More Preset Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Font Actions"
-msgstr "Més accions de predefinit"
+msgstr "Més accions de la lletra"
 
 #: src/declarative/settings/AppearanceSettings.qml:101
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify font options…"
-msgstr ""
+msgstr "Especifiqueu les opcions de la lletra…"
 
 #: src/declarative/settings/AppearanceSettings.qml:110
 #, kde-format
@@ -1100,21 +1096,19 @@ msgstr "Mostra les capçaleres de les subfinestres"
 #, kde-format
 msgctxt "@title:window"
 msgid "Specify Font Options"
-msgstr ""
+msgstr "Especifiqueu les opcions de la lletra"
 
 #: src/declarative/settings/AppearanceSettings.qml:440
 #, kde-format
 msgctxt "@info:placeholder %1 is a list of OpenType font features"
 msgid "e.g. %1"
-msgstr ""
+msgstr "p. ex. %1"
 
 #: src/declarative/settings/AppearanceSettings.qml:441
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Pane Options"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Font options"
-msgstr "Opcions de subfinestra"
+msgstr "Opcions de la lletra"
 
 #: src/declarative/settings/AppearanceSettings.qml:452
 #: src/declarative/settings/ColorSchemeEditor.qml:234
@@ -2703,43 +2697,37 @@ msgstr "Obre l'enllaç"
 #, kde-format
 msgctxt "@action:inmenu %1 is the application name"
 msgid "Open with %1"
-msgstr ""
+msgstr "Obre amb %1"
 
 #: src/ui/LinkActions.cpp:129
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Folder With…"
-msgstr ""
+msgstr "Obre la carpeta amb…"
 
 #: src/ui/LinkActions.cpp:129
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open With…"
-msgstr "Obre l'enllaç…"
+msgstr "Obre amb…"
 
 #: src/ui/LinkActions.cpp:131
 #, kde-format
 msgctxt "@title:menu"
 msgid "Open Folder With"
-msgstr ""
+msgstr "Obre la carpeta amb"
 
 #: src/ui/LinkActions.cpp:131
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Open With"
-msgstr "Obre l'enllaç"
+msgstr "Obre amb"
 
 #: src/ui/LinkActions.cpp:132
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Application"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Other Application…"
-msgstr "Aplicació"
+msgstr "Una altra aplicació…"
 
 #: src/ui/SettingsDialog.cpp:35
 #, kde-format

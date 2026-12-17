@@ -569,9 +569,9 @@ private:
     void encodeKey(QKeyEvent *event);
     void showContextMenu();
     bool handleSelectionKey(QKeyEvent *event);
-    [[nodiscard]] QPoint glyphStart(QPoint cell) const;
     [[nodiscard]] QPoint cellAt(QPointF position) const;
     [[nodiscard]] QPointF terminalPosition(QPointF position) const;
+    QUrl linkAtCell(const GhosttyQt::Frame &frame, QPoint cell, QRegion *cells) const;
     [[nodiscard]] QUrl linkAtPosition(QPointF position, QRegion *cells = nullptr) const;
     bool reportMouse(QMouseEvent *event, bool release, bool motion);
     bool shouldReportMouse(Qt::KeyboardModifiers modifiers) const;

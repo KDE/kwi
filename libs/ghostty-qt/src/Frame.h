@@ -97,5 +97,17 @@ struct Frame {
 
     quint64 scrollTotal{0};
     quint64 scrollOffset{0};
+
+    [[nodiscard]] QPoint glyphStart(QPoint cell) const
+    {
+        if (cell.y() >= 0 && cell.y() < rows.size() && cell.x() < rows[cell.y()].size()) {
+            const auto &row = rows[cell.y()];
+
+            while (cell.x() > 0 && row[cell.x()].width == 0)
+                --cell.rx();
+        }
+
+        return cell;
+    }
 };
 }

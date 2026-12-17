@@ -684,10 +684,10 @@ void TerminalView::updatePolish()
         if (m_keyboardSelectionMode && !m_frame.selectionEnd) {
             setKeyboardSelectionMode(false);
         } else if (m_keyboardSelectionMode) {
-            const QPoint end{glyphStart(*m_frame.selectionEnd)};
+            const QPoint end{m_frame.glyphStart(*m_frame.selectionEnd)};
 
             // QAccessibleTextInterface allows the cursor to be one past the last character.
-            if (atLineEnd && end == glyphStart({m_frame.columns - 1, end.y()}))
+            if (atLineEnd && end == m_frame.glyphStart({m_frame.columns - 1, end.y()}))
                 m_keyboardCursor = {m_frame.columns, end.y()};
             else
                 m_keyboardCursor = end;
@@ -928,20 +928,23 @@ QUrl TerminalView::linkAtPosition(QPointF position, QRegion *cells) const
         return {};
     }
 
-    const QPoint cell{glyphStart(cellAt(position))};
+    return linkAtCell(m_frame, cellAt(position), cells);
+}
 
-    if (cell.y() >= m_frame.rows.size()) {
+QUrl TerminalView::linkAtCell(const GhosttyQt::Frame &frame, QPoint cell, QRegion *cells) const
+{
+    if (cell.y() >= frame.rows.size() || cell.x() >= frame.columns)
         return {};
-    }
 
+    cell = frame.glyphStart(cell);
     int firstRow{cell.y()};
     int lastRow{cell.y()};
 
-    while (firstRow > 0 && m_frame.rowWrapped.value(firstRow - 1)) {
+    while (firstRow > 0 && frame.rowWrapped.value(firstRow - 1)) {
         --firstRow;
     }
 
-    while (lastRow + 1 < m_frame.rows.size() && m_frame.rowWrapped.value(lastRow)) {
+    while (lastRow + 1 < frame.rows.size() && frame.rowWrapped.value(lastRow)) {
         ++lastRow;
     }
 
@@ -955,11 +958,11 @@ QUrl TerminalView::linkAtPosition(QPointF position, QRegion *cells) const
         }
 
         if (cells) {
-            const int columns{m_frame.columns};
+            const int columns{frame.columns};
             int first{cell.y() * columns + cell.x()};
             int last{first};
             const auto uriAt = [&](int index) {
-                return m_session->terminal()->linkAt(glyphStart({index % columns, index / columns}));
+                return m_session->terminal()->linkAt(frame.glyphStart({index % columns, index / columns}));
             };
 
             while (first > firstRow * columns && uriAt(first - 1) == uri) {
@@ -984,7 +987,7 @@ QUrl TerminalView::linkAtPosition(QPointF position, QRegion *cells) const
     qsizetype offset{0};
 
     for (int y{firstRow}; y <= lastRow; ++y) {
-        const auto &row = m_frame.rows[y];
+        const auto &row = frame.rows[y];
 
         for (qsizetype column{0}; column < row.size(); ++column) {
             if (y == cell.y() && column == cell.x()) {
@@ -997,7 +1000,7 @@ QUrl TerminalView::linkAtPosition(QPointF position, QRegion *cells) const
         }
     }
 
-    const auto matches = textLinks(line, m_session->workingDirectory(), m_frame.rowWrapped.value(lastRow), offset);
+    const auto matches = textLinks(line, m_session->workingDirectory(), frame.rowWrapped.value(lastRow), offset);
 
     const auto match = std::ranges::find_if(matches, [offset](const auto &candidate) {
         return offset >= candidate.start && offset < candidate.start + candidate.length;
@@ -1011,7 +1014,7 @@ QUrl TerminalView::linkAtPosition(QPointF position, QRegion *cells) const
         qsizetype start{0};
 
         for (int y{firstRow}; y <= lastRow; ++y) {
-            const auto &row = m_frame.rows[y];
+            const auto &row = frame.rows[y];
 
             for (int x{0}; x < row.size(); ++x) {
                 const auto &entry = row[x];
@@ -1352,18 +1355,6 @@ bool TerminalView::keyboardSelectionMode() const
     return m_keyboardSelectionMode;
 }
 
-QPoint TerminalView::glyphStart(QPoint cell) const
-{
-    if (cell.y() >= 0 && cell.y() < m_frame.rows.size() && cell.x() >= 0 && cell.x() < m_frame.rows[cell.y()].size()) {
-        const auto &row = m_frame.rows[cell.y()];
-
-        while (cell.x() > 0 && row[cell.x()].width == 0)
-            cell.rx() -= 1;
-    }
-
-    return cell;
-}
-
 QRectF TerminalView::selectionCursorRectangle() const
 {
     if (!m_keyboardSelectionMode || m_keyboardCursor.y() < 0 || m_keyboardCursor.y() >= m_frame.rows.size())
@@ -1398,7 +1389,7 @@ void TerminalView::setKeyboardSelectionMode(bool enabled)
     if (enabled) {
         const QPoint cell{qBound(0, m_frame.cursor.x(), m_frame.columns - 1), qBound(0, m_frame.cursor.y(), int(m_frame.rows.size()) - 1)};
         m_session->terminal()->select(cell, cell, false);
-        m_keyboardCursor = glyphStart(cell);
+        m_keyboardCursor = m_frame.glyphStart(cell);
 
         forceActiveFocus();
     }
@@ -1488,7 +1479,7 @@ bool TerminalView::handleSelectionKey(QKeyEvent *event)
 
     // A logical line-end caret is one position beyond the native selection.
     const auto next = key == Qt::Key_Left && m_keyboardCursor.x() == m_frame.columns
-        ? std::optional<QPoint>{glyphStart({m_frame.columns - 1, m_keyboardCursor.y()})}
+        ? std::optional<QPoint>{m_frame.glyphStart({m_frame.columns - 1, m_keyboardCursor.y()})}
         : m_session->terminal()->adjustSelection(adjustment, event->modifiers().testFlag(Qt::ShiftModifier));
 
     if (!next) {
@@ -1702,7 +1693,12 @@ bool TerminalView::updateSelection(GhosttyQt::SelectionEvent::Type type, QPointF
         .repeatInterval = qGuiApp->styleHints()->mouseDoubleClickInterval(),
         .repeatDistance = qRound(qGuiApp->styleHints()->mouseDoubleClickDistance() * dpr),
         .rectangle = m_selectionRectangle,
-        .word = type == GhosttyQt::SelectionEvent::Type::Autoscroll ? QRegion{} : m_highlightedLink,
+        .linkAt =
+            [this](const GhosttyQt::Frame &frame, QPoint cell) {
+                QRegion cells;
+                linkAtCell(frame, cell, &cells);
+                return cells;
+            },
     });
 
     if (m_session->terminal()->selectionAutoscroll()) {
@@ -1889,12 +1885,6 @@ void TerminalView::mouseMoveEvent(QMouseEvent *event)
     }
 
     if (m_selecting) {
-        const auto cell = cellAt(event->position());
-        if (m_session && m_session->terminal() && m_session->terminal()->isSelectingWord() && cell != cellAt(m_selectionPointer)
-            && !m_highlightedLink.contains(cell)) {
-            updateHoveredLink(event->position(), event->modifiers());
-        }
-
         updateSelection(GhosttyQt::SelectionEvent::Type::Drag, event->position());
         event->accept();
 

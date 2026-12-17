@@ -67,6 +67,7 @@ void TerminalLinksTest::fileLinks_data()
     QTest::newRow("missing-absolute-location") << QStringLiteral("missing.cpp") << QStringLiteral("%1:12:3") << false << true << true;
     QTest::newRow("quoted-absolute-file") << QStringLiteral("missing file.cpp") << QStringLiteral("\"%1\"") << false << true << true;
     QTest::newRow("absolute-without-cwd") << QStringLiteral("missing.cpp") << QStringLiteral("%1") << false << true << false;
+    QTest::newRow("after-prompt") << QStringLiteral("missing.cpp") << QStringLiteral("\x1b]133;A\x07$\x1b]133;B\x07%1") << false << true << true;
     QTest::newRow("ascii-art") << QStringLiteral(":cccccccccccccc;MMM.;cccccccccccccccc:") << QStringLiteral("%1") << false << false << true;
 }
 

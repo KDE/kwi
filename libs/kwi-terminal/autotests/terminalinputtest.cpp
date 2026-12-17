@@ -173,9 +173,13 @@ private Q_SLOTS:
     void alternateScrollHonorsMode();
     void readOnlyBlocksWheelInput();
     void linkHoverAndActivation();
+    void dragBackToLink();
+    void wordSelectionAfterRedraw();
+    void wordSelectionWhileScrolling();
     void linkSelection();
     void linkSelectionAcrossViewport();
     void separateLinks();
+    void clippedLinks();
     void dropsQuotedPathsAndTextWithoutExecuting_data();
     void dropsQuotedPathsAndTextWithoutExecuting();
     void confirmsMultilineDropsAndRejectsMoveOnly();
@@ -187,6 +191,7 @@ private Q_SLOTS:
     void shiftClickAfterScrolling();
     void shiftClickWithoutAnchor_data();
     void shiftClickWithoutAnchor();
+    void keyboardSelectionFollowsOutput();
     void keyboardSelectionDoesNotSendInput();
 };
 
@@ -556,6 +561,68 @@ void TerminalInputTest::linkHoverAndActivation()
     QVERIFY(!fixture.session.isActive());
 }
 
+// Dragging back to the start of a selection doesn't open a link.
+void TerminalInputTest::dragBackToLink()
+{
+    InputFixture fixture;
+    fixture.view.setRequireCtrlForLinks(false);
+    fixture.session.feed("https://example.org");
+    QVERIFY(QTest::qWaitForWindowExposed(&fixture.window));
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+
+    QSignalSpy opened{&fixture.view, &TerminalView::linkActivated};
+    const QPoint start{fixture.position(1.5).toPoint()};
+    QTest::mousePress(&fixture.window, Qt::LeftButton, Qt::NoModifier, start);
+    QTest::mouseMove(&fixture.window, fixture.position(10.5).toPoint());
+    QVERIFY(fixture.view.hasSelection());
+    QTest::mouseMove(&fixture.window, start);
+    QTest::mouseRelease(&fixture.window, Qt::LeftButton, Qt::NoModifier, start);
+    QVERIFY(!fixture.view.hasSelection());
+    QVERIFY(opened.isEmpty());
+}
+
+// A word can change under the pointer during a drag.
+void TerminalInputTest::wordSelectionAfterRedraw()
+{
+    InputFixture fixture;
+    fixture.session.feed("one two");
+    QVERIFY(QTest::qWaitForWindowExposed(&fixture.window));
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+
+    const QPoint start{fixture.position(1.5).toPoint()};
+    QTest::mouseClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, start, 8);
+    QTest::mousePress(&fixture.window, Qt::LeftButton, Qt::NoModifier, start, 8);
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("one"));
+
+    fixture.session.feed("\rnewword two");
+    QTest::mouseMove(&fixture.window, fixture.position(9.5).toPoint());
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("newword two"));
+    QTest::mouseMove(&fixture.window, start);
+    QTest::mouseRelease(&fixture.window, Qt::LeftButton, Qt::NoModifier, start);
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("newword"));
+}
+
+// Autoscrolling onto a link selects the whole label.
+void TerminalInputTest::wordSelectionWhileScrolling()
+{
+    InputFixture fixture;
+    fixture.view.setSize(fixture.view.sizeForGrid(24, 4));
+    QVERIFY(QTest::qWaitForWindowExposed(&fixture.window));
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+    fixture.session.feed("one\r\nstart\r\nthree\r\nfour\r\nfive\r\n\x1b]8;;https://example.org\x07two words\x1b]8;;\x07 after");
+    fixture.view.scrollTo(0);
+    fixture.view.ensurePolished();
+
+    const QPoint start{fixture.position(2.5, 1.5).toPoint()};
+    const QPoint end{fixture.position(1.5, 4.2).toPoint()};
+    QTest::mouseClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, start, 8);
+    QTest::mousePress(&fixture.window, Qt::LeftButton, Qt::NoModifier, start, 8);
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("start"));
+    QTest::mouseMove(&fixture.window, end);
+    QTRY_COMPARE(fixture.view.selectedText(), QStringLiteral("start\nthree\nfour\nfive\ntwo words"));
+    QTest::mouseRelease(&fixture.window, Qt::LeftButton, Qt::NoModifier, end);
+}
+
 // Word selection treats a link as a single word.
 void TerminalInputTest::linkSelection()
 {
@@ -619,7 +686,7 @@ void TerminalInputTest::linkSelectionAcrossViewport()
     QCOMPARE(fixture.view.selectedText(), QStringLiteral("https://ab/path/to/file"));
 }
 
-// Links to the same URL on separate lines can be selected independently.
+// Links to the same URL can be selected independently.
 void TerminalInputTest::separateLinks()
 {
     InputFixture fixture;
@@ -643,6 +710,35 @@ void TerminalInputTest::separateLinks()
     QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
     QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, fixture.position(2.5, 1.5).toPoint());
     QCOMPARE(fixture.view.selectedText(), QStringLiteral("Italiano"));
+
+    fixture.session.feed("\r\n\x1b]8;;https://example.org\x07one\x1b]8;;\x07\x1b[6C\x1b]8;;https://example.org\x07two words\x1b]8;;\x07\r\ntail");
+    fixture.view.ensurePolished();
+    fixture.view.scrollTo(1);
+    fixture.view.ensurePolished();
+    QTest::mouseDClick(&fixture.window, Qt::LeftButton, Qt::NoModifier, fixture.position(1.5, 0.5).toPoint());
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("two words"));
+}
+
+// Part of a wrapped path or URL can't be opened as a file.
+void TerminalInputTest::clippedLinks()
+{
+    InputFixture fixture;
+    fixture.view.setSize(fixture.view.sizeForGrid(10, 2));
+    QVERIFY(QTest::qWaitForWindowExposed(&fixture.window));
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+
+    fixture.session.feed("'/tmp/file name/example.c'");
+    fixture.view.scrollTo(0);
+    fixture.view.ensurePolished();
+    QVERIFY(fixture.hoveredLinkAt(fixture.position(2.5)).isEmpty());
+    QVERIFY(fixture.view.links().isEmpty());
+
+    fixture.session.feed("\r\nhttps://ab/path/to/file");
+    fixture.view.ensurePolished();
+    fixture.view.scrollTo(1);
+    fixture.view.ensurePolished();
+    QVERIFY(fixture.hoveredLinkAt(fixture.position(2.5)).isEmpty());
+    QVERIFY(fixture.view.links().isEmpty());
 }
 
 void TerminalInputTest::dropsQuotedPathsAndTextWithoutExecuting_data()
@@ -923,6 +1019,30 @@ void TerminalInputTest::shiftClickWithoutAnchor()
     QTest::mouseMove(&fixture.window, fixture.position(7.9, 0.5).toPoint());
     QTest::mouseRelease(&fixture.window, Qt::LeftButton, Qt::ShiftModifier, fixture.position(7.9, 0.5).toPoint());
     QCOMPARE(fixture.view.selectedText(), QStringLiteral("567"));
+}
+
+// The keyboard cursor follows the selection as rows move in and out of view.
+void TerminalInputTest::keyboardSelectionFollowsOutput()
+{
+    InputFixture fixture;
+    fixture.view.setSize(fixture.view.sizeForGrid(12, 4));
+    QVERIFY(QTest::qWaitForWindowExposed(&fixture.window));
+    QVERIFY(QQuickTest::qWaitForPolish(&fixture.view));
+    fixture.session.feed("a\r\nb\r\nc\r\nd\r");
+    fixture.view.ensurePolished();
+    fixture.view.setKeyboardSelectionMode(true);
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("d"));
+
+    fixture.session.feed("\r\ne\r");
+    QTRY_COMPARE(fixture.view.selectionCursorRectangle().center(), fixture.position(0.5, 2.5));
+    fixture.view.setSize(fixture.view.sizeForGrid(12, 2));
+    QTRY_COMPARE(fixture.view.selectionCursorRectangle().center(), fixture.position());
+    fixture.view.scrollTo(0);
+    QTRY_VERIFY(fixture.view.selectionCursorRectangle().isEmpty());
+    QVERIFY(fixture.view.keyboardSelectionMode());
+    QCOMPARE(fixture.view.selectedText(), QStringLiteral("d"));
+    fixture.view.scrollLines(2);
+    QTRY_COMPARE(fixture.view.selectionCursorRectangle().center(), fixture.position(0.5, 1.5));
 }
 
 // Keyboard selection handles wide cells and copying without sending keys or IME commits to the child.

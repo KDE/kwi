@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:08+0000\n"
+"POT-Creation-Date: 2026-12-18 01:10+0000\n"
 "PO-Revision-Date: 2026-12-16 12:19+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -1114,7 +1114,7 @@ msgid "Font options"
 msgstr "Параметри шрифту"
 
 #: src/declarative/settings/AppearanceSettings.qml:452
-#: src/declarative/settings/ColorSchemeEditor.qml:234
+#: src/declarative/settings/ColorSchemeEditor.qml:238
 #: src/declarative/settings/PresetsSettings.qml:101
 #: src/declarative/settings/PresetsSettings.qml:427
 #, kde-format
@@ -1232,320 +1232,348 @@ msgctxt "@option:check"
 msgid "Require Ctrl when clicking links"
 msgstr "Потрібне натискання Ctrl при клацанні на посиланнях"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Black"
 msgstr "Чорний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Red"
 msgstr "Червоний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Green"
 msgstr "Зелений"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Yellow"
 msgstr "Жовтий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Blue"
 msgstr "Синій"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Magenta"
 msgstr "Бузковий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Cyan"
 msgstr "Блакитний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "White"
 msgstr "Білий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Black"
 msgstr "Темно-чорний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Red"
 msgstr "Яскраво-червоний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Green"
 msgstr "Яскраво-зелений"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Yellow"
 msgstr "Яскраво-жовтий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Blue"
 msgstr "Яскраво-синій"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Magenta"
 msgstr "Яскраво-пурпуровий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Cyan"
 msgstr "Яскраво-блакитний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright White"
 msgstr "Яскраво-білий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
+#: src/declarative/settings/ColorSchemeEditor.qml:34
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Black"
 msgstr "Тьмяний чорний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
+#: src/declarative/settings/ColorSchemeEditor.qml:34
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Red"
 msgstr "Тьмяний червоний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
+#: src/declarative/settings/ColorSchemeEditor.qml:34
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Green"
 msgstr "Тьмяний зелений"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
+#: src/declarative/settings/ColorSchemeEditor.qml:34
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Yellow"
 msgstr "Тьмяний жовтий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
+#: src/declarative/settings/ColorSchemeEditor.qml:34
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Blue"
 msgstr "Тьмяний синій"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
+#: src/declarative/settings/ColorSchemeEditor.qml:34
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Magenta"
 msgstr "Тьмяний пурпуровий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
+#: src/declarative/settings/ColorSchemeEditor.qml:34
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Cyan"
 msgstr "Тьмяний блакитний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
+#: src/declarative/settings/ColorSchemeEditor.qml:34
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint White"
 msgstr "Тьмяний білий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:43
+#: src/declarative/settings/ColorSchemeEditor.qml:45
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Uses the normal color, %1. Opens a color chooser."
 msgstr "Використовує звичайний колір, %1. Відкриває вікно вибору кольору."
 
-#: src/declarative/settings/ColorSchemeEditor.qml:44
+#: src/declarative/settings/ColorSchemeEditor.qml:46
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Current color: %1. Opens a color chooser."
 msgstr "Поточний колір: %1. Відкриває вікно вибору кольору."
 
-#: src/declarative/settings/ColorSchemeEditor.qml:93
+#: src/declarative/settings/ColorSchemeEditor.qml:95
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uses the normal color"
 msgstr "Використовує звичайний колір"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:102
+#: src/declarative/settings/ColorSchemeEditor.qml:104
 #, kde-format
 msgctxt "@action:button %1 is a color name"
 msgid "Use normal color for %1"
 msgstr "Використати звичайний колір для %1"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:130
+#: src/declarative/settings/ColorSchemeEditor.qml:132
 #, kde-format
 msgctxt "@label:color"
 msgid "%1:"
 msgstr "%1:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:242
+#: src/declarative/settings/ColorSchemeEditor.qml:246
 #, kde-format
 msgctxt "@title:window"
 msgid "Duplicate Color Scheme"
 msgstr "Дублювання схем кольорів"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:242
+#: src/declarative/settings/ColorSchemeEditor.qml:246
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Color Scheme"
 msgstr "Зміна схеми кольорів"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:270
+#: src/declarative/settings/ColorSchemeEditor.qml:274
 #, kde-format
 msgctxt "@title:group"
 msgid "Preview"
 msgstr "Перегляд"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:281
+#: src/declarative/settings/ColorSchemeEditor.qml:285
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Color scheme preview"
 msgstr "Попередній перегляд схеми кольорів"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:292
+#: src/declarative/settings/ColorSchemeEditor.qml:296
 #, kde-format
 msgctxt "@info color scheme preview. Keep the shell command syntax intact."
 msgid "user@host:~/Documents $ echo \"Hello, world\""
 msgstr "user@host:~/Documents $ echo \"Привіт, світе\""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:302
+#: src/declarative/settings/ColorSchemeEditor.qml:306
 #, kde-format
 msgctxt "@info color scheme preview"
 msgid "Bold text"
 msgstr "Текст напівжирним"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:322
+#: src/declarative/settings/ColorSchemeEditor.qml:326
 #, kde-format
 msgctxt "@info short color sample"
 msgid "Aa"
 msgstr "AaВв"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:348
+#: src/declarative/settings/ColorSchemeEditor.qml:352
 #: src/declarative/settings/PresetsSettings.qml:217
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Назва:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:358
+#: src/declarative/settings/ColorSchemeEditor.qml:362
 #, kde-format
 msgctxt "@label:color"
 msgid "Text:"
 msgstr "Текст:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:361
+#: src/declarative/settings/ColorSchemeEditor.qml:365
 #, kde-format
 msgctxt "@title:window"
 msgid "Text Color"
 msgstr "Колір тексту"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:362
+#: src/declarative/settings/ColorSchemeEditor.qml:366
 #, kde-format
 msgctxt "@label:color"
 msgid "Text"
 msgstr "Текст"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:368
+#: src/declarative/settings/ColorSchemeEditor.qml:372
 #, kde-format
 msgctxt "@label:color"
 msgid "Bold text:"
 msgstr "Текст напівжирним:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:370
+#: src/declarative/settings/ColorSchemeEditor.qml:374
 #, kde-format
 msgctxt "@label:color"
 msgid "Bold Text"
 msgstr "Текст напівжирним"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:378
+#: src/declarative/settings/ColorSchemeEditor.qml:382
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint text:"
 msgstr "Тьмяний текст:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:380
+#: src/declarative/settings/ColorSchemeEditor.qml:384
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Text"
 msgstr "Тьмяний текст"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:386
+#: src/declarative/settings/ColorSchemeEditor.qml:390
 #, kde-format
 msgctxt "@label:color"
 msgid "Background:"
 msgstr "Тло:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:389
+#: src/declarative/settings/ColorSchemeEditor.qml:393
 #, kde-format
 msgctxt "@title:window"
 msgid "Background Color"
 msgstr "Колір тла"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:390
+#: src/declarative/settings/ColorSchemeEditor.qml:394
 #, kde-format
 msgctxt "@label:color"
 msgid "Background"
 msgstr "Тло"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:396
+#: src/declarative/settings/ColorSchemeEditor.qml:400
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint background:"
 msgstr "Тьмяне тло:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:398
+#: src/declarative/settings/ColorSchemeEditor.qml:402
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Background"
 msgstr "Тьмяне тло"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:403
+#: src/declarative/settings/ColorSchemeEditor.qml:407
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Cursor"
+msgctxt "@label:color"
+msgid "Cursor:"
+msgstr "Курсор"
+
+#: src/declarative/settings/ColorSchemeEditor.qml:409
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Cursor"
+msgctxt "@label:color"
+msgid "Cursor"
+msgstr "Курсор"
+
+#: src/declarative/settings/ColorSchemeEditor.qml:417
+#, kde-format
+msgctxt "@label:color"
+msgid "Text under cursor:"
+msgstr ""
+
+#: src/declarative/settings/ColorSchemeEditor.qml:419
+#, kde-format
+msgctxt "@label:color"
+msgid "Text Under Cursor"
+msgstr ""
+
+#: src/declarative/settings/ColorSchemeEditor.qml:427
 #, kde-format
 msgctxt "@title:group"
 msgid "Terminal Colors"
 msgstr "Кольори термінала"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:417
+#: src/declarative/settings/ColorSchemeEditor.qml:441
 #, kde-format
 msgctxt "@label:column"
 msgid "Normal"
 msgstr "Звичайний"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:425
+#: src/declarative/settings/ColorSchemeEditor.qml:449
 #, kde-format
 msgctxt "@label:column"
 msgid "Bright"
 msgstr "Яскравий"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:433
+#: src/declarative/settings/ColorSchemeEditor.qml:457
 #, kde-format
 msgctxt "@label:column"
 msgid "Faint"
@@ -2570,7 +2598,7 @@ msgid "This file does not contain a valid terminal color scheme."
 msgstr "У цьому файлі не міститься коректної схеми кольорів термінала."
 
 #: src/settings/TerminalPaletteModel.cpp:200
-#: src/settings/TerminalPaletteModel.cpp:375
+#: src/settings/TerminalPaletteModel.cpp:379
 #, kde-format
 msgctxt "@info"
 msgid "The color scheme directory could not be created."
@@ -2589,38 +2617,38 @@ msgid "Only color schemes imported or created in Kwi can be removed."
 msgstr ""
 "Можна вилучати лише схеми кольорів, які імпортовано або створено у Kwi."
 
-#: src/settings/TerminalPaletteModel.cpp:301
+#: src/settings/TerminalPaletteModel.cpp:303
 #, kde-format
 msgctxt "@item color scheme"
 msgid "Copy of %1"
 msgstr "Копія %1"
 
-#: src/settings/TerminalPaletteModel.cpp:301
+#: src/settings/TerminalPaletteModel.cpp:303
 #, kde-format
 msgctxt "@item color scheme"
 msgid "%1 (Modified)"
 msgstr "%1 (змінено)"
 
-#: src/settings/TerminalPaletteModel.cpp:353
+#: src/settings/TerminalPaletteModel.cpp:357
 #, kde-format
 msgctxt "@info"
 msgid "Choose opaque text, background, and terminal colors."
 msgstr "Виберіть непрозорий колір тексту, тла і кольори термінала."
 
-#: src/settings/TerminalPaletteModel.cpp:369
+#: src/settings/TerminalPaletteModel.cpp:373
 #, kde-format
 msgctxt "@info"
 msgid "This color scheme cannot be overwritten. Create a new copy instead."
 msgstr ""
 "Цю схему кольорів не можна перезаписати. Натомість, створіть нову копію."
 
-#: src/settings/TerminalPaletteModel.cpp:420
+#: src/settings/TerminalPaletteModel.cpp:426
 #, kde-format
 msgctxt "@info"
 msgid "The color scheme could not be saved."
 msgstr "Не вдалося зберегти схему кольорів."
 
-#: src/settings/TerminalPaletteModel.cpp:438
+#: src/settings/TerminalPaletteModel.cpp:444
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2629,7 +2657,7 @@ msgstr ""
 "Введіть назву схеми кольорів з кількістю символів від 1 до 80, без керівних "
 "символів."
 
-#: src/settings/TerminalPaletteModel.cpp:451
+#: src/settings/TerminalPaletteModel.cpp:457
 #, kde-format
 msgctxt "@info"
 msgid "A color scheme with this name already exists. Choose another name."

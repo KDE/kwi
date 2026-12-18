@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-11-27 13:12+0200\n"
+"POT-Creation-Date: 2026-12-18 01:10+0000\n"
+"PO-Revision-Date: 2026-12-17 09:34+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -326,20 +326,16 @@ msgid "Focus Pane Down"
 msgstr ""
 
 #: src/declarative/ActionDefinitions.qml:76
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Left"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Left"
-msgstr "העברת לשונית שמאלה"
+msgstr "הזזת המפריד שמאלה"
 
 #: src/declarative/ActionDefinitions.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tab Right"
+#, kde-format
 msgctxt "@action"
 msgid "Move Divider Right"
-msgstr "העברת לשונית ימינה"
+msgstr "הזזת המפריד ימינה"
 
 #: src/declarative/ActionDefinitions.qml:78
 #, kde-format
@@ -631,11 +627,10 @@ msgid "Close All Terminals?"
 msgstr "לסגור את כל המסופים?"
 
 #: src/declarative/Main.qml:1624
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
-msgstr "סגירת לשונית"
+msgstr "לסגור את הלשונית?"
 
 #: src/declarative/Main.qml:1624
 #, kde-format
@@ -656,8 +651,7 @@ msgid "Close All Terminals"
 msgstr "לסגור את כל המסופים"
 
 #: src/declarative/Main.qml:1632
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "סגירת לשונית"
@@ -688,12 +682,10 @@ msgid "Closing this window will stop its running commands."
 msgstr "סגירת החלון הזה תעצור את הפקודות שרצות בו."
 
 #: src/declarative/Main.qml:1653
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Closing “%1” will stop its running command."
+#, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
-msgstr "סגירת „%1” תעצור את הפקודה שרצה בו."
+msgstr "סגירת „%1” תעצור את הפקודות שרצות בו."
 
 #: src/declarative/Main.qml:1653
 #, kde-format
@@ -850,11 +842,10 @@ msgid "Pane Options"
 msgstr ""
 
 #: src/declarative/PaneHeader.qml:181
-#, fuzzy, kde-format
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "סגירת לשונית"
+msgstr "סגירת לוח"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -918,12 +909,10 @@ msgid "Font:"
 msgstr "גופן:"
 
 #: src/declarative/settings/AppearanceSettings.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "More Preset Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Font Actions"
-msgstr "פעולות ערכה נוספות"
+msgstr "פעולות גופנים נוספות"
 
 #: src/declarative/settings/AppearanceSettings.qml:101
 #, kde-format
@@ -944,12 +933,10 @@ msgid "Bold font"
 msgstr ""
 
 #: src/declarative/settings/AppearanceSettings.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bright colors"
-msgstr "צהוב בוהק"
+msgstr "צבעים בהירים"
 
 #: src/declarative/settings/AppearanceSettings.qml:117
 #, kde-format
@@ -1046,20 +1033,16 @@ msgid "Blur"
 msgstr "טשטוש"
 
 #: src/declarative/settings/AppearanceSettings.qml:325
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@title:group"
 msgid "Scrollbar"
-msgstr "היסטוריה נגללת"
+msgstr "סרגל גלילה"
 
 #: src/declarative/settings/AppearanceSettings.qml:331
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Scrollback"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show scrollbar"
-msgstr "היסטוריה נגללת"
+msgstr "הצגת סרגל גלילה"
 
 #: src/declarative/settings/AppearanceSettings.qml:344
 #, kde-format
@@ -1138,7 +1121,7 @@ msgid "Font options"
 msgstr ""
 
 #: src/declarative/settings/AppearanceSettings.qml:452
-#: src/declarative/settings/ColorSchemeEditor.qml:234
+#: src/declarative/settings/ColorSchemeEditor.qml:238
 #: src/declarative/settings/PresetsSettings.qml:101
 #: src/declarative/settings/PresetsSettings.qml:427
 #, kde-format
@@ -1254,167 +1237,151 @@ msgctxt "@option:check"
 msgid "Require Ctrl when clicking links"
 msgstr "לדרוש החזקה של Ctrl בלחיצה על קישורים"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Black"
 msgstr "שחור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Red"
 msgstr "אדום"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Green"
 msgstr "ירוק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Yellow"
 msgstr "צהוב"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Blue"
 msgstr "כחול"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Magenta"
 msgstr "ארגמן"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "Cyan"
 msgstr "ציאן"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:30
+#: src/declarative/settings/ColorSchemeEditor.qml:32
 #, kde-format
 msgctxt "@label:color"
 msgid "White"
 msgstr "לבן"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Black"
 msgstr "שחור בוהק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Red"
 msgstr "אדום בוהק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Green"
 msgstr "ירוק בוהק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Yellow"
 msgstr "צהוב בוהק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Blue"
 msgstr "כחול בוהק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Magenta"
 msgstr "ארגמן בוהק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright Cyan"
 msgstr "ציאן בוהק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:31
+#: src/declarative/settings/ColorSchemeEditor.qml:33
 #, kde-format
 msgctxt "@label:color"
 msgid "Bright White"
 msgstr "לבן בוהק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Black"
+#: src/declarative/settings/ColorSchemeEditor.qml:34
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Black"
-msgstr "שחור בוהק"
+msgstr "שחור חיוור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Red"
+#: src/declarative/settings/ColorSchemeEditor.qml:34
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Red"
-msgstr "אדום בוהק"
+msgstr "אדום חיוור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Green"
+#: src/declarative/settings/ColorSchemeEditor.qml:34
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Green"
-msgstr "ירוק בוהק"
+msgstr "ירוק חיוור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Yellow"
+#: src/declarative/settings/ColorSchemeEditor.qml:34
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Yellow"
-msgstr "צהוב בוהק"
+msgstr "צהוב חיוור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Blue"
+#: src/declarative/settings/ColorSchemeEditor.qml:34
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Blue"
-msgstr "כחול בוהק"
+msgstr "כחול חיוור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Magenta"
+#: src/declarative/settings/ColorSchemeEditor.qml:34
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Magenta"
-msgstr "ארגמן בוהק"
+msgstr "ארגמן חיוור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright Cyan"
+#: src/declarative/settings/ColorSchemeEditor.qml:34
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Cyan"
-msgstr "ציאן בוהק"
+msgstr "ציאן חיוור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Bright White"
+#: src/declarative/settings/ColorSchemeEditor.qml:34
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint White"
-msgstr "לבן בוהק"
+msgstr "לבן חיוור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:43
+#: src/declarative/settings/ColorSchemeEditor.qml:45
 #, fuzzy, kde-format
 #| msgctxt "@info:accessibility"
 #| msgid "Current color: %1. Opens a color chooser."
@@ -1422,176 +1389,198 @@ msgctxt "@info:accessibility"
 msgid "Uses the normal color, %1. Opens a color chooser."
 msgstr "צבע נוכחי: %1. פתיחת בורר צבעים."
 
-#: src/declarative/settings/ColorSchemeEditor.qml:44
+#: src/declarative/settings/ColorSchemeEditor.qml:46
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Current color: %1. Opens a color chooser."
 msgstr "צבע נוכחי: %1. פתיחת בורר צבעים."
 
-#: src/declarative/settings/ColorSchemeEditor.qml:93
+#: src/declarative/settings/ColorSchemeEditor.qml:95
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uses the normal color"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:102
+#: src/declarative/settings/ColorSchemeEditor.qml:104
 #, kde-format
 msgctxt "@action:button %1 is a color name"
 msgid "Use normal color for %1"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:130
+#: src/declarative/settings/ColorSchemeEditor.qml:132
 #, kde-format
 msgctxt "@label:color"
 msgid "%1:"
 msgstr "%1:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:242
+#: src/declarative/settings/ColorSchemeEditor.qml:246
 #, kde-format
 msgctxt "@title:window"
 msgid "Duplicate Color Scheme"
 msgstr "שכפול ערכת צבעים"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:242
+#: src/declarative/settings/ColorSchemeEditor.qml:246
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Color Scheme"
 msgstr "עריכת ערכת צבעים"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:270
+#: src/declarative/settings/ColorSchemeEditor.qml:274
 #, kde-format
 msgctxt "@title:group"
 msgid "Preview"
 msgstr "תצוגה מקדימה"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:281
+#: src/declarative/settings/ColorSchemeEditor.qml:285
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Color scheme preview"
 msgstr "תצוגת ערכת צבע מקדימה"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:292
+#: src/declarative/settings/ColorSchemeEditor.qml:296
 #, kde-format
 msgctxt "@info color scheme preview. Keep the shell command syntax intact."
 msgid "user@host:~/Documents $ echo \"Hello, world\""
 msgstr "user@host:~/מסמכים $ echo \"שלום, עולם\""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:302
+#: src/declarative/settings/ColorSchemeEditor.qml:306
 #, kde-format
 msgctxt "@info color scheme preview"
 msgid "Bold text"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:322
+#: src/declarative/settings/ColorSchemeEditor.qml:326
 #, kde-format
 msgctxt "@info short color sample"
 msgid "Aa"
 msgstr "Aaא"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:348
+#: src/declarative/settings/ColorSchemeEditor.qml:352
 #: src/declarative/settings/PresetsSettings.qml:217
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "שם:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:358
+#: src/declarative/settings/ColorSchemeEditor.qml:362
 #, kde-format
 msgctxt "@label:color"
 msgid "Text:"
 msgstr "טקסט:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:361
+#: src/declarative/settings/ColorSchemeEditor.qml:365
 #, kde-format
 msgctxt "@title:window"
 msgid "Text Color"
 msgstr "צבע כתב"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:362
+#: src/declarative/settings/ColorSchemeEditor.qml:366
 #, kde-format
 msgctxt "@label:color"
 msgid "Text"
 msgstr "טקסט"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:368
+#: src/declarative/settings/ColorSchemeEditor.qml:372
 #, kde-format
 msgctxt "@label:color"
 msgid "Bold text:"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:370
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Text"
+#: src/declarative/settings/ColorSchemeEditor.qml:374
+#, kde-format
 msgctxt "@label:color"
 msgid "Bold Text"
-msgstr "טקסט"
+msgstr "טקסט מודגש"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:378
+#: src/declarative/settings/ColorSchemeEditor.qml:382
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint text:"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:380
+#: src/declarative/settings/ColorSchemeEditor.qml:384
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Text"
 msgstr ""
 
-#: src/declarative/settings/ColorSchemeEditor.qml:386
+#: src/declarative/settings/ColorSchemeEditor.qml:390
 #, kde-format
 msgctxt "@label:color"
 msgid "Background:"
 msgstr "רקע:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:389
+#: src/declarative/settings/ColorSchemeEditor.qml:393
 #, kde-format
 msgctxt "@title:window"
 msgid "Background Color"
 msgstr "צבע רקע"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:390
+#: src/declarative/settings/ColorSchemeEditor.qml:394
 #, kde-format
 msgctxt "@label:color"
 msgid "Background"
 msgstr "רקע"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:396
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background:"
+#: src/declarative/settings/ColorSchemeEditor.qml:400
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint background:"
-msgstr "רקע:"
+msgstr "רקע חיוור:"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:398
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Background"
+#: src/declarative/settings/ColorSchemeEditor.qml:402
+#, kde-format
 msgctxt "@label:color"
 msgid "Faint Background"
-msgstr "רקע"
+msgstr "רקע חיוור"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:403
+#: src/declarative/settings/ColorSchemeEditor.qml:407
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Cursor"
+msgctxt "@label:color"
+msgid "Cursor:"
+msgstr "סמן"
+
+#: src/declarative/settings/ColorSchemeEditor.qml:409
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Cursor"
+msgctxt "@label:color"
+msgid "Cursor"
+msgstr "סמן"
+
+#: src/declarative/settings/ColorSchemeEditor.qml:417
+#, kde-format
+msgctxt "@label:color"
+msgid "Text under cursor:"
+msgstr ""
+
+#: src/declarative/settings/ColorSchemeEditor.qml:419
+#, kde-format
+msgctxt "@label:color"
+msgid "Text Under Cursor"
+msgstr ""
+
+#: src/declarative/settings/ColorSchemeEditor.qml:427
 #, kde-format
 msgctxt "@title:group"
 msgid "Terminal Colors"
 msgstr "צבעי מסוף"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:417
+#: src/declarative/settings/ColorSchemeEditor.qml:441
 #, kde-format
 msgctxt "@label:column"
 msgid "Normal"
 msgstr "רגיל"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:425
+#: src/declarative/settings/ColorSchemeEditor.qml:449
 #, kde-format
 msgctxt "@label:column"
 msgid "Bright"
 msgstr "בוהק"
 
-#: src/declarative/settings/ColorSchemeEditor.qml:433
+#: src/declarative/settings/ColorSchemeEditor.qml:457
 #, kde-format
 msgctxt "@label:column"
 msgid "Faint"
@@ -2318,16 +2307,14 @@ msgid "--preset requires a preset name."
 msgstr "‏‎--preset דורש שם של ערכה."
 
 #: src/main.cpp:68
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--split requires --target."
-msgstr "‏‎--preset דורש שם של ערכה."
+msgstr "‏‎--split דורש ‎--target."
 
 #: src/main.cpp:72
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires --split."
-msgstr "‏‎--preset דורש שם של ערכה."
+msgstr "‏‎--target דורש ‎--split."
 
 #: src/main.cpp:77
 #, kde-format
@@ -2421,12 +2408,10 @@ msgid "Split the target pane (%1)."
 msgstr ""
 
 #: src/main.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "@info:shell command-line argument"
-#| msgid "directory"
+#, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "direction"
-msgstr "תיקייה"
+msgstr "כיוון"
 
 #: src/main.cpp:160
 #, kde-format
@@ -2613,7 +2598,7 @@ msgid "This file does not contain a valid terminal color scheme."
 msgstr "הקובץ הזה לא מכיל ערכת צבעי מסוף תקנית."
 
 #: src/settings/TerminalPaletteModel.cpp:200
-#: src/settings/TerminalPaletteModel.cpp:375
+#: src/settings/TerminalPaletteModel.cpp:379
 #, kde-format
 msgctxt "@info"
 msgid "The color scheme directory could not be created."
@@ -2631,19 +2616,19 @@ msgctxt "@info"
 msgid "Only color schemes imported or created in Kwi can be removed."
 msgstr "ניתן להסיר רק ערכות צבעים שיובאו או נוצרו ב־Kwi."
 
-#: src/settings/TerminalPaletteModel.cpp:301
+#: src/settings/TerminalPaletteModel.cpp:303
 #, kde-format
 msgctxt "@item color scheme"
 msgid "Copy of %1"
 msgstr "עותק של %1"
 
-#: src/settings/TerminalPaletteModel.cpp:301
+#: src/settings/TerminalPaletteModel.cpp:303
 #, kde-format
 msgctxt "@item color scheme"
 msgid "%1 (Modified)"
 msgstr "%1 (נערכה)"
 
-#: src/settings/TerminalPaletteModel.cpp:353
+#: src/settings/TerminalPaletteModel.cpp:357
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "Choose an opaque foreground, background, and all 16 terminal colors."
@@ -2651,26 +2636,26 @@ msgctxt "@info"
 msgid "Choose opaque text, background, and terminal colors."
 msgstr "נא לבחור חזית ורקע אטומים ואת כל 16 צבעי המסוף."
 
-#: src/settings/TerminalPaletteModel.cpp:369
+#: src/settings/TerminalPaletteModel.cpp:373
 #, kde-format
 msgctxt "@info"
 msgid "This color scheme cannot be overwritten. Create a new copy instead."
 msgstr "לא ניתן לדרוש את ערכת הצבעים. אפשר ליצור עותק חדש במקום."
 
-#: src/settings/TerminalPaletteModel.cpp:420
+#: src/settings/TerminalPaletteModel.cpp:426
 #, kde-format
 msgctxt "@info"
 msgid "The color scheme could not be saved."
 msgstr "לא ניתן לשמור את ערכת הצבעים."
 
-#: src/settings/TerminalPaletteModel.cpp:438
+#: src/settings/TerminalPaletteModel.cpp:444
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Enter a color scheme name of 1 to 80 characters without control characters."
 msgstr "נא למלא שם לערכת הצבעים באורך שבין 1 ל־80 תווים ללא תווי בקרה."
 
-#: src/settings/TerminalPaletteModel.cpp:451
+#: src/settings/TerminalPaletteModel.cpp:457
 #, kde-format
 msgctxt "@info"
 msgid "A color scheme with this name already exists. Choose another name."
@@ -2753,12 +2738,10 @@ msgid "Open Folder With…"
 msgstr ""
 
 #: src/ui/LinkActions.cpp:129
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open With…"
-msgstr "פתיחת קישור…"
+msgstr "פתיחה עם…"
 
 #: src/ui/LinkActions.cpp:131
 #, kde-format
@@ -2767,20 +2750,16 @@ msgid "Open Folder With"
 msgstr ""
 
 #: src/ui/LinkActions.cpp:131
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Open With"
-msgstr "פתיחת קישור"
+msgstr "פתיחה עם"
 
 #: src/ui/LinkActions.cpp:132
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Application"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Other Application…"
-msgstr "יישום"
+msgstr "יישום אחר…"
 
 #: src/ui/SettingsDialog.cpp:35
 #, kde-format

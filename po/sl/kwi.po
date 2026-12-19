@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:10+0000\n"
-"PO-Revision-Date: 2026-12-16 09:57+0100\n"
+"PO-Revision-Date: 2026-12-18 08:38+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: \n"
 "Language: sl\n"
@@ -1516,17 +1516,13 @@ msgid "Faint Background"
 msgstr "Bledo ozadje"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:407
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Cursor"
+#, kde-format
 msgctxt "@label:color"
 msgid "Cursor:"
-msgstr "Kazalec"
+msgstr "Kazalec:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:409
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Cursor"
+#, kde-format
 msgctxt "@label:color"
 msgid "Cursor"
 msgstr "Kazalec"
@@ -1535,13 +1531,13 @@ msgstr "Kazalec"
 #, kde-format
 msgctxt "@label:color"
 msgid "Text under cursor:"
-msgstr ""
+msgstr "Besedilo pod kazalcem:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:419
 #, kde-format
 msgctxt "@label:color"
 msgid "Text Under Cursor"
-msgstr ""
+msgstr "Besedilo pod kazalcem"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:427
 #, kde-format

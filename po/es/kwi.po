@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:10+0000\n"
-"PO-Revision-Date: 2026-12-17 16:15+0100\n"
+"PO-Revision-Date: 2026-12-18 22:05+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -1521,17 +1521,13 @@ msgid "Faint Background"
 msgstr "Fondo tenue"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:407
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Cursor"
+#, kde-format
 msgctxt "@label:color"
 msgid "Cursor:"
-msgstr "Cursor"
+msgstr "Cursor:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:409
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Cursor"
+#, kde-format
 msgctxt "@label:color"
 msgid "Cursor"
 msgstr "Cursor"
@@ -1540,13 +1536,13 @@ msgstr "Cursor"
 #, kde-format
 msgctxt "@label:color"
 msgid "Text under cursor:"
-msgstr ""
+msgstr "Texto bajo el cursor:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:419
 #, kde-format
 msgctxt "@label:color"
 msgid "Text Under Cursor"
-msgstr ""
+msgstr "Texto bajo el cursor"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:427
 #, kde-format

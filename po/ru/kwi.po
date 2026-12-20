@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:10+0000\n"
-"PO-Revision-Date: 2026-12-18 07:47+0200\n"
+"PO-Revision-Date: 2026-12-19 22:59+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -225,7 +225,7 @@ msgstr "Предустановки"
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr "Области"
+msgstr "Створки"
 
 #: src/declarative/ActionDefinitions.qml:62
 #, kde-format
@@ -249,67 +249,67 @@ msgstr "Разделить автоматически"
 #, kde-format
 msgctxt "@action"
 msgid "Close Pane"
-msgstr "Закрыть область"
+msgstr "Закрыть створку"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
 msgid "Maximize Pane"
-msgstr "Развернуть область"
+msgstr "Развернуть створку"
 
 #: src/declarative/ActionDefinitions.qml:67
 #, kde-format
 msgctxt "@action"
 msgid "Equalize Panes"
-msgstr "Выровнять размеры областей"
+msgstr "Выровнять размеры створок"
 
 #: src/declarative/ActionDefinitions.qml:68
 #, kde-format
 msgctxt "@action"
 msgid "Detach Pane"
-msgstr "Отделить область"
+msgstr "Отделить створку"
 
 #: src/declarative/ActionDefinitions.qml:69
 #, kde-format
 msgctxt "@action"
 msgid "Move Pane to New Tab"
-msgstr "Переместить область в новую вкладку"
+msgstr "Переместить створку в новую вкладку"
 
 #: src/declarative/ActionDefinitions.qml:70
 #, kde-format
 msgctxt "@action"
 msgid "Next Pane"
-msgstr "Следующая область"
+msgstr "Следующая створка"
 
 #: src/declarative/ActionDefinitions.qml:71
 #, kde-format
 msgctxt "@action"
 msgid "Previous Pane"
-msgstr "Предыдущая область"
+msgstr "Предыдущая створка"
 
 #: src/declarative/ActionDefinitions.qml:72
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Left"
-msgstr "Перейти к области слева"
+msgstr "Перейти к створке слева"
 
 #: src/declarative/ActionDefinitions.qml:73
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Right"
-msgstr "Перейти к области справа"
+msgstr "Перейти к створке справа"
 
 #: src/declarative/ActionDefinitions.qml:74
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Up"
-msgstr "Перейти к области сверху"
+msgstr "Перейти к створке сверху"
 
 #: src/declarative/ActionDefinitions.qml:75
 #, kde-format
 msgctxt "@action"
 msgid "Focus Pane Down"
-msgstr "Перейти к области снизу"
+msgstr "Перейти к створке снизу"
 
 #: src/declarative/ActionDefinitions.qml:76
 #, kde-format
@@ -537,7 +537,7 @@ msgstr "Вывод"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr "Области"
+msgstr "Створки"
 
 #: src/declarative/Main.qml:894
 #, kde-format
@@ -813,25 +813,25 @@ msgstr "Процесс завершён."
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr "Восстановить области"
+msgstr "Восстановить створки"
 
 #: src/declarative/PaneHeader.qml:133
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr "Развернуть область"
+msgstr "Развернуть створку"
 
 #: src/declarative/PaneHeader.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr "Параметры области"
+msgstr "Параметры створки"
 
 #: src/declarative/PaneHeader.qml:181
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
-msgstr "Закрыть область"
+msgstr "Закрыть створку"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -1086,7 +1086,7 @@ msgstr "Показывать значки состояния"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr "Показывать заголовки областей"
+msgstr "Показывать заголовки створок"
 
 #: src/declarative/settings/AppearanceSettings.qml:430
 #, kde-format
@@ -2391,7 +2391,7 @@ msgstr "Открыть окно в полноэкранном режиме."
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr "Разделить целевую область (%1)."
+msgstr "Разделить целевую створку (%1)."
 
 #: src/main.cpp:158
 #, kde-format
@@ -2402,7 +2402,7 @@ msgstr "направление"
 #: src/main.cpp:160
 #, kde-format
 msgid "Target the pane identified by %1."
-msgstr "Указать целевую область по идентификатору %1."
+msgstr "Указать целевую створку по идентификатору %1."
 
 #: src/main.cpp:161
 #, kde-format
@@ -2803,4 +2803,4 @@ msgstr "Предустановка терминала %1 недоступна."
 #: src/WindowManager.cpp:757
 #, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "Целевая область терминала больше недоступна."
+msgstr "Целевая створка терминала больше недоступна."

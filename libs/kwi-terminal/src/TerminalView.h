@@ -549,7 +549,7 @@ private:
     static constexpr qreal Padding{1};
 
     void changeSession(Session *newSession);
-    int wheelSteps(QPoint pixelDelta, QPoint angleDelta, int stepsPerNotch);
+    QPoint wheelSteps(QPoint pixelDelta, QPoint angleDelta, bool mouseReporting);
 
     friend class TerminalAccessible;
     static void installAccessibility();
@@ -621,9 +621,10 @@ private:
     qreal m_pointSize{0};
     qreal m_backgroundOpacity{1};
 
-    qreal m_wheelAngleRemainder{0};
-    qreal m_wheelPixelRemainder{0};
+    QPointF m_wheelAngleRemainder;
+    QPointF m_wheelPixelRemainder;
     qreal m_zoomWheelRemainder{0};
+    bool m_wheelReportsMouse{false};
     int m_wheelStepsPerNotch{0};
     QSet<quint64> m_pressedKeys;
 

@@ -33,6 +33,7 @@
 #include <QQuickItem>
 #include <QQuickWindow>
 #include <QRectF>
+#include <QScopeGuard>
 #include <QSignalSpy>
 #include <QSizeF>
 #include <QString>
@@ -170,6 +171,9 @@ private Q_SLOTS:
     void reportsMouseTrackingModes();
     void mouseShiftCapture_data();
     void mouseShiftCapture();
+    void reportsWheelDirections_data();
+    void reportsWheelDirections();
+    void wheelReportsDropLocalRemainders();
     void alternateScrollHonorsMode();
     void readOnlyBlocksWheelInput();
     void linkHoverAndActivation();
@@ -503,6 +507,64 @@ void TerminalInputTest::mouseShiftCapture()
     fixture.session.feed("\x1b[5n");
     const QByteArray expected{capture ? "\x1b[<4;1;1M\x1b[<36;2;1M\x1b[<4;2;1m\x1b[<39;3;1M\x1b[<6;1;1M\x1b[<6;1;1m\x1b[<68;1;1M\x1b[0n" : "\x1b[0n"};
     QTRY_COMPARE(fixture.captured(), expected);
+}
+
+void TerminalInputTest::reportsWheelDirections_data()
+{
+    QTest::addColumn<QPoint>("notches");
+    QTest::addColumn<QPoint>("cells");
+    QTest::addColumn<QByteArray>("expected");
+    QTest::newRow("angle-up") << QPoint(0, 1) << QPoint() << QByteArray("\x1b[<64;1;1M");
+    QTest::newRow("angle-down") << QPoint(0, -1) << QPoint() << QByteArray("\x1b[<65;1;1M");
+    QTest::newRow("angle-left") << QPoint(1, 0) << QPoint() << QByteArray("\x1b[<66;1;1M");
+    QTest::newRow("angle-right") << QPoint(-1, 0) << QPoint() << QByteArray("\x1b[<67;1;1M");
+    QTest::newRow("angle-diagonal") << QPoint(-1, 1) << QPoint() << QByteArray("\x1b[<64;1;1M\x1b[<67;1;1M");
+    QTest::newRow("pixel-up") << QPoint() << QPoint(0, 1) << QByteArray("\x1b[<64;1;1M");
+    QTest::newRow("pixel-left") << QPoint() << QPoint(1, 0) << QByteArray("\x1b[<66;1;1M");
+    QTest::newRow("pixel-right") << QPoint() << QPoint(-1, 0) << QByteArray("\x1b[<67;1;1M");
+}
+
+// Wheel movement on both axes reaches mouse-tracking children, with partial steps accumulating across events.
+void TerminalInputTest::reportsWheelDirections()
+{
+    QFETCH(QPoint, notches);
+    QFETCH(QPoint, cells);
+    QFETCH(QByteArray, expected);
+    InputFixture fixture;
+    QVERIFY(fixture.start());
+    fixture.session.feed("\x1b[?1000h\x1b[?1006h");
+    const QSizeF cell{fixture.view.inputMethodQuery(Qt::ImCursorRectangle).toRectF().size()};
+    const QPoint pixels{cells.x() * qCeil(cell.width()), cells.y() * qCeil(cell.height())};
+    const QPoint halfPixels{pixels.x() / 2, pixels.y() / 2};
+
+    // Neither half is a full step, so only their sum may produce a report.
+    fixture.wheel(halfPixels, notches * 60);
+    fixture.session.send("-");
+    fixture.wheel(pixels - halfPixels, notches * 60);
+    fixture.session.send("!");
+    QTRY_VERIFY(fixture.captured().endsWith('!'));
+    QCOMPARE(fixture.captured(), '-' + expected + '!');
+}
+
+// Partial steps scrolled locally don't complete a wheel report once mouse tracking starts.
+void TerminalInputTest::wheelReportsDropLocalRemainders()
+{
+    auto *hints = QGuiApplication::styleHints();
+    const int previousLines = hints->wheelScrollLines();
+    const auto restoreLines = qScopeGuard([hints, previousLines] {
+        hints->setWheelScrollLines(previousLines);
+    });
+    hints->setWheelScrollLines(1);
+
+    InputFixture fixture;
+    QVERIFY(fixture.start());
+    const QSizeF cell{fixture.view.inputMethodQuery(Qt::ImCursorRectangle).toRectF().size()};
+    const QPoint half{qCeil(cell.width() / 2), qCeil(cell.height() / 2)};
+    fixture.wheel(half, {});
+    fixture.session.feed("\x1b[?1000h\x1b[?1006h");
+    fixture.wheel(half, {});
+    fixture.session.send("!");
+    QTRY_COMPARE(fixture.captured(), QByteArray("!"));
 }
 
 // Wheel events produce cursor keys on the alternate screen only when alternate scrolling is enabled.

@@ -339,8 +339,8 @@ void TerminalView::changeSession(Session *newSession)
     m_selectionScrollTimer.stop();
     updateHoveredLink({}, Qt::NoModifier);
     m_dragPending = false;
-    m_wheelAngleRemainder = 0;
-    m_wheelPixelRemainder = 0;
+    m_wheelAngleRemainder = {};
+    m_wheelPixelRemainder = {};
     m_zoomWheelRemainder = 0;
 
     if (m_session) {
@@ -1302,13 +1302,13 @@ void TerminalView::scrollHistory(QPoint pixelDelta, QPoint angleDelta, Qt::Keybo
 
     if (modifiers.testFlag(Qt::ShiftModifier)) {
         // Match QScrollBar: cap at one page per event and discard fractional rows.
-        m_wheelAngleRemainder = 0;
-        m_wheelPixelRemainder = 0;
+        m_wheelAngleRemainder = {};
+        m_wheelPixelRemainder = {};
         m_zoomWheelRemainder = 0;
         const qreal pages{qBound(-1.0, angleDelta.y() / 120.0, 1.0)};
         rows = int(pages * m_frame.rows.size());
     } else {
-        rows = wheelSteps(pixelDelta, angleDelta, QGuiApplication::styleHints()->wheelScrollLines());
+        rows = wheelSteps(pixelDelta, angleDelta, false).y();
     }
 
     if (rows != 0) {
@@ -2002,29 +2002,33 @@ void TerminalView::hoverLeaveEvent(QHoverEvent *event)
     event->accept();
 }
 
-int TerminalView::wheelSteps(QPoint pixelDelta, QPoint angleDelta, int stepsPerNotch)
+QPoint TerminalView::wheelSteps(QPoint pixelDelta, QPoint angleDelta, bool mouseReporting)
 {
     m_zoomWheelRemainder = 0;
+    const int stepsPerNotch{mouseReporting ? 1 : QGuiApplication::styleHints()->wheelScrollLines()};
+
+    if (m_wheelReportsMouse != mouseReporting || m_wheelStepsPerNotch != stepsPerNotch) {
+        m_wheelAngleRemainder = {};
+        m_wheelPixelRemainder = {};
+        m_wheelReportsMouse = mouseReporting;
+        m_wheelStepsPerNotch = stepsPerNotch;
+    }
 
     if (!angleDelta.isNull()) {
-        m_wheelPixelRemainder = 0;
+        m_wheelPixelRemainder = {};
 
-        // History rows and protocol wheel reports have different step sizes.
-        if (m_wheelStepsPerNotch != stepsPerNotch) {
-            m_wheelAngleRemainder = 0;
-            m_wheelStepsPerNotch = stepsPerNotch;
-        }
-
-        return accumulateWheelSteps(qreal(angleDelta.y()) * stepsPerNotch, 120, m_wheelAngleRemainder);
+        return {accumulateWheelSteps(qreal(angleDelta.x()) * stepsPerNotch, 120, m_wheelAngleRemainder.rx()),
+                accumulateWheelSteps(qreal(angleDelta.y()) * stepsPerNotch, 120, m_wheelAngleRemainder.ry())};
     }
 
     if (!pixelDelta.isNull()) {
-        m_wheelAngleRemainder = 0;
+        m_wheelAngleRemainder = {};
 
-        return accumulateWheelSteps(pixelDelta.y(), m_cellHeight, m_wheelPixelRemainder);
+        return {accumulateWheelSteps(pixelDelta.x(), m_cellWidth, m_wheelPixelRemainder.rx()),
+                accumulateWheelSteps(pixelDelta.y(), m_cellHeight, m_wheelPixelRemainder.ry())};
     }
 
-    return 0;
+    return {};
 }
 
 void TerminalView::wheelEvent(QWheelEvent *event)
@@ -2034,8 +2038,8 @@ void TerminalView::wheelEvent(QWheelEvent *event)
     }
 
     if (event->modifiers().testFlag(Qt::ControlModifier)) {
-        m_wheelAngleRemainder = 0;
-        m_wheelPixelRemainder = 0;
+        m_wheelAngleRemainder = {};
+        m_wheelPixelRemainder = {};
         const int steps{accumulateWheelSteps(event->angleDelta().y(), 120, m_zoomWheelRemainder)};
 
         if (steps != 0) {
@@ -2048,16 +2052,20 @@ void TerminalView::wheelEvent(QWheelEvent *event)
     }
 
     if (shouldReportMouse(event->modifiers())) {
-        const int steps{wheelSteps(event->pixelDelta(), event->angleDelta(), 1)};
+        using WheelDirection = GhosttyQt::MouseEvent::WheelDirection;
+        const QPoint steps{wheelSteps(event->pixelDelta(), event->angleDelta(), true)};
 
-        for (int i{0}; i < qAbs(steps); ++i) {
-            sendMouse({.wheel = steps > 0 ? GhosttyQt::MouseEvent::WheelDirection::Up : GhosttyQt::MouseEvent::WheelDirection::Down,
-                       .modifiers = event->modifiers(),
-                       .position = event->position()});
-        }
+        const auto report = [this, event](int count, WheelDirection direction) {
+            for (int i{0}; i < count; ++i) {
+                sendMouse({.wheel = direction, .modifiers = event->modifiers(), .position = event->position()});
+            }
+        };
+
+        report(qAbs(steps.y()), steps.y() > 0 ? WheelDirection::Up : WheelDirection::Down);
+        report(qAbs(steps.x()), steps.x() > 0 ? WheelDirection::Left : WheelDirection::Right);
     } else if (!m_session->isReadOnly() && m_session->terminal()->isModeEnabled(GhosttyQt::Mode::AlternateScreen)
                && m_session->terminal()->isModeEnabled(GhosttyQt::Mode::AlternateScroll)) {
-        const int steps{wheelSteps(event->pixelDelta(), event->angleDelta(), QGuiApplication::styleHints()->wheelScrollLines())};
+        const int steps{wheelSteps(event->pixelDelta(), event->angleDelta(), false).y()};
 
         for (int i{0}; i < qAbs(steps); ++i) {
             QKeyEvent key(QEvent::KeyPress, steps > 0 ? Qt::Key_Up : Qt::Key_Down, Qt::NoModifier);

@@ -495,7 +495,11 @@ void TabModel::requestCloseConfirmation(CloseScope scope, TerminalSession *sessi
     auto *tab = tabForSession(session);
     m_pendingClose = CloseRequest{m_closeRequestSerial, scope, session, tab};
 
-    Q_EMIT closeConfirmationRequested(m_pendingClose->id, scope, scope == CloseScope::Tab && tab ? tab->title() : session ? session->title() : QString());
+    if (tab && (scope == CloseScope::Tab || tab->paneCount() == 1)) {
+        Q_EMIT closeConfirmationRequested(m_pendingClose->id, CloseScope::Tab, tab->title());
+    } else {
+        Q_EMIT closeConfirmationRequested(m_pendingClose->id, scope, session ? session->title() : QString());
+    }
 }
 
 QList<QPointer<TerminalSession>> TabModel::sessionSnapshot() const

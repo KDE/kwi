@@ -1126,8 +1126,11 @@ void Part::saveOutput()
 
 void Part::showCloseConfirmation(quint64 requestId, const QString &title)
 {
-    auto *dialog =
-        new QMessageBox(QMessageBox::Warning, i18nd("kwi", "Close Running Command?"), QString{}, QMessageBox::Yes | QMessageBox::Cancel, widget()->window());
+    auto *dialog = new QMessageBox(QMessageBox::Warning,
+                                   i18ndc("kwi", "@title:window", "Close Tab?"),
+                                   QString{},
+                                   QMessageBox::Yes | QMessageBox::Cancel,
+                                   widget()->window());
     dialog->setAttribute(Qt::WA_DeleteOnClose);
 
     connect(this, &QObject::destroyed, dialog, &QObject::deleteLater);
@@ -1135,7 +1138,7 @@ void Part::showCloseConfirmation(quint64 requestId, const QString &title)
     const QFontMetrics metrics{dialog->fontMetrics()};
     const QString displayTitle{metrics.elidedText(title, Qt::ElideMiddle, metrics.averageCharWidth() * 60)};
     dialog->setText(i18nd("kwi", "Closing “%1” will stop its running command.", displayTitle));
-    dialog->button(QMessageBox::Yes)->setText(i18nd("kwi", "Close Terminal"));
+    dialog->button(QMessageBox::Yes)->setText(i18ndc("kwi", "@action:button", "Close Tab"));
     dialog->setDefaultButton(QMessageBox::Cancel);
     auto *doNotAskAgain = new QCheckBox(i18ndc("kwi", "@option:check", "Do not ask again"), dialog);
     doNotAskAgain->setEnabled(!m_settings->isConfirmCloseRunningImmutable());

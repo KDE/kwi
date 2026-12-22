@@ -115,6 +115,87 @@
   </recommends>
   <translation type="gettext">@KWI_EXECUTABLE@</translation>
   <releases>
+    <release version="0.3.0" date="2026-12-22" type="stable">
+      <description>
+        <p>Panes / Split Views:</p>
+        <ul>
+          <li>Split a pane on either axis, along with Konsole's convenient "Split Automatically" action</li>
+          <li>The semantics of the pane tree are very similar to Ghostty's, while the default shortcuts follow Konsole for converts</li>
+          <li>Panes can be re-arranged by Drag-and-Drop</li>
+          <li>Panes can be detached into separate windows</li>
+          <li>Panes or Tabs in any window can be moved/merged back into other windows as either Panes or Tabs by Drag-and-Drop</li>
+          <li>Panes can be maximized and restored</li>
+          <li>Fixed tooltips briefly reappearing after maximizing or restoring a pane</li>
+          <li>Panes can be promoted to tabs (including by Drag-and-Drop)</li>
+          <li>Panes have nice title/action header bars by default, but they can be hidden via Settings if desired</li>
+          <li>Panes can also be split from the command line, e.g. <code>kwi --split right --target "$KWI_SESSION_ID"</code>, for scripting "open in a new pane"-type workflows</li>
+        </ul>
+        <p>Terminal:</p>
+        <ul>
+          <li>The Color Scheme editor now allows editing the bold foreground color from Konsole color schemes (addresses feature request #530044)</li>
+          <li>Fixed a text rendering regression in 0.2.0 that could distort certain glyphs, and also improved rendering at fractional scales for certain cases (fixes bug #530057)</li>
+          <li>Fixed dragging the scrollbar slowly with Qt 6.12.1 and later (fixes bug #530031)</li>
+          <li>Improved text selection behavior on double- and triple-clicks, generally more closely matching what either Konsole or Ghostty do. This makes it much easier to select e.g. links, MAC addresses and IPv6 addresses. Further clicks alternate between word and line selection</li>
+          <li>Dragging after a double-click now extends the selection by whole words or links</li>
+          <li>Fixed selections getting out of sync with the terminal contents when scrolling or redrawing</li>
+          <li>Fixed link detection across shell prompts and at the edges of the visible terminal area</li>
+          <li>It's now possible to specify OpenType font features via the Settings dialog (a large part of feature request #528286)</li>
+          <li>The <code>Open With</code> actions in the context menu of file and folder links now prominently feature the default app and list other relevant apps in a sub-menu (feature request #530061)</li>
+          <li>Kwi's default ANSI colors for light and dark backgrounds (used with the automatic "System" color scheme, or as fallbacks by partial color schemes) have been tweaked and much improved, making especially the light variant much less garish</li>
+          <li>Color schemes now let you change the colors for the text cursor and its background (or stick with the automatic default behavior of adopting the text foreground color)</li>
+          <li>Added two new high-contrast color schemes, Forge Light High Contrast and Forge Dark High Contrast, derived from GitHub's high-contrast VS Code themes (feature request #530172)</li>
+          <li>Thanks to a new API in libghostty-vt v1.1.0, Kwi will now honor application requests to receive Shift+mouse events instead of consuming them itself</li>
+          <li>Kwi now passes horizontal scrolling on to terminal applications that ask for mouse events, e.g. Neovim</li>
+        </ul>
+        <p>Tabs:</p>
+        <ul>
+          <li>Made tab buttons Fitts' Law-compatible for those of you who hide the window title bar (fixes bug #528546)</li>
+          <li>The confirmation dialog now makes it clear whether you're closing a tab or just one of its panes (fixes bug #530729)</li>
+        </ul>
+        <p>Keyboard shortcuts:</p>
+        <ul>
+          <li>It's now possible to assign keyboard shortcuts to Presets, opening a new tab with the specific Preset when invoked (feature request #530289)</li>
+          <li>Ctrl+= has been added as the alternative default shortcut for <code>Zoom In</code>, matching Konsole (feature request #530263)</li>
+        </ul>
+        <p>Other UI:</p>
+        <ul>
+          <li>Several improvements to address "gaps" that could appear at certain fractional scales and window heights (user-reported on Matrix)</li>
+          <li>Fixed the incorrect position of the Defaults button in the Settings dialog (fixes bug #530365)</li>
+          <li>All popup dialogs now consistently use the Kirigami default animations</li>
+          <li>Fixed a crash when changing the default Preset in certain situations</li>
+          <li>The font picker now shows the actual font used when the configured font name is an alias</li>
+        </ul>
+        <p>Performance:</p>
+        <ul>
+          <li>Exporting history got around 25% faster</li>
+          <li>Minor startup speed improvements by avoiding some unnecessary I/O work</li>
+        </ul>
+        <p>Dependencies:</p>
+        <ul>
+          <li>Kwi now requires libghostty-vt v1.1.0, also included in the Flatpak builds</li>
+        </ul>
+        <p>Project bits:</p>
+        <ul>
+          <li>Flatpak builds now list KDE as Kwi's author, making it easier to find Kwi among the other KDE apps</li>
+          <li>Kwi's KConfigXT schema file is now named after the application, as it gets installed into a shared namespace</li>
+          <li>Build system improvements to fix an RPATH warning in Fedora packaging</li>
+          <li>Cleaned up the licensing of automated tests</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=530044">530044</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=530057">530057</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=530031">530031</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=528286">528286</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=530061">530061</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=530172">530172</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=528546">528546</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=530729">530729</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=530289">530289</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=530263">530263</issue>
+        <issue url="https://bugs.kde.org/show_bug.cgi?id=530365">530365</issue>
+      </issues>
+    </release>
     <release version="0.2.0" date="2026-12-07" type="stable">
       <description>
         <p>Terminal:</p>

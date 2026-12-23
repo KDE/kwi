@@ -131,6 +131,26 @@
           <li>Panes can also be split from the command line, e.g. <code>kwi --split right --target "$KWI_SESSION_ID"</code>, for scripting "open in a new pane"-type workflows</li>
         </ul>
         <p>Terminal:</p>
+        <p xml:lang="ar">الطرفية:</p>
+        <p xml:lang="ca">Terminal:</p>
+        <p xml:lang="cs">Terminál:</p>
+        <p xml:lang="es">Terminal:</p>
+        <p xml:lang="it">Terminale:</p>
+        <p xml:lang="ka">ტერმინალი:</p>
+        <p xml:lang="lv">Terminālis:</p>
+        <p xml:lang="nl">Terminal:</p>
+        <p xml:lang="pt-BR">Terminal:</p>
+        <p xml:lang="ru">Терминал:</p>
+        <p xml:lang="sk">Terminál:</p>
+        <p xml:lang="sl">Terminal:</p>
+        <p xml:lang="sr">Терминал:</p>
+        <p xml:lang="sr-Latn">Terminal:</p>
+        <p xml:lang="sr-ijekavian">Терминал:</p>
+        <p xml:lang="sr-ijekavianlatin">Terminal:</p>
+        <p xml:lang="tr">Uçbirim:</p>
+        <p xml:lang="uk">Термінал:</p>
+        <p xml:lang="zh-CN">终端：</p>
+        <p xml:lang="zh-TW">終端機：</p>
         <ul>
           <li>The Color Scheme editor now allows editing the bold foreground color from Konsole color schemes (addresses feature request #530044)</li>
           <li>Fixed a text rendering regression in 0.2.0 that could distort certain glyphs, and also improved rendering at fractional scales for certain cases (fixes bug #530057)</li>
@@ -148,6 +168,26 @@
           <li>Kwi now passes horizontal scrolling on to terminal applications that ask for mouse events, e.g. Neovim</li>
         </ul>
         <p>Tabs:</p>
+        <p xml:lang="ar">التبويبات:</p>
+        <p xml:lang="ca">Pestanyes:</p>
+        <p xml:lang="cs">Karty:</p>
+        <p xml:lang="es">Pestañas:</p>
+        <p xml:lang="it">Schede:</p>
+        <p xml:lang="ka">ჩანართები:</p>
+        <p xml:lang="lv">Cilnes:</p>
+        <p xml:lang="nl">Tabbladen:</p>
+        <p xml:lang="pt-BR">Abas:</p>
+        <p xml:lang="ru">Вкладки:</p>
+        <p xml:lang="sk">Karty:</p>
+        <p xml:lang="sl">Zavihki:</p>
+        <p xml:lang="sr">Језичци:</p>
+        <p xml:lang="sr-Latn">Jezičci:</p>
+        <p xml:lang="sr-ijekavian">Језичци:</p>
+        <p xml:lang="sr-ijekavianlatin">Jezičci:</p>
+        <p xml:lang="tr">Sekmeler:</p>
+        <p xml:lang="uk">Вкладки:</p>
+        <p xml:lang="zh-CN">标签页：</p>
+        <p xml:lang="zh-TW">分頁：</p>
         <ul>
           <li>Made tab buttons Fitts' Law-compatible for those of you who hide the window title bar (fixes bug #528546)</li>
           <li>The confirmation dialog now makes it clear whether you're closing a tab or just one of its panes (fixes bug #530729)</li>
@@ -171,10 +211,50 @@
           <li>Minor startup speed improvements by avoiding some unnecessary I/O work</li>
         </ul>
         <p>Dependencies:</p>
+        <p xml:lang="ar">الاعتماديات:</p>
+        <p xml:lang="ca">Dependències:</p>
+        <p xml:lang="cs">Závislosti:</p>
+        <p xml:lang="es">Dependencias:</p>
+        <p xml:lang="it">Dipendenze:</p>
+        <p xml:lang="ka">დამოკიდებულებები:</p>
+        <p xml:lang="lv">Atkarības:</p>
+        <p xml:lang="nl">Afhankelijkheden:</p>
+        <p xml:lang="pt-BR">Dependências:</p>
+        <p xml:lang="ru">Зависимости:</p>
+        <p xml:lang="sk">Závislosti:</p>
+        <p xml:lang="sl">Odvisnosti:</p>
+        <p xml:lang="sr">Зависности:</p>
+        <p xml:lang="sr-Latn">Zavisnosti:</p>
+        <p xml:lang="sr-ijekavian">Зависности:</p>
+        <p xml:lang="sr-ijekavianlatin">Zavisnosti:</p>
+        <p xml:lang="tr">Bağımlılıklar:</p>
+        <p xml:lang="uk">Залежності:</p>
+        <p xml:lang="zh-CN">依赖关系：</p>
+        <p xml:lang="zh-TW">依賴關係：</p>
         <ul>
           <li>Kwi now requires libghostty-vt v1.1.0, also included in the Flatpak builds</li>
         </ul>
         <p>Project bits:</p>
+        <p xml:lang="ar">أمور المشروع:</p>
+        <p xml:lang="ca">Comentaris del projecte:</p>
+        <p xml:lang="cs">Informace o projektu:</p>
+        <p xml:lang="es">Cosas del proyecto:</p>
+        <p xml:lang="it">Elementi del progetto:</p>
+        <p xml:lang="ka">პროექტის ნაწილები:</p>
+        <p xml:lang="lv">Projekta sīkumi:</p>
+        <p xml:lang="nl">Projectonderdelen:</p>
+        <p xml:lang="pt-BR">Elementos do projeto:</p>
+        <p xml:lang="ru">О проекте:</p>
+        <p xml:lang="sk">Projekt:</p>
+        <p xml:lang="sl">Kosi projekta:</p>
+        <p xml:lang="sr">Пројекат:</p>
+        <p xml:lang="sr-Latn">Projekat:</p>
+        <p xml:lang="sr-ijekavian">Пројекат:</p>
+        <p xml:lang="sr-ijekavianlatin">Projekat:</p>
+        <p xml:lang="tr">Proje haberleri:</p>
+        <p xml:lang="uk">Елементи проєкту:</p>
+        <p xml:lang="zh-CN">项目管理杂项：</p>
+        <p xml:lang="zh-TW">專案本身的變化：</p>
         <ul>
           <li>Flatpak builds now list KDE as Kwi's author, making it easier to find Kwi among the other KDE apps</li>
           <li>Kwi's KConfigXT schema file is now named after the application, as it gets installed into a shared namespace</li>

@@ -16,7 +16,6 @@
 #include <QSGClipNode>
 #include <QSGGeometryNode>
 #include <QSGMaterialShader>
-#include <QSGRectangleNode>
 #include <QSGTransformNode>
 #include <QSGVertexColorMaterial>
 #include <QVector>
@@ -162,17 +161,23 @@ bool useSubpixel(const QSGMaterialShader::RenderState &state, const AtlasMateria
     return isTranslation(state.modelViewMatrix());
 }
 
-bool AtlasShader::updateUniformData(RenderState &state, QSGMaterial *material, QSGMaterial *oldMaterial)
+bool updateMatrices(QSGMaterialShader::RenderState &state)
 {
-    bool changed{false};
-    auto *buffer = state.uniformData();
-
-    if (state.isMatrixDirty()) {
-        std::memcpy(buffer->data(), state.modelViewMatrix().constData(), 64);
-        std::memcpy(buffer->data() + 64, state.projectionMatrix().constData(), 64);
-        changed = true;
+    if (!state.isMatrixDirty()) {
+        return false;
     }
 
+    auto *buffer = state.uniformData();
+    std::memcpy(buffer->data(), state.modelViewMatrix().constData(), 64);
+    std::memcpy(buffer->data() + 64, state.projectionMatrix().constData(), 64);
+
+    return true;
+}
+
+bool AtlasShader::updateUniformData(RenderState &state, QSGMaterial *material, QSGMaterial *oldMaterial)
+{
+    bool changed{updateMatrices(state)};
+    auto *buffer = state.uniformData();
     const auto *current = static_cast<AtlasMaterial *>(material);
 
     if (!oldMaterial || current->page != static_cast<AtlasMaterial *>(oldMaterial)->page) {
@@ -276,12 +281,72 @@ struct ColorQuad {
     QColor color;
 };
 
-void colorGeometry(QSGNode *parent, const QVector<ColorQuad> &quads, TerminalNode::Statistics *statistics)
+class BackgroundShader final : public QSGMaterialShader
 {
-    if (quads.isEmpty()) {
-        return;
+public:
+    BackgroundShader()
+    {
+        setShaderFileName(VertexStage, QStringLiteral(":/ghostty-qt-quick/shaders/background.vert.qsb"));
+        setShaderFileName(FragmentStage, QStringLiteral(":/ghostty-qt-quick/shaders/background.frag.qsb"));
     }
 
+    bool updateUniformData(RenderState &state, QSGMaterial *material, QSGMaterial *oldMaterial) override;
+};
+
+class BackgroundMaterial final : public QSGMaterial
+{
+public:
+    explicit BackgroundMaterial(const QRectF &outer = {})
+        : bounds{float(outer.left()), float(outer.top()), float(outer.right()), float(outer.bottom())}
+    {
+        setFlag(Blending);
+        setFlag(outer.isEmpty() ? RequiresFullMatrixExceptTranslate : RequiresFullMatrix);
+    }
+
+    QSGMaterialType *type() const override
+    {
+        static QSGMaterialType type;
+
+        return &type;
+    }
+
+    QSGMaterialShader *createShader(QSGRendererInterface::RenderMode) const override
+    {
+        return new BackgroundShader;
+    }
+
+    int compare(const QSGMaterial *other) const override
+    {
+        const auto &rhs = static_cast<const BackgroundMaterial *>(other)->bounds;
+
+        return bounds == rhs ? 0 : bounds < rhs ? -1 : 1;
+    }
+
+    std::array<float, 4> bounds;
+};
+
+bool BackgroundShader::updateUniformData(RenderState &state, QSGMaterial *material, QSGMaterial *oldMaterial)
+{
+    bool changed{updateMatrices(state)};
+    auto *buffer = state.uniformData();
+    const auto &bounds = static_cast<BackgroundMaterial *>(material)->bounds;
+
+    if (!oldMaterial || bounds != static_cast<BackgroundMaterial *>(oldMaterial)->bounds) {
+        std::memcpy(buffer->data() + 128, bounds.data(), sizeof(bounds));
+        changed = true;
+    }
+
+    if (changed || state.isOpacityDirty()) {
+        const float parameters[]{state.opacity(), isTranslation(state.modelViewMatrix()) ? state.devicePixelRatio() : 0.0f};
+        std::memcpy(buffer->data() + 144, parameters, sizeof(parameters));
+        changed = true;
+    }
+
+    return changed;
+}
+
+QSGGeometryNode *colorNode(const QVector<ColorQuad> &quads, QSGMaterial *material, TerminalNode::Statistics *statistics)
+{
     auto *node = new QSGGeometryNode;
     auto *geometry = new QSGGeometry(QSGGeometry::defaultAttributes_ColoredPoint2D(), quads.size() * 6);
     geometry->setDrawingMode(QSGGeometry::DrawTriangles);
@@ -304,12 +369,20 @@ void colorGeometry(QSGNode *parent, const QVector<ColorQuad> &quads, TerminalNod
 
     node->setGeometry(geometry);
     node->setFlag(QSGNode::OwnsGeometry);
-    node->setMaterial(new QSGVertexColorMaterial);
+    node->setMaterial(material);
     node->setFlag(QSGNode::OwnsMaterial);
-    parent->appendChildNode(node);
 
     if (statistics) {
         statistics->geometryBytes += quads.size() * 6 * sizeof(QSGGeometry::ColoredPoint2D);
+    }
+
+    return node;
+}
+
+void colorGeometry(QSGNode *parent, const QVector<ColorQuad> &quads, TerminalNode::Statistics *statistics)
+{
+    if (!quads.isEmpty()) {
+        parent->appendChildNode(colorNode(quads, new QSGVertexColorMaterial, statistics));
     }
 }
 
@@ -532,10 +605,8 @@ public:
         , statistics{collectStatistics ? std::optional{Statistics{}} : std::nullopt}
         , atlas{std::make_unique<GlyphAtlas>(window, statistics ? &statistics->rasterizedGlyphs : nullptr)}
     {
-        for (auto *&padding : background) {
-            padding = window->createRectangleNode();
-            node->appendChildNode(padding);
-        }
+        padding = new QSGNode;
+        node->appendChildNode(padding);
 
         // Make backgrounds and padding meet outside the grid clip to avoid scissor gaps.
         defaultBackground = new QSGNode;
@@ -574,7 +645,8 @@ public:
     };
 
     QQuickWindow *window;
-    std::array<QSGRectangleNode *, 4> background;
+    QSGNode *padding;
+    QRectF paddingGrid;
     QSGClipNode *clip;
     QSGNode *defaultBackground{nullptr};
     QSGClipNode *belowBackground{nullptr};
@@ -836,10 +908,12 @@ public:
             }
         }
 
-        colorGeometry(row.background, backgrounds, statistics ? &*statistics : nullptr);
+        if (!backgrounds.isEmpty()) {
+            row.background->appendChildNode(colorNode(backgrounds, new BackgroundMaterial, statistics ? &*statistics : nullptr));
+        }
 
-        if (row.base) {
-            colorGeometry(row.base, defaults, statistics ? &*statistics : nullptr);
+        if (!defaults.isEmpty()) {
+            row.base->appendChildNode(colorNode(defaults, new BackgroundMaterial, statistics ? &*statistics : nullptr));
         }
     }
 
@@ -1149,14 +1223,13 @@ void TerminalNode::prepare(const Frame &frame, const Options &options)
         || options.cursorBlinkVisible != d->options.cursorBlinkVisible || options.preedit.isEmpty() != d->options.preedit.isEmpty();
     const bool blinkChanged{options.textBlinkVisible != d->options.textBlinkVisible};
     const bool positionChanged{options.contentRect != d->options.contentRect};
+    const bool paddingChanged{appearanceChanged || options.rect != d->options.rect};
     const bool imagesChanged{fontChanged || terminalChanged || positionChanged || frame.cellPixels != d->frame.cellPixels
                              || frame.imagesGeneration != d->frame.imagesGeneration};
     const bool preeditChanged = appearanceChanged || cursorChanged || positionChanged || frame.columns != d->frame.columns
         || frame.rows.size() != d->frame.rows.size() || options.preedit != d->options.preedit || options.preeditAttributes != d->options.preeditAttributes;
     d->frame = frame;
     d->options = options;
-    QColor background{frame.background};
-    background.setAlphaF(qBound(qreal(0), options.backgroundOpacity, qreal(1)));
     setClipRect(d->clip, options.contentRect.intersected(options.rect));
     setClipRect(d->belowBackground, options.contentRect.intersected(options.rect));
 
@@ -1180,16 +1253,25 @@ void TerminalNode::prepare(const Frame &frame, const Options &options)
         QRectF(options.contentRect.topLeft(), QSizeF(frame.columns * d->metrics.cellSize.width(), frame.rows.size() * d->metrics.cellSize.height()))
             .intersected(options.contentRect)
             .intersected(options.rect);
-    const std::array<QRectF, 4> padding = grid.isEmpty()
-        ? std::array<QRectF, 4>{options.rect, {}, {}, {}}
-        : std::array<QRectF, 4>{QRectF(options.rect.left(), options.rect.top(), options.rect.width(), grid.top() - options.rect.top()),
-                                QRectF(options.rect.left(), grid.bottom(), options.rect.width(), options.rect.bottom() - grid.bottom()),
-                                QRectF(options.rect.left(), grid.top(), grid.left() - options.rect.left(), grid.height()),
-                                QRectF(grid.right(), grid.top(), options.rect.right() - grid.right(), grid.height())};
 
-    for (size_t i{0}; i < padding.size(); ++i) {
-        d->background[i]->setRect(padding[i]);
-        d->background[i]->setColor(background);
+    if (paddingChanged || grid != d->paddingGrid) {
+        d->paddingGrid = grid;
+        clearChildren(d->padding);
+        const QRectF &rect = options.rect;
+        QColor background{frame.background};
+        background.setAlphaF(qBound(qreal(0), options.backgroundOpacity, qreal(1)));
+        QVector<ColorQuad> padding;
+
+        if (grid.isEmpty()) {
+            padding.append({rect, background});
+        } else {
+            padding = {{{rect.left(), rect.top(), rect.width(), grid.top() - rect.top()}, background},
+                       {{rect.left(), grid.bottom(), rect.width(), rect.bottom() - grid.bottom()}, background},
+                       {{rect.left(), grid.top(), grid.left() - rect.left(), grid.height()}, background},
+                       {{grid.right(), grid.top(), rect.right() - grid.right(), grid.height()}, background}};
+        }
+
+        d->padding->appendChildNode(colorNode(padding, new BackgroundMaterial(rect), d->statistics ? &*d->statistics : nullptr));
     }
 
     d->atlas->beginFrame();

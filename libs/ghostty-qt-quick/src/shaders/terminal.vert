@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
 
 #version 440
+#extension GL_GOOGLE_include_directive : require
 
 layout(location = 0) in vec2 position;
 layout(location = 1) in vec2 texcoord;
@@ -20,13 +21,7 @@ layout(std140, binding = 0) uniform Uniforms {
     vec2 atlasSize;
 } uniforms;
 
-vec2 pixelPosition(vec2 position) {
-    vec2 subpixel = position * 64.0;
-    // Allow for float roundoff from transforms at 1/64-pixel rounding boundaries.
-    const float epsilon = 1.1920929e-7;
-    vec2 error = abs(subpixel) * (4.0 * epsilon);
-    return floor(floor(subpixel + 0.5 + error) / 64.0 + 0.5);
-}
+#include "pixelposition.glsl"
 
 void main() {
     vec4 devicePosition = uniforms.modelView * vec4(position, 0.0, 1.0);

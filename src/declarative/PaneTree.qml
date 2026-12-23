@@ -39,7 +39,8 @@ Item {
     component BranchView: Controls.SplitView {
         id: control
 
-        readonly property real handleThickness: 1
+        readonly property real dpr: Window.window ? Window.window.devicePixelRatio : Screen.devicePixelRatio
+        readonly property real handleThickness: Math.max(1, Math.floor(dpr)) / dpr
         readonly property real minimumWidth: orientation === Qt.Horizontal ? first.minimumWidth + second.minimumWidth + handleThickness : Math.max(first.minimumWidth, second.minimumWidth)
         readonly property real minimumHeight: orientation === Qt.Vertical ? first.minimumHeight + second.minimumHeight + handleThickness : Math.max(first.minimumHeight, second.minimumHeight)
 
@@ -49,10 +50,11 @@ Item {
             id: divider
 
             readonly property bool horizontal: control.orientation === Qt.Horizontal
+            readonly property bool highlighted: Controls.SplitHandle.hovered || Controls.SplitHandle.pressed
 
             implicitWidth: control.handleThickness
             implicitHeight: control.handleThickness
-            color: Kirigami.Theme.backgroundColor
+            color: highlighted ? Kirigami.Theme.highlightColor : Kirigami.Theme.backgroundColor
             Kirigami.Theme.colorSet: Kirigami.Theme.Window
             Kirigami.Theme.inherit: false
             Accessible.ignored: true
@@ -65,25 +67,18 @@ Item {
             }
 
             HoverHandler {
-                margin: 2
+                margin: (5 - control.handleThickness) / 2
                 cursorShape: divider.horizontal ? Qt.SplitHCursor : Qt.SplitVCursor
             }
 
             Kirigami.Separator {
-                readonly property real dpr: Window.window ? Window.window.devicePixelRatio : Screen.devicePixelRatio
-                readonly property real thickness: Math.max(1, Math.floor(dpr)) / dpr
-
-                x: (divider.width - width) / 2
-                y: (divider.height - height) / 2
-                width: divider.horizontal ? thickness : divider.width
-                height: divider.horizontal ? divider.height : thickness
-
-                Rectangle {
-                    anchors.fill: parent
-                    color: Kirigami.Theme.highlightColor
-                    visible: divider.Controls.SplitHandle.hovered || divider.Controls.SplitHandle.pressed
-                }
+                anchors.fill: parent
+                visible: !divider.highlighted
             }
+        }
+
+        function firstPaneSize(available: real): real {
+            return Math.round((available - handleThickness) * root.node.ratio * dpr) / dpr;
         }
 
         function holderFor(pane: PaneNode): Item {
@@ -109,8 +104,8 @@ Item {
 
             Controls.SplitView.minimumWidth: minimumWidth
             Controls.SplitView.minimumHeight: minimumHeight
-            Controls.SplitView.preferredWidth: (control.availableWidth - control.handleThickness) * root.node.ratio
-            Controls.SplitView.preferredHeight: (control.availableHeight - control.handleThickness) * root.node.ratio
+            Controls.SplitView.preferredWidth: control.firstPaneSize(control.availableWidth)
+            Controls.SplitView.preferredHeight: control.firstPaneSize(control.availableHeight)
 
             Component.onCompleted: setSource(Qt.resolvedUrl("PaneTree.qml"), {
                 node: Qt.binding(() => root.node.first),

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:10+0000\n"
+"POT-Creation-Date: 2026-12-23 01:16+0000\n"
 "PO-Revision-Date: 2026-12-18 11:16+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -617,17 +617,19 @@ msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Tanco tots els terminals?"
 
-#: src/declarative/Main.qml:1624
+#: src/declarative/Main.qml:1624 src/kpart/Part.cpp:1130
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
 msgstr "Tanco la pestanya?"
 
 #: src/declarative/Main.qml:1624
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Close Pane"
 msgctxt "@title:window"
-msgid "Close Terminal?"
-msgstr "Tanco el terminal?"
+msgid "Close Pane?"
+msgstr "Tanca la subfinestra"
 
 #: src/declarative/Main.qml:1632
 #, kde-format
@@ -641,20 +643,20 @@ msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Tanca tots els terminals"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/kpart/Part.cpp:1141
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Tanca la pestanya"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/declarative/PaneHeader.qml:181
 #, kde-format
 msgctxt "@action:button"
-msgid "Close Terminal"
-msgstr "Tanca el terminal"
+msgid "Close Pane"
+msgstr "Tanca la subfinestra"
 
 #: src/declarative/Main.qml:1640 src/declarative/Main.qml:1715
-#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1140
+#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1143
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
@@ -829,12 +831,6 @@ msgstr "Maximitza la subfinestra"
 msgctxt "@action:button"
 msgid "Pane Options"
 msgstr "Opcions de subfinestra"
-
-#: src/declarative/PaneHeader.qml:181
-#, kde-format
-msgctxt "@action:button"
-msgid "Close Pane"
-msgstr "Tanca la subfinestra"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -2266,20 +2262,10 @@ msgstr "Desa la sortida del terminal"
 msgid "Text Files (*.txt)"
 msgstr "Fitxers de text (*.txt)"
 
-#: src/kpart/Part.cpp:1130
-#, kde-format
-msgid "Close Running Command?"
-msgstr "Tanco l'ordre en execució?"
-
-#: src/kpart/Part.cpp:1137
+#: src/kpart/Part.cpp:1140
 #, kde-format
 msgid "Closing “%1” will stop its running command."
 msgstr "En tancar «%1» s'aturarà l'ordre en execució."
-
-#: src/kpart/Part.cpp:1138
-#, kde-format
-msgid "Close Terminal"
-msgstr "Tanca el terminal"
 
 #: src/main.cpp:57
 #, kde-format
@@ -2800,6 +2786,20 @@ msgstr "El predefinit de terminal %1 no està disponible."
 #, kde-format
 msgid "The target terminal pane is no longer available."
 msgstr "La subfinestra de terminal de destinació ja no està disponible."
+
+#~ msgctxt "@title:window"
+#~ msgid "Close Terminal?"
+#~ msgstr "Tanco el terminal?"
+
+#~ msgctxt "@action:button"
+#~ msgid "Close Terminal"
+#~ msgstr "Tanca el terminal"
+
+#~ msgid "Close Running Command?"
+#~ msgstr "Tanco l'ordre en execució?"
+
+#~ msgid "Close Terminal"
+#~ msgstr "Tanca el terminal"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Color scheme:"

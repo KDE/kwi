@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:10+0000\n"
+"POT-Creation-Date: 2026-12-23 01:16+0000\n"
 "PO-Revision-Date: 2026-11-15 06:49+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -611,7 +611,7 @@ msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr ""
 
-#: src/declarative/Main.qml:1624
+#: src/declarative/Main.qml:1624 src/kpart/Part.cpp:1130
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
@@ -620,7 +620,7 @@ msgstr ""
 #: src/declarative/Main.qml:1624
 #, kde-format
 msgctxt "@title:window"
-msgid "Close Terminal?"
+msgid "Close Pane?"
 msgstr ""
 
 #: src/declarative/Main.qml:1632
@@ -635,20 +635,20 @@ msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr ""
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/kpart/Part.cpp:1141
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr ""
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/declarative/PaneHeader.qml:181
 #, kde-format
 msgctxt "@action:button"
-msgid "Close Terminal"
+msgid "Close Pane"
 msgstr ""
 
 #: src/declarative/Main.qml:1640 src/declarative/Main.qml:1715
-#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1140
+#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1143
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
@@ -822,12 +822,6 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
-
-#: src/declarative/PaneHeader.qml:181
-#, kde-format
-msgctxt "@action:button"
-msgid "Close Pane"
 msgstr ""
 
 #: src/declarative/SessionProgress.qml:24
@@ -2252,19 +2246,9 @@ msgstr ""
 msgid "Text Files (*.txt)"
 msgstr ""
 
-#: src/kpart/Part.cpp:1130
-#, kde-format
-msgid "Close Running Command?"
-msgstr ""
-
-#: src/kpart/Part.cpp:1137
+#: src/kpart/Part.cpp:1140
 #, kde-format
 msgid "Closing “%1” will stop its running command."
-msgstr ""
-
-#: src/kpart/Part.cpp:1138
-#, kde-format
-msgid "Close Terminal"
 msgstr ""
 
 #: src/main.cpp:57

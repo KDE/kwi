@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:10+0000\n"
+"POT-Creation-Date: 2026-12-23 01:16+0000\n"
 "PO-Revision-Date: 2026-11-20 12:50+0000\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -615,17 +615,19 @@ msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Zavrieť všetky terminály?"
 
-#: src/declarative/Main.qml:1624
+#: src/declarative/Main.qml:1624 src/kpart/Part.cpp:1130
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
 msgstr "Zavrieť kartu?"
 
 #: src/declarative/Main.qml:1624
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Close Pane"
 msgctxt "@title:window"
-msgid "Close Terminal?"
-msgstr "Zavrieť terminál?"
+msgid "Close Pane?"
+msgstr "Zavrieť panel"
 
 #: src/declarative/Main.qml:1632
 #, kde-format
@@ -639,20 +641,20 @@ msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Zavrieť všetky terminály"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/kpart/Part.cpp:1141
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Zavrieť kartu"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/declarative/PaneHeader.qml:181
 #, kde-format
 msgctxt "@action:button"
-msgid "Close Terminal"
-msgstr "Zavrieť terminál"
+msgid "Close Pane"
+msgstr "Zavrieť panel"
 
 #: src/declarative/Main.qml:1640 src/declarative/Main.qml:1715
-#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1140
+#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1143
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
@@ -828,12 +830,6 @@ msgstr "Maximalizovať panel"
 msgctxt "@action:button"
 msgid "Pane Options"
 msgstr "Možnosti panela"
-
-#: src/declarative/PaneHeader.qml:181
-#, kde-format
-msgctxt "@action:button"
-msgid "Close Pane"
-msgstr "Zavrieť panel"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -2269,20 +2265,10 @@ msgstr "Uložiť výstup terminálu"
 msgid "Text Files (*.txt)"
 msgstr "Textové súbory (*.txt)"
 
-#: src/kpart/Part.cpp:1130
-#, kde-format
-msgid "Close Running Command?"
-msgstr "Zavrieť bežiaci príkaz?"
-
-#: src/kpart/Part.cpp:1137
+#: src/kpart/Part.cpp:1140
 #, kde-format
 msgid "Closing “%1” will stop its running command."
 msgstr "Zatvorenie „%1“ zastaví jeho bežiaci príkaz."
-
-#: src/kpart/Part.cpp:1138
-#, kde-format
-msgid "Close Terminal"
-msgstr "Zavrieť terminál"
 
 #: src/main.cpp:57
 #, kde-format
@@ -2804,3 +2790,17 @@ msgstr "Predvoľba terminálu %1 nie je dostupná."
 #, kde-format
 msgid "The target terminal pane is no longer available."
 msgstr "Cieľový panel terminálu už nie je dostupný."
+
+#~ msgctxt "@title:window"
+#~ msgid "Close Terminal?"
+#~ msgstr "Zavrieť terminál?"
+
+#~ msgctxt "@action:button"
+#~ msgid "Close Terminal"
+#~ msgstr "Zavrieť terminál"
+
+#~ msgid "Close Running Command?"
+#~ msgstr "Zavrieť bežiaci príkaz?"
+
+#~ msgid "Close Terminal"
+#~ msgstr "Zavrieť terminál"

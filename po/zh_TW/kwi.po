@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:10+0000\n"
+"POT-Creation-Date: 2026-12-23 01:16+0000\n"
 "PO-Revision-Date: 2026-12-15 20:06+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -616,17 +616,19 @@ msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "要關閉所有終端機嗎？"
 
-#: src/declarative/Main.qml:1624
+#: src/declarative/Main.qml:1624 src/kpart/Part.cpp:1130
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
 msgstr "要關閉分頁嗎？"
 
 #: src/declarative/Main.qml:1624
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Close Pane"
 msgctxt "@title:window"
-msgid "Close Terminal?"
-msgstr "要關閉終端機嗎？"
+msgid "Close Pane?"
+msgstr "關閉窗格"
 
 #: src/declarative/Main.qml:1632
 #, kde-format
@@ -640,20 +642,20 @@ msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "關閉所有終端機"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/kpart/Part.cpp:1141
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "關閉分頁"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/declarative/PaneHeader.qml:181
 #, kde-format
 msgctxt "@action:button"
-msgid "Close Terminal"
-msgstr "關閉終端機"
+msgid "Close Pane"
+msgstr "關閉窗格"
 
 #: src/declarative/Main.qml:1640 src/declarative/Main.qml:1715
-#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1140
+#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1143
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
@@ -827,12 +829,6 @@ msgstr "最大化窗格"
 msgctxt "@action:button"
 msgid "Pane Options"
 msgstr "窗格選項"
-
-#: src/declarative/PaneHeader.qml:181
-#, kde-format
-msgctxt "@action:button"
-msgid "Close Pane"
-msgstr "關閉窗格"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -2262,20 +2258,10 @@ msgstr "儲存終端機輸出"
 msgid "Text Files (*.txt)"
 msgstr "文字檔 (*.txt)"
 
-#: src/kpart/Part.cpp:1130
-#, kde-format
-msgid "Close Running Command?"
-msgstr "要關閉執行中的指令嗎？"
-
-#: src/kpart/Part.cpp:1137
+#: src/kpart/Part.cpp:1140
 #, kde-format
 msgid "Closing “%1” will stop its running command."
 msgstr "關閉「%1」會終止它正在執行的指令。"
-
-#: src/kpart/Part.cpp:1138
-#, kde-format
-msgid "Close Terminal"
-msgstr "關閉終端機"
 
 #: src/main.cpp:57
 #, kde-format
@@ -2791,3 +2777,17 @@ msgstr "終端機設定檔 %1 不可用。"
 #, kde-format
 msgid "The target terminal pane is no longer available."
 msgstr "目標終端機窗格已不再可用。"
+
+#~ msgctxt "@title:window"
+#~ msgid "Close Terminal?"
+#~ msgstr "要關閉終端機嗎？"
+
+#~ msgctxt "@action:button"
+#~ msgid "Close Terminal"
+#~ msgstr "關閉終端機"
+
+#~ msgid "Close Running Command?"
+#~ msgstr "要關閉執行中的指令嗎？"
+
+#~ msgid "Close Terminal"
+#~ msgstr "關閉終端機"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:10+0000\n"
+"POT-Creation-Date: 2026-12-23 01:16+0000\n"
 "PO-Revision-Date: 2026-12-18 15:22+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -615,17 +615,19 @@ msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Закрити усі термінали?"
 
-#: src/declarative/Main.qml:1624
+#: src/declarative/Main.qml:1624 src/kpart/Part.cpp:1130
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
 msgstr "Закрити вкладку?"
 
 #: src/declarative/Main.qml:1624
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Close Pane"
 msgctxt "@title:window"
-msgid "Close Terminal?"
-msgstr "Закрити термінал?"
+msgid "Close Pane?"
+msgstr "Закрити панель"
 
 #: src/declarative/Main.qml:1632
 #, kde-format
@@ -639,20 +641,20 @@ msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Закрити усі термінали"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/kpart/Part.cpp:1141
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Закрити вкладку"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/declarative/PaneHeader.qml:181
 #, kde-format
 msgctxt "@action:button"
-msgid "Close Terminal"
-msgstr "Закрити «Термінал»"
+msgid "Close Pane"
+msgstr "Закрити панель"
 
 #: src/declarative/Main.qml:1640 src/declarative/Main.qml:1715
-#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1140
+#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1143
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
@@ -831,12 +833,6 @@ msgstr "Максимізувати панель"
 msgctxt "@action:button"
 msgid "Pane Options"
 msgstr "Параметри панелі"
-
-#: src/declarative/PaneHeader.qml:181
-#, kde-format
-msgctxt "@action:button"
-msgid "Close Pane"
-msgstr "Закрити панель"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -2272,21 +2268,11 @@ msgstr "Зберегти виведення до термінала"
 msgid "Text Files (*.txt)"
 msgstr "текстові файли (*.txt)"
 
-#: src/kpart/Part.cpp:1130
-#, kde-format
-msgid "Close Running Command?"
-msgstr "Перервати виконання поточної команди?"
-
-#: src/kpart/Part.cpp:1137
+#: src/kpart/Part.cpp:1140
 #, kde-format
 msgid "Closing “%1” will stop its running command."
 msgstr ""
 "Закриття «%1» призведе до припинення виконання відданої у ньому команди."
-
-#: src/kpart/Part.cpp:1138
-#, kde-format
-msgid "Close Terminal"
-msgstr "Закрити «Термінал»"
 
 #: src/main.cpp:57
 #, kde-format
@@ -2809,6 +2795,20 @@ msgstr "Немає доступу до шаблону термінала %1."
 #, kde-format
 msgid "The target terminal pane is no longer available."
 msgstr "Втрачено доступ до панелі термінала призначення."
+
+#~ msgctxt "@title:window"
+#~ msgid "Close Terminal?"
+#~ msgstr "Закрити термінал?"
+
+#~ msgctxt "@action:button"
+#~ msgid "Close Terminal"
+#~ msgstr "Закрити «Термінал»"
+
+#~ msgid "Close Running Command?"
+#~ msgstr "Перервати виконання поточної команди?"
+
+#~ msgid "Close Terminal"
+#~ msgstr "Закрити «Термінал»"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Color scheme:"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:10+0000\n"
+"POT-Creation-Date: 2026-12-23 01:16+0000\n"
 "PO-Revision-Date: 2026-12-18 08:41-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -612,17 +612,19 @@ msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Fechar todos os terminais?"
 
-#: src/declarative/Main.qml:1624
+#: src/declarative/Main.qml:1624 src/kpart/Part.cpp:1130
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
 msgstr "Fechar aba?"
 
 #: src/declarative/Main.qml:1624
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Close Pane"
 msgctxt "@title:window"
-msgid "Close Terminal?"
-msgstr "Fechar terminal?"
+msgid "Close Pane?"
+msgstr "Fechar painel"
 
 #: src/declarative/Main.qml:1632
 #, kde-format
@@ -636,20 +638,20 @@ msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Fechar todos os terminais"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/kpart/Part.cpp:1141
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Fechar aba"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1632 src/declarative/PaneHeader.qml:181
 #, kde-format
 msgctxt "@action:button"
-msgid "Close Terminal"
-msgstr "Fechar terminal"
+msgid "Close Pane"
+msgstr "Fechar painel"
 
 #: src/declarative/Main.qml:1640 src/declarative/Main.qml:1715
-#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1140
+#: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1143
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
@@ -825,12 +827,6 @@ msgstr "Maximizar painel"
 msgctxt "@action:button"
 msgid "Pane Options"
 msgstr "Opções do painel"
-
-#: src/declarative/PaneHeader.qml:181
-#, kde-format
-msgctxt "@action:button"
-msgid "Close Pane"
-msgstr "Fechar painel"
 
 #: src/declarative/SessionProgress.qml:24
 #, kde-format
@@ -2259,20 +2255,10 @@ msgstr "Salvar saída do terminal"
 msgid "Text Files (*.txt)"
 msgstr "Arquivos de texto (*.txt)"
 
-#: src/kpart/Part.cpp:1130
-#, kde-format
-msgid "Close Running Command?"
-msgstr "Encerrar comando em execução?"
-
-#: src/kpart/Part.cpp:1137
+#: src/kpart/Part.cpp:1140
 #, kde-format
 msgid "Closing “%1” will stop its running command."
 msgstr "Fechar “%1” interromperá o comando que está sendo executado."
-
-#: src/kpart/Part.cpp:1138
-#, kde-format
-msgid "Close Terminal"
-msgstr "Fechar terminal"
 
 #: src/main.cpp:57
 #, kde-format
@@ -2796,6 +2782,20 @@ msgstr "A predefinição %1 do terminal não está disponível."
 #, kde-format
 msgid "The target terminal pane is no longer available."
 msgstr "O painel de terminal de destino não está mais disponível."
+
+#~ msgctxt "@title:window"
+#~ msgid "Close Terminal?"
+#~ msgstr "Fechar terminal?"
+
+#~ msgctxt "@action:button"
+#~ msgid "Close Terminal"
+#~ msgstr "Fechar terminal"
+
+#~ msgid "Close Running Command?"
+#~ msgstr "Encerrar comando em execução?"
+
+#~ msgid "Close Terminal"
+#~ msgstr "Fechar terminal"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Color scheme:"

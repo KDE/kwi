@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:16+0000\n"
-"PO-Revision-Date: 2026-12-18 08:41-0300\n"
+"PO-Revision-Date: 2026-12-23 05:29-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -619,12 +619,10 @@ msgid "Close Tab?"
 msgstr "Fechar aba?"
 
 #: src/declarative/Main.qml:1624
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Pane"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Pane?"
-msgstr "Fechar painel"
+msgstr "Fechar painel?"
 
 #: src/declarative/Main.qml:1632
 #, kde-format

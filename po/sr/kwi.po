@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:16+0000\n"
-"PO-Revision-Date: 2026-12-13 15:12+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -55,12 +55,12 @@ msgstr "Тамне пастеле"
 #: schemas.cpp:8
 #, kde-format
 msgid "Forge Dark High Contrast"
-msgstr ""
+msgstr "Форџ тамни високог контраста"
 
 #: schemas.cpp:9
 #, kde-format
 msgid "Forge Light High Contrast"
-msgstr ""
+msgstr "Форџ светли високог контраста"
 
 #: schemas.cpp:10
 #, kde-format
@@ -215,9 +215,7 @@ msgid "Switch to Tab %1"
 msgstr "Пребаци на језичак %1"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Presets"
+#, kde-format
 msgctxt "@title:group"
 msgid "Presets"
 msgstr "Претподешавања"
@@ -621,12 +619,10 @@ msgid "Close Tab?"
 msgstr "Затворити језичак?"
 
 #: src/declarative/Main.qml:1624
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Pane"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Pane?"
-msgstr "Затвори окно"
+msgstr "Затворити окно?"
 
 #: src/declarative/Main.qml:1632
 #, kde-format
@@ -893,18 +889,16 @@ msgid "Font:"
 msgstr "Фонт:"
 
 #: src/declarative/settings/AppearanceSettings.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "More Preset Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Font Actions"
-msgstr "Више радњи за претподешавање"
+msgstr "Више радњи за фонт"
 
 #: src/declarative/settings/AppearanceSettings.qml:101
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify font options…"
-msgstr ""
+msgstr "Задај опције фонта…"
 
 #: src/declarative/settings/AppearanceSettings.qml:110
 #, kde-format
@@ -1092,21 +1086,19 @@ msgstr "Прикажи заглавља окана"
 #, kde-format
 msgctxt "@title:window"
 msgid "Specify Font Options"
-msgstr ""
+msgstr "Задавање опција фонта"
 
 #: src/declarative/settings/AppearanceSettings.qml:440
 #, kde-format
 msgctxt "@info:placeholder %1 is a list of OpenType font features"
 msgid "e.g. %1"
-msgstr ""
+msgstr "нпр. %1"
 
 #: src/declarative/settings/AppearanceSettings.qml:441
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Pane Options"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Font options"
-msgstr "Опције окна"
+msgstr "Опције фонта"
 
 #: src/declarative/settings/AppearanceSettings.qml:452
 #: src/declarative/settings/ColorSchemeEditor.qml:238
@@ -1521,17 +1513,13 @@ msgid "Faint Background"
 msgstr "Бледа позадина"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:407
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Cursor"
+#, kde-format
 msgctxt "@label:color"
 msgid "Cursor:"
-msgstr "Курсор"
+msgstr "Курсор:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:409
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Cursor"
+#, kde-format
 msgctxt "@label:color"
 msgid "Cursor"
 msgstr "Курсор"
@@ -1540,13 +1528,13 @@ msgstr "Курсор"
 #, kde-format
 msgctxt "@label:color"
 msgid "Text under cursor:"
-msgstr ""
+msgstr "Текст под курсором:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:419
 #, kde-format
 msgctxt "@label:color"
 msgid "Text Under Cursor"
-msgstr ""
+msgstr "Текст под курсором"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:427
 #, kde-format
@@ -2710,43 +2698,37 @@ msgstr "Отвори везу"
 #, kde-format
 msgctxt "@action:inmenu %1 is the application name"
 msgid "Open with %1"
-msgstr ""
+msgstr "Отвори помоћу %1|/|Отвори $[инс-п %1]"
 
 #: src/ui/LinkActions.cpp:129
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Folder With…"
-msgstr ""
+msgstr "Отвори фасциклу помоћу…"
 
 #: src/ui/LinkActions.cpp:129
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open With…"
-msgstr "Отвори везу…"
+msgstr "Отвори помоћу…"
 
 #: src/ui/LinkActions.cpp:131
 #, kde-format
 msgctxt "@title:menu"
 msgid "Open Folder With"
-msgstr ""
+msgstr "Отвори фасциклу помоћу"
 
 #: src/ui/LinkActions.cpp:131
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open Link"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Open With"
-msgstr "Отвори везу"
+msgstr "Отвори помоћу"
 
 #: src/ui/LinkActions.cpp:132
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Application"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Other Application…"
-msgstr "Програм"
+msgstr "Други програм…"
 
 #: src/ui/SettingsDialog.cpp:35
 #, kde-format
@@ -2795,17 +2777,3 @@ msgstr "Претподешавање терминала %1 није доступ
 #, kde-format
 msgid "The target terminal pane is no longer available."
 msgstr "Циљно окно терминала више није доступно."
-
-#~ msgctxt "@title:window"
-#~ msgid "Close Terminal?"
-#~ msgstr "Затворити терминал?"
-
-#~ msgctxt "@action:button"
-#~ msgid "Close Terminal"
-#~ msgstr "Затвори терминал"
-
-#~ msgid "Close Running Command?"
-#~ msgstr "Затворити наредбу која се извршава?"
-
-#~ msgid "Close Terminal"
-#~ msgstr "Затвори терминал"

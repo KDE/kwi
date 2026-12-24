@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:16+0000\n"
-"PO-Revision-Date: 2026-12-19 06:11+0100\n"
+"PO-Revision-Date: 2026-12-23 07:49+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -621,12 +621,10 @@ msgid "Close Tab?"
 msgstr "დავხურო ჩანართი?"
 
 #: src/declarative/Main.qml:1624
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Pane"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Pane?"
-msgstr "პანელის დახურვა"
+msgstr "გნებავთ პანელის დახურვა?"
 
 #: src/declarative/Main.qml:1632
 #, kde-format

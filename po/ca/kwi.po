@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:16+0000\n"
-"PO-Revision-Date: 2026-12-18 11:16+0100\n"
+"PO-Revision-Date: 2026-12-23 09:49+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -624,12 +624,10 @@ msgid "Close Tab?"
 msgstr "Tanco la pestanya?"
 
 #: src/declarative/Main.qml:1624
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Pane"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Pane?"
-msgstr "Tanca la subfinestra"
+msgstr "Tanco la subfinestra?"
 
 #: src/declarative/Main.qml:1632
 #, kde-format

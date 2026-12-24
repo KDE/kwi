@@ -1044,6 +1044,18 @@ Kirigami.ApplicationWindow {
                     color: Kirigami.Theme.backgroundColor
                 }
 
+                // Handle window moving from the toolbar; This is not provided for us in
+                // qqc2-desktop-style, and also provides it for the footer tabbar in Union
+                DragHandler {
+                    target: null
+                    grabPermissions: PointerHandler.TakeOverForbidden | PointerHandler.ApprovesTakeOverByAnything
+                    onActiveChanged: {
+                        if (active) {
+                            terminalToolBar.Window.window.startSystemMove();
+                        }
+                    }
+                }
+
                 Item {
                     id: tabFrame
 

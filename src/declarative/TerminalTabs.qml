@@ -353,13 +353,14 @@ RowLayout {
             }
         }
 
-        MouseArea {
+        Item {
             parent: root.view
             width: Math.max(0, Math.min(root.view.width, root.occupiedLeft))
             height: root.view.height
-            acceptedButtons: Qt.LeftButton
 
-            onDoubleClicked: root.newTabRequested()
+            TapHandler {
+                onDoubleTapped: root.newTabRequested()
+            }
         }
 
         DropArea {
@@ -470,14 +471,15 @@ RowLayout {
             }
         }
 
-        MouseArea {
+        Item {
             parent: root.view
             x: Math.max(0, Math.min(root.view.width, root.occupiedRight))
             width: root.view.width - x
             height: root.view.height
-            acceptedButtons: Qt.LeftButton
 
-            onDoubleClicked: root.newTabRequested()
+            TapHandler {
+                onDoubleTapped: root.newTabRequested()
+            }
         }
     }
 

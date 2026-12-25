@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:16+0000\n"
-"PO-Revision-Date: 2026-12-23 19:55+0300\n"
+"PO-Revision-Date: 2026-12-24 17:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -243,7 +243,7 @@ msgstr "Aşağı Doğru Böl"
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr "Kendiliğinden Böl"
+msgstr "Otomatik Olarak Böl"
 
 #: src/declarative/ActionDefinitions.qml:65
 #, kde-format

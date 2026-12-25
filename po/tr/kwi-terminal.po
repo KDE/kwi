@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 15:09+0000\n"
-"PO-Revision-Date: 2026-11-22 19:07+0300\n"
+"PO-Revision-Date: 2026-12-24 17:57+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: libs/kwi-terminal/src/declarative/Terminal.qml:88
 #, kde-format
@@ -77,27 +77,27 @@ msgstr "Bir uçbirim oluşturulamadı: %1"
 #: libs/kwi-terminal/src/process/HostProcess.cpp:303
 #, kde-format
 msgid "Could not start the host terminal query."
-msgstr "Makine uçbirim sorgusu başlatılamadı."
+msgstr "Ana bilgisayar uçbirim sorgusu başlatılamadı."
 
 #: libs/kwi-terminal/src/process/HostProcess.cpp:303
 #, kde-format
 msgid "Could not start a host helper: %1"
-msgstr "Bir makine yardımcısı başlatılamadı: %1"
+msgstr "Ana bilgisayar yardımcısı başlatılamadı: %1"
 
 #: libs/kwi-terminal/src/process/HostProcess.cpp:309
 #, kde-format
 msgid "Could not find the system shell on the host."
-msgstr "Makinede sistem kabuğu bulunamadı."
+msgstr "Ana bilgisayar üzerinde sistem kabuğu bulunamadı."
 
 #: libs/kwi-terminal/src/process/HostProcess.cpp:310
 #, kde-format
 msgid "Could not find the terminal command on the host: %1"
-msgstr "Makinede uçbirim komutu bulunamadı: %1"
+msgstr "Ana bilgisayar üzerinde uçbirim komutu bulunamadı: %1"
 
 #: libs/kwi-terminal/src/process/HostProcess.cpp:354
 #, kde-format
 msgid "Could not start the host terminal command: %1"
-msgstr "Makine uçbirim komutu başlatılamadı: %1"
+msgstr "Ana bilgisayar uçbirim komutu başlatılamadı: %1"
 
 #: libs/kwi-terminal/src/process/NativeProcess.cpp:142
 #, kde-format

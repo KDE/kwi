@@ -122,6 +122,7 @@
         <p xml:lang="ca">Subfinestres / Vistes dividides:</p>
         <p xml:lang="cs">Panely / Rozdělený pohled:</p>
         <p xml:lang="ka">პანელები / გაყოფილი ხედები:</p>
+        <p xml:lang="lv">Rūtis / sadalīti skati:</p>
         <p xml:lang="nl">Panelen / Gescheiden weergaven:</p>
         <p xml:lang="pt-BR">Painéis / Visualizações divididas:</p>
         <p xml:lang="ru">Створки и разделение окна:</p>
@@ -131,12 +132,14 @@
         <p xml:lang="sr-ijekavian">Окна / подијељени прикази:</p>
         <p xml:lang="sr-ijekavianlatin">Okna / podijeljeni prikazi:</p>
         <p xml:lang="tr">Bölmeler / bölünmüş görünümler:</p>
+        <p xml:lang="uk">Панелі/Розділений перегляд:</p>
         <ul>
           <li>Split a pane on either axis, along with Konsole's convenient "Split Automatically" action</li>
           <li xml:lang="ar">قسّم لوحًا على أي محور، مع إجراء "التقسيم الآلي" المريح في Konsole</li>
           <li xml:lang="ca">Divideix una subfinestra en qualsevol dels eixos, juntament amb l'acció «Divideix automàticament» adequada del Konsole</li>
           <li xml:lang="cs">Rozdělte panel podle libovolné osy, stejně jako pomocí praktické funkce "Automatické rozdělení" v aplikaci Konsole</li>
           <li xml:lang="ka">გაყოფეთ პანელი ორივე ღერძზე, Konsole-ის მოსახერხებელი "Split Automatically" მოქმედებით</li>
+          <li xml:lang="lv">Rūti var sadalīt pa jebkuru asi, arī ar ērto Konsole darbību „Sadalīt automātiski“</li>
           <li xml:lang="pt-BR">Divida um painel em qualquer um dos eixos, utilizando a conveniente ação "Dividir automaticamente" do Konsole</li>
           <li xml:lang="ru">Створку можно разделить по любой оси, есть и удобное действие Konsole «Разделить автоматически»</li>
           <li xml:lang="sl">Razdelite podokno vzdolž katere koli osi; pri tem si lahko pomagate s priročno dejavnostjo "Samodejna razdelitev" v programu Konsole.</li>
@@ -145,11 +148,13 @@
           <li xml:lang="sr-ijekavian">Подјела окна по било којој оси, уз згодну радњу „Подијели аутоматски“ из Конзоле</li>
           <li xml:lang="sr-ijekavianlatin">Podjela okna po bilo kojoj osi, uz zgodnu radnju „Podijeli automatski“ iz Konsole</li>
           <li xml:lang="tr">Konsole’un kullanışlı “Otomatik Olarak Böl” eylemiyle birlikte bir bölmeyi her iki eksene de bölün.</li>
+          <li xml:lang="uk">Поділ панелі за будь-якою віссю — скористайтеся зручною можливістю Konsole «Розділити автоматично»</li>
           <li>The semantics of the pane tree are very similar to Ghostty's, while the default shortcuts follow Konsole for converts</li>
           <li xml:lang="ar">دلالات شجرة الألواح مشابهة جدًا لدلالات Ghostty، بينما تتبع الاختصارات المبدئية Konsole للمتحولين</li>
           <li xml:lang="ca">La semàntica de l'arbre de la subfinestra és molt similar a la del Ghostty, mentre que les dreceres predeterminades segueixen el Konsole per als conversos</li>
           <li xml:lang="cs">Sémantika stromu oken je velmi podobná stromu v programu Ghostty, zatímco výchozí klávesové zkratky se pro uživatele přecházející z jiného programu řídí konvencemi programu Konsole</li>
           <li xml:lang="ka">პანელის ხის სემანტიკა ძალიან ჰგავს Ghostty-ს, ხოლო ნაგულისხმევი მალსახმობები კონსოლს მიჰყვება კონვერტებისთვის</li>
+          <li xml:lang="lv">Rūšu koka semantika ir ļoti līdzīga Ghostty, bet noklusējuma saīsnes ir kā Konsole, lai atvieglotu pāreju</li>
           <li xml:lang="pt-BR">A semântica da árvore de painéis é muito semelhante à do Ghostty, enquanto os atalhos padrão seguem o padrão do Konsole</li>
           <li xml:lang="ru">Дерево створок устроено почти так же, как в Ghostty, а стандартные комбинации клавиш взяты из Konsole — для тех, кто переходит с неё</li>
           <li xml:lang="sl">Semantika drevesa podoken je zelo podobna tisti v programu Ghostty, privzete bližnjice pa sledijo programu Konsole – kar bo prišlo prav tistim, ki prehajajo na ta program.</li>
@@ -158,11 +163,13 @@
           <li xml:lang="sr-ijekavian">Семантика стабла окана веома је слична оној у терминалу Ghostty, а подразумијеване пречице прате Конзолу, ради лакшег преласка</li>
           <li xml:lang="sr-ijekavianlatin">Semantika stabla okana veoma je slična onoj u terminalu Ghostty, a podrazumijevane prečice prate Konsolu, radi lakšeg prelaska</li>
           <li xml:lang="tr">Bölme ağacının semantiği Ghostty’ninkine çok benzerdir; varsayılan kısayollar ise dönüştürmeler için Konsole’u takip eder</li>
+          <li xml:lang="uk">Семантика дерева панелей дуже схожа на ту, що в Ghostty, а типові клавіатурні скорочення наслідують Konsole — для зручності тих, хто переходить з цієї програми</li>
           <li>Panes can be re-arranged by Drag-and-Drop</li>
           <li xml:lang="ar">يمكن إعادة ترتيب الألواح بالسحب والإفلات</li>
           <li xml:lang="ca">Les subfinestres es poden reordenar mitjançant arrossegament i deixar anar</li>
           <li xml:lang="cs">Panely lze přeskupovat pomocí přetahování</li>
           <li xml:lang="ka">ფანჯრების გადალაგება შესაძლებელია Drag-and-Drop მეთოდით</li>
+          <li xml:lang="lv">Rūtis var pārkārtot ar vilkšanu un nomešanu</li>
           <li xml:lang="pt-BR">Os painéis podem ser reorganizados por meio de arrastar e soltar</li>
           <li xml:lang="ru">Створки можно переставлять перетаскиванием</li>
           <li xml:lang="sl">Plošče je mogoče preurediti s tehniko »povleci in spusti«.</li>
@@ -171,11 +178,13 @@
           <li xml:lang="sr-ijekavian">Окна се могу преуредити превлачењем и пуштањем</li>
           <li xml:lang="sr-ijekavianlatin">Okna se mogu preurediti prevlačenjem i puštanjem</li>
           <li xml:lang="tr">Bölmeler, sürükleyip bırakılarak yerleştirilebilir.</li>
+          <li xml:lang="uk">Панелі можна перевпорядковувати перетягуванням зі скиданням</li>
           <li>Panes can be detached into separate windows</li>
           <li xml:lang="ar">يمكن فصل الألواح إلى نوافذ منفصلة</li>
           <li xml:lang="ca">Les subfinestres es poden separar en finestres separades</li>
           <li xml:lang="cs">Panely lze oddělit do samostatných oken</li>
           <li xml:lang="ka">ფანჯრები შეიძლება განცალკევდეს ცალკე ფანჯრებში</li>
+          <li xml:lang="lv">Rūtis var atdalīt atsevišķos logos</li>
           <li xml:lang="pt-BR">Os painéis podem ser destacados em janelas separadas</li>
           <li xml:lang="ru">Створки можно отделять в новые окна</li>
           <li xml:lang="sl">Razdelke je mogoče ločiti v samostojna okna.</li>
@@ -184,11 +193,13 @@
           <li xml:lang="sr-ijekavian">Окна се могу откачити у засебне прозоре</li>
           <li xml:lang="sr-ijekavianlatin">Okna se mogu otkačiti u zasebne prozore</li>
           <li xml:lang="tr">Bölmeler, ayrı pencerelere çıkarılabilir.</li>
+          <li xml:lang="uk">Панелі можна від'єднувати в окремі вікна</li>
           <li>Panes or Tabs in any window can be moved/merged back into other windows as either Panes or Tabs by Drag-and-Drop</li>
           <li xml:lang="ar">يمكن نقل الألواح أو التبويبات في أي نافذة أو دمجها مجددًا في نوافذ أخرى كألواح أو تبويبات بالسحب والإفلات</li>
           <li xml:lang="ca">Les subfinestres o les pestanyes de qualsevol finestra es poden moure o fusionar a altres finestres com a subfinestres o pestanyes mitjançant l'arrossegament i deixar anar</li>
           <li xml:lang="cs">Panely nebo karty v jakémkoli okně lze přesunout nebo sloučit zpět do jiných oken jako panely nebo karty pomocí přetažení</li>
           <li xml:lang="ka">პანელები ან ტაბები ნებისმიერ ფანჯარაში შეიძლება გადაიტანონ/გაერთიანდნენ სხვა ფანჯრებში როგორც პანელები ან ტაბები გადატანით და ჩამოსხმით</li>
+          <li xml:lang="lv">Jebkura loga rūtis vai cilnes ar vilkšanu un nomešanu var pārvietot vai apvienot citos logos kā rūtis vai cilnes</li>
           <li xml:lang="pt-BR">Painéis ou abas em qualquer janela podem ser movidos ou mesclados em outras janelas — seja como painéis ou como abas — por meio de arrastar e soltar</li>
           <li xml:lang="ru">Створки и вкладки любого окна можно перетаскиванием перемещать и возвращать в другие окна — как створки или как вкладки</li>
           <li xml:lang="sl">Plošče ali zavihke v katerem koli oknu je mogoče s tehniko »povleci in spusti« premakniti oziroma združiti z drugimi okni – bodisi kot plošče bodisi kot zavihke</li>
@@ -197,11 +208,13 @@
           <li xml:lang="sr-ijekavian">Окна или језичци из било ког прозора могу се превлачењем и пуштањем премјестити или вратити у друге прозоре, као окна или као језичци</li>
           <li xml:lang="sr-ijekavianlatin">Okna ili jezičci iz bilo kog prozora mogu se prevlačenjem i puštanjem premjestiti ili vratiti u druge prozore, kao okna ili kao jezičci</li>
           <li xml:lang="tr">Herhangi bir penceredeki bölmeler veya sekmeler, yine başka sekmelere ya bölme ya da sekme olarak sürükleyip bırakılarak yeniden geri birleştirilebilir.</li>
+          <li xml:lang="uk">Панелі або вкладки в будь-якому вікні можна перемістити чи об’єднати з іншими вікнами (у вигляді панелей або вкладок) за допомогою перетягування зі скиданням</li>
           <li>Panes can be maximized and restored</li>
           <li xml:lang="ar">يمكن تكبير الألواح واستعادتها</li>
           <li xml:lang="ca">Les subfinestres es poden maximitzar i restaurar</li>
           <li xml:lang="cs">Panely lze maximalizovat a vrátit do původního stavu</li>
           <li xml:lang="ka">პანელები შეიძლება მაქსიმალურად გაიზარდოს და აღდგეს</li>
+          <li xml:lang="lv">Rūtis var maksimizēt un atjaunot</li>
           <li xml:lang="pt-BR">Os painéis podem ser maximizados e restaurados</li>
           <li xml:lang="ru">Створки можно разворачивать и восстанавливать</li>
           <li xml:lang="sl">Plošče je mogoče povečati in obnoviti</li>
@@ -210,11 +223,13 @@
           <li xml:lang="sr-ijekavian">Окна се могу максимизовати и вратити</li>
           <li xml:lang="sr-ijekavianlatin">Okna se mogu maksimizovati i vratiti</li>
           <li xml:lang="tr">Bölmeler büyütülebilir ve eski hallerine döndürülebilir.</li>
+          <li xml:lang="uk">Панелі можна максимізувати та відновлювати їхній типовий розмір</li>
           <li>Fixed tooltips briefly reappearing after maximizing or restoring a pane</li>
           <li xml:lang="ar">أُصلح ظهور التلميحات لفترة وجيزة بعد تكبير لوح أو استعادته</li>
           <li xml:lang="ca">S'han corregit els consells d'eina que apareixen breument després de maximitzar o restaurar una subfinestra</li>
           <li xml:lang="cs">Opravena chyba, kvůli které se po maximalizaci nebo obnovení panelu na krátkou dobu znovu zobrazovaly popisky</li>
           <li xml:lang="ka">გამოსწორდა ხელსაწყოების მოკლე ხელახლა გამოჩენა პანელის მაქსიმიზაციის ან აღდგენის შემდეგ</li>
+          <li xml:lang="lv">Novērsts, ka pēc rūts maksimizēšanas vai atjaunošanas uz brīdi atkal parādījās paskaidres</li>
           <li xml:lang="pt-BR">Corrigido o reaparecimento breve de dicas após maximizar ou restaurar um painel</li>
           <li xml:lang="ru">Исправлено: после разворачивания или восстановления створки на мгновение снова появлялись всплывающие подсказки</li>
           <li xml:lang="sl">Popravljeno kratkotrajno ponovno pojavljanje namigov po povečanju ali obnovi plošče</li>
@@ -223,11 +238,13 @@
           <li xml:lang="sr-ijekavian">Поправљени облачићи који су се накратко поново појављивали послије максимизовања или враћања окна</li>
           <li xml:lang="sr-ijekavianlatin">Popravljeni oblačići koji su se nakratko ponovo pojavljivali poslije maksimizovanja ili vraćanja okna</li>
           <li xml:lang="tr">Bir bölmeyi büyüttükten veya eski haline döndürdükten sonra araç ipuçlarının yeniden görünmesi sorunu giderildi.</li>
+          <li xml:lang="uk">Після максимізації або відновлення панелі з'являтимуться повторні короткі підказки</li>
           <li>Panes can be promoted to tabs (including by Drag-and-Drop)</li>
           <li xml:lang="ar">يمكن ترقية الألواح إلى تبويبات (بما في ذلك بالسحب والإفلات)</li>
           <li xml:lang="ca">Les subfinestres es poden promoure a pestanyes (a partir d'arrossegar i deixar anar)</li>
           <li xml:lang="cs">Okna lze převést na karty (mj. pomocí přetažení)</li>
           <li xml:lang="ka">პანელები შეიძლება დაწინაურდეს ტაბებად (მათ შორის Drag-and-Drop-ით)</li>
+          <li xml:lang="lv">Rūtis var pārvērst par cilnēm (arī ar vilkšanu un nomešanu)</li>
           <li xml:lang="pt-BR">Painéis podem ser transformados em abas (inclusive por meio de arrastar e soltar)</li>
           <li xml:lang="ru">Створку можно превратить во вкладку (в том числе перетаскиванием)</li>
           <li xml:lang="sl">Okna lahko povzignete v zavihke (tudi z vlečenjem in spuščanjem)</li>
@@ -236,11 +253,13 @@
           <li xml:lang="sr-ijekavian">Окна се могу претворити у језичке (укључујући превлачење и пуштање)</li>
           <li xml:lang="sr-ijekavianlatin">Okna se mogu pretvoriti u jezičke (uključujući prevlačenje i puštanje)</li>
           <li xml:lang="tr">Bölmeler, sekmeye dönüştürülebilir (sürükleyip bırakılarak).</li>
+          <li xml:lang="uk">Панелі можна переробляти у вкладки (включно з перетягуванням зі скиданням)</li>
           <li>Panes have nice title/action header bars by default, but they can be hidden via Settings if desired</li>
           <li xml:lang="ar">تمتلك الألواح أشرطة رأس أنيقة للعنوان/الإجراءات مبدئيًا، لكن يمكن إخفاؤها عبر الإعدادات إن رغبت</li>
           <li xml:lang="ca">Les subfinestres tenen barres de capçalera de títol/acció agradables de manera predeterminada, però es poden ocultar mitjançant la configuració si es desitja</li>
           <li xml:lang="cs">Panely mají ve výchozím nastavení přehledné záhlaví s názvem a akcemi, ale v případě potřeby je lze skrýt v nastavení</li>
           <li xml:lang="ka">პანელებს ნაგულისხმევად აქვთ კარგი სათაურის/მოქმედების ჰედერის ზოლები, მაგრამ სურვილის შემთხვევაში მათი დამალვა შესაძლებელია Settings-ის მეშვეობით</li>
+          <li xml:lang="lv">Rūtīm pēc noklusējuma ir glītas galvenes joslas ar virsrakstu un darbībām, bet tās var paslēpt iestatījumos</li>
           <li xml:lang="pt-BR">Os painéis contam, por padrão, com barras de cabeçalho que exibem títulos e ações, mas elas podem ser ocultadas por meio das Configurações, se desejado</li>
           <li xml:lang="ru">По умолчанию у створок есть аккуратные заголовки с названием и кнопками действий, но их можно скрыть в параметрах</li>
           <li xml:lang="sl">Plošče imajo privzeto lepe naslovne vrstice oziroma vrstice z dejanji, jih je mogoče v nastavitvah tudi skriti, če to želite</li>
@@ -249,11 +268,13 @@
           <li xml:lang="sr-ijekavian">Окна подразумијевано имају лијепа заглавља са насловом и радњама, али се по жељи могу сакрити у поставкама</li>
           <li xml:lang="sr-ijekavianlatin">Okna podrazumijevano imaju lijepa zaglavlja sa naslovom i radnjama, ali se po želji mogu sakriti u postavkama</li>
           <li xml:lang="tr">Bölmeler varsayılan olarak hoş başlık/eylem çubuklarına sahiptir; ancak dilenirse bunlar Ayarlar üzerinden gizlenebilir.</li>
+          <li xml:lang="uk">Типово панелі мають зручні заголовки з назвою та елементами керування, але, якщо потрібно, їх також можна приховати у Параметрах</li>
           <li>Panes can also be split from the command line, e.g. <code>kwi --split right --target "$KWI_SESSION_ID"</code>, for scripting "open in a new pane"-type workflows</li>
           <li xml:lang="ar">يمكن أيضًا تقسيم الألواح من سطر الأوامر، مثل <code>kwi --split right --target "$KWI_SESSION_ID"</code>، لسَطرَة سير عمل من نوع "الفتح في لوح جديد"</li>
           <li xml:lang="ca">Les subfinestres també es poden dividir des de la línia d'ordres, p. ex. <code>kwi --split right --target "$KWI_SESSION_ID"</code>, per a crear scripts de fluxos de treball de tipus «obre en una subfinestra nova»</li>
           <li xml:lang="cs">Panely lze rozdělit i z příkazového řádku, např. <code>kwi --split right --target "$KWI_SESSION_ID"</code>, což umožňuje automatizovat pracovní postupy typu "otevřít v novém panelu" pomocí skriptů</li>
           <li xml:lang="ka">პანელები ასევე შეიძლება გამოიყოს ბრძანების სტრიქონიდან, მაგალითად <code>kwi --split right --target "$KWI_SESSION_ID"</code>, "open in a new pane" ტიპის სამუშაო პროცესების სკრიპტისთვის</li>
+          <li xml:lang="lv">Rūtis var sadalīt arī no komandrindas, piem., <code>kwi --split right --target "$KWI_SESSION_ID"</code>, lai skriptos veidotu darbplūsmas „atvērt jaunā rūtī“</li>
           <li xml:lang="pt-BR">Os painéis também podem ser divididos na linha de comando, por ex. <code>kwi --split right --target "$KWI_SESSION_ID"</code>, para scripts de fluxos de trabalho do tipo "abrir em um novo painel"</li>
           <li xml:lang="ru">Створки можно разделять и из командной строки, например <code>kwi --split right --target "$KWI_SESSION_ID"</code>, — это пригодится в сценариях, открывающих что-либо в новой створке</li>
           <li xml:lang="sl">Plošče je mogoče razdeliti tudi iz ukazne vrstice, npr. <code>kwi --split right --target "$KWI_SESSION_ID"</code>, kar omogoča skriptiranje delovnih postopkov tipa »odpri v novi plošči«</li>
@@ -290,6 +311,7 @@
           <li xml:lang="ca">L'editor d'esquemes de color ara permet editar el color de primer pla en negreta dels esquemes de color del Konsole (dona resposta a la sol·licitud de funcionalitat núm. 530044)</li>
           <li xml:lang="cs">Editor barevných schémat nyní umožňuje upravit tučnou barvu popředí v barevných schématech Konsole (odpovídá požadavku na funkci č. 530044)</li>
           <li xml:lang="ka">ფერის სქემის რედაქტორი ახლა საშუალებას იძლევა დაარედაქტიროთ მკვეთრი წინა პლანის ფერი Konsole-ის ფერის სქემებიდან (მისამართებს ფუნქციის მოთხოვნას #530044)</li>
+          <li xml:lang="lv">Krāsu shēmu redaktorā tagad var rediģēt trekna teksta priekšplāna krāsu no Konsole krāsu shēmām (saistīts ar funkcijas pieprasījumu #530044)</li>
           <li xml:lang="pt-BR">O editor de esquemas de cores agora permite editar a cor de primeiro plano em negrito nos esquemas de cores do Konsole (atende à solicitação de recurso #530044)</li>
           <li xml:lang="ru">В редакторе цветовых схем теперь можно изменить цвет жирного текста из цветовых схем Konsole (запрос #530044)</li>
           <li xml:lang="sl">Urejevalnik barvnih shem zdaj omogoča urejanje barve ospredja za krepko besedilo v barvnih shemah programa Konsole (obravnava zahtevo za funkcionalnost št. 530044)</li>
@@ -303,6 +325,7 @@
           <li xml:lang="ca">S'ha corregit una regressió de renderització de text en la 0.2.0 que podria distorsionar certs glifs, i també ha millorat la renderització a escales fraccionàries per a certs casos (corregeix l'error núm. 530057)</li>
           <li xml:lang="cs">Opravena chyba ve vykreslování textu ve verzi 0.2.0, která mohla způsobit zkreslení některých znaků, a rovněž bylo v určitých případech vylepšeno vykreslování při zlomkových měřítkách (oprava chyby č. 530057)</li>
           <li xml:lang="ka">გასწორებულია ტექსტის რენდერინგის რეგრესია 0.2.0-ში, რომელიც გარკვეულ გლიფებს აფუჭებდა, და ასევე გაუმჯობესდა რენდერინგი ფრაქციულ მასშტაბებზე გარკვეულ შემთხვევებში (გამოსწორებულია ბაგი #530057)</li>
+          <li xml:lang="lv">Novērsta 0.2.0 ieviesta teksta atveides kļūda, kas varēja izkropļot noteiktus glifus, un dažos gadījumos uzlabota atveide daļskaitļa mērogos (labo kļūdu #530057)</li>
           <li xml:lang="pt-BR">Corrigida uma regressão na renderização de texto presente na versão 0.2.0, que podia distorcer certos glifos; também foi aprimorada a renderização em escalas fracionárias em determinados casos (corrige o bug #530057)</li>
           <li xml:lang="ru">Исправлена появившаяся в версии 0.2.0 ошибка отрисовки текста, из-за которой искажались некоторые глифы; также в ряде случаев улучшена отрисовка при дробном масштабе (исправлена ошибка #530057)</li>
           <li xml:lang="sl">Odpravljena je regresija pri izrisu besedila, uvedena v različici 0.2.0, ki je lahko povzročila popačenje določenih glifov; prav tako je izboljšan izris pri necelih merilih v določenih primerih (odpravlja napako št. 530057)</li>
@@ -316,6 +339,7 @@
           <li xml:lang="ca">S'ha corregit l'arrossegament lent de la barra de desplaçament amb les Qt 6.12.1 i posteriors (corregeix l'error núm. 530031)</li>
           <li xml:lang="cs">Opraveno pomalé posouvání posuvníku v Qt 6.12.1 a novějších verzích (oprava chyby č. 530031)</li>
           <li xml:lang="ka">გასწორებულია სკროლბარის ნელა გადატანა Qt 6.12.1 და უფრო ახალ ვერსიებში (გამოსწორებულია ბაგი #530031)</li>
+          <li xml:lang="lv">Salabota lēna ritjoslas vilkšana ar Qt 6.12.1 un jaunākām versijām (labo kļūdu #530031)</li>
           <li xml:lang="pt-BR">Corrigido o problema ao arrastar a barra de rolagem lentamente no Qt 6.12.1 e versões posteriores (corrige o bug #530031)</li>
           <li xml:lang="ru">Исправлено медленное перетаскивание полосы прокрутки в Qt 6.12.1 и новее (исправлена ошибка #530031)</li>
           <li xml:lang="sl">Popravljeno počasno vlečenje drsnika v različici Qt 6.12.1 in novejših (odpravlja napako št. 530031)</li>
@@ -329,6 +353,7 @@
           <li xml:lang="ca">Millora del comportament de la selecció de text en els clics dobles i triples, generalment més proper al que fan el Konsole o el Ghostty. Això fa que sigui molt més fàcil seleccionar, per exemple, enllaços, adreces MAC i adreces IPv6. S'alternen més clics entre la selecció de paraules i línies</li>
           <li xml:lang="cs">Vylepšené chování při výběru textu dvojitým a trojitým kliknutím, které se obecně více přibližuje chování aplikací Konsole nebo Ghostty. Díky tomu je mnohem snazší vybírat například odkazy, MAC adresy a IPv6 adresy. Další kliknutí střídají výběr slov a řádků.</li>
           <li xml:lang="ka">გაუმჯობესდა ტექსტის არჩევის ქცევა ორმაგ და სამმაგ დაწკაპუნებებზე, რაც ზოგადად უფრო შეესაბამება იმას, რასაც Konsole ან Ghostty აკეთებს. ეს ბევრად ამარტივებს ლინკების, MAC მისამართების და IPv6 მისამართების არჩევას. დამატებითი კლიკები ცვლის სიტყვასა და ხაზს შორის არჩევას</li>
+          <li xml:lang="lv">Uzlabota teksta atlase ar dubultklikšķi un trīskāršu klikšķi – tagad tā vairāk atbilst Konsole vai Ghostty uzvedībai. Tāpēc ir daudz vieglāk atlasīt, piem., saites, MAC adreses un IPv6 adreses. Nākamie klikšķi pārmaiņus atlasa vārdu un rindu</li>
           <li xml:lang="pt-BR">Comportamento aprimorado de seleção de texto ao realizar cliques duplos e triplos, aproximando-se, de modo geral, do que ocorre no Konsole ou no Ghostty. Isso torna muito mais fácil selecionar, por exemplo, links, endereços MAC e endereços IPv6. Cliques adicionais alternam entre a seleção de palavras e a seleção de linhas</li>
           <li xml:lang="ru">Улучшено выделение текста двойным и тройным щелчком: теперь оно в целом ближе к поведению Konsole или Ghostty. Стало намного проще выделять, например, ссылки, MAC-адреса и адреса IPv6. Последующие щелчки поочерёдно выделяют слово и строку</li>
           <li xml:lang="sl">Izboljšano delovanje izbiranja besedila ob dvojnih in trojnih klikih, ki je zdaj na splošno bolj usklajeno z vedenjem v programih Konsole ali Ghostty. To znatno olajša izbiranje na primer povezav, naslovov MAC in naslovov IPv6. Nadaljnji kliki izmenično preklapljajo med izbiranjem besede in vrstice</li>
@@ -342,6 +367,7 @@
           <li xml:lang="ca">Arrossegant després d'un doble clic ara amplia la selecció a paraules senceres o enllaços</li>
           <li xml:lang="cs">Přetažením po dvojitém kliknutí se nyní výběr rozšiřuje o celá slova nebo odkazy</li>
           <li xml:lang="ka">ორჯერ დაწკაპუნების შემდეგ გადატანა ახლა არჩევანს მთელი სიტყვებით ან ბმულებით აფართოებს</li>
+          <li xml:lang="lv">Velkot pēc dubultklikšķa, atlase tagad tiek paplašināta pa veseliem vārdiem vai saitēm</li>
           <li xml:lang="pt-BR">Ao arrastar após um clique duplo, a seleção é agora estendida por palavras inteiras ou links</li>
           <li xml:lang="ru">Перетаскивание после двойного щелчка теперь расширяет выделение целыми словами или ссылками</li>
           <li xml:lang="sl">Vlečenje po dvojnem kliku zdaj razširi izbiro po celih besedah ​​ali povezavah</li>
@@ -355,6 +381,7 @@
           <li xml:lang="ca">S'han corregit les seleccions que perdien la sincronia amb el contingut del terminal quan es desplaçava o es redibuixava</li>
           <li xml:lang="cs">Opravena nesynchronizace výběrů s obsahem terminálu při posouvání nebo překreslování</li>
           <li xml:lang="ka">გამოსწორებულია მონიშნული ელემენტები, რომლებიც ტერმინალის შინაარსთან სინქრონიზაციას აცდენდნენ სკროლინგის ან ხელახლა ხატვის დროს</li>
+          <li xml:lang="lv">Novērsts, ka ritināšanas vai pārzīmēšanas laikā atlase vairs neatbilda termināļa saturam</li>
           <li xml:lang="pt-BR">Correção de um problema em que as seleções perdiam a sincronia com o conteúdo do terminal ao rolar ou redesenhar a tela</li>
           <li xml:lang="ru">Исправлено: при прокрутке или перерисовке выделение переставало соответствовать содержимому терминала</li>
           <li xml:lang="sl">Popravljene nesinhronizirane izbire z vsebino terminala med pomikanjem ali ponovnim risanjem</li>
@@ -368,6 +395,7 @@
           <li xml:lang="ca">S'ha corregit la detecció d'enllaços a les indicacions de l'intèrpret d'ordres i a les vores de l'àrea visible del terminal</li>
           <li xml:lang="cs">Opraveno rozpoznávání odkazů v příkazových řádcích shellu a na okrajích viditelné oblasti terminálu</li>
           <li xml:lang="ka">გამოსწორებულია კავშირის გამოვლენა შელის პრომპტებს შორის და ხილული ტერმინალის კიდეებზე</li>
+          <li xml:lang="lv">Salabota saišu noteikšana pāri čaulas uzvednēm un redzamā termināļa laukuma malās</li>
           <li xml:lang="pt-BR">Corrigida a detecção de links em prompts de shell e nas bordas da área visível do terminal</li>
           <li xml:lang="ru">Исправлено распознавание ссылок рядом с приглашениями командной оболочки и у краёв видимой области терминала</li>
           <li xml:lang="sl">Odpravljeno zaznavanje povezav v ukaznih pozivih in na robovih vidnega območja terminala</li>
@@ -381,6 +409,7 @@
           <li xml:lang="ca">Ara és possible especificar les característiques de la lletra OpenType mitjançant el diàleg Configuració (una part gran de la sol·licitud de funcionalitat núm. 528286)</li>
           <li xml:lang="cs">Nyní je možné nastavit funkce písem OpenType prostřednictvím dialogového okna Nastavení (což představuje velkou část požadavku na funkci č. 528286)</li>
           <li xml:lang="ka">ახლა შესაძლებელია OpenType შრიფტის ფუნქციების მითითება პარამეტრების დიალოგის მეშვეობით (ფუნქციის მოთხოვნის #528286 დიდი ნაწილი)</li>
+          <li xml:lang="lv">Iestatījumu dialoglodziņā tagad var norādīt OpenType fontu īpašības (liela daļa no funkcijas pieprasījuma #528286)</li>
           <li xml:lang="pt-BR">Agora é possível especificar recursos de fontes OpenType por meio da caixa de diálogo de configurações (uma parte importante da solicitação de recurso #528286)</li>
           <li xml:lang="ru">В диалоге настройки теперь можно задать возможности шрифтов OpenType (основная часть запроса #528286)</li>
           <li xml:lang="sl">Zdaj je mogoče določiti značilnosti pisav OpenType prek pogovornega okna z nastavitvami (kar predstavlja velik del zahteve po novi funkcionalnosti št. 528286)</li>
@@ -393,6 +422,7 @@
           <li xml:lang="ar">إجراءات <code>افتح باستخدام</code> في قائمة السياق لروابط الملفات والمجلدات تُبرز الآن التطبيق المبدئي وتُدرج التطبيقات الأخرى ذات الصلة في قائمة فرعية (طلب الميزة #530061)</li>
           <li xml:lang="cs">Akce <code>Otevřít pomocí</code> v kontextové nabídce odkazů na soubory a složky nyní výrazně zobrazují výchozí aplikaci a v podnabídce uvádějí další relevantní aplikace (požadavek na funkci č. 530061)</li>
           <li xml:lang="ka">ფაილებისა და ფოლდერების ბმულების კონტექსტურ მენიუში <code>გახსნა პროგრამით</code> მოქმედებები ახლა თვალსაჩინოდ აჩვენებს ნაგულისხმევ აპს და სხვა შესაბამის აპებს ქვემენიუში ასახელებს (ფუნქციის მოთხოვნა #530061)</li>
+          <li xml:lang="lv">Datņu un mapju saišu konteksta izvēlnes darbības <code>Atvērt ar</code> tagad redzamā vietā piedāvā noklusējuma lietotni, bet citas piemērotās lietotnes ir apakšizvēlnē (funkcijas pieprasījums #530061)</li>
           <li xml:lang="pt-BR">As ações <code>Abrir com</code> no menu de contexto de links para arquivos e pastas agora destacam o aplicativo padrão e listam outros aplicativos relevantes em um submenu (solicitação de recurso #530061)</li>
           <li xml:lang="ru">Действия <code>Открыть с помощью</code> в контекстном меню ссылок на файлы и папки теперь выделяют приложение по умолчанию, а другие подходящие приложения показывают в подменю (запрос #530061)</li>
           <li xml:lang="sl">Dejanja <code>Odpri z</code> v kontekstnem meniju povezav do datotek in map zdaj vidno prikazujejo privzeto aplikacijo, druge ustrezne aplikacije pa navajajo v podmeniju (zahteva za novo funkcionalnost št. 530061)</li>
@@ -406,6 +436,7 @@
           <li xml:lang="ca">Els colors ANSI predeterminats del Kwi per a fons clars i foscos (utilitzats amb l'esquema de color automàtic «Sistema», o com a alternativa per esquemes de color parcials) s'han retocat i millorat molt, fent especialment la variant clara molt menys llampant</li>
           <li xml:lang="cs">Výchozí barvy ANSI v programu Kwi pro světlé a tmavé pozadí (používané v automatickém barevném schématu "Systém" nebo jako náhradní barvy v částečných barevných schématech) byly upraveny a výrazně vylepšeny, díky čemuž je zejména světlá varianta mnohem méně křiklavá</li>
           <li xml:lang="ka">კვის ნაგულისხმევი ANSI ფერები ღია და მუქი ფონებისთვის (ავტომატური "System" ფერის სქემით ან ნაწილობრივი ფერის სქემების რეზერვად) შეიცვალა და მნიშვნელოვნად გაუმჯობესდა, რაც განსაკუთრებით მსუბუქი ვარიანტის ბევრად ნაკლებად თვალშისაცემი გახდა</li>
+          <li xml:lang="lv">Pielāgotas un krietni uzlabotas Kwi noklusējuma ANSI krāsas gaišam un tumšam fonam (tās izmanto automātiskā krāsu shēma „Sistēma“ un nepilnīgas krāsu shēmas trūkstošo krāsu vietā); īpaši gaišais variants tagad ir daudz mazāk kliedzošs</li>
           <li xml:lang="pt-BR">As cores ANSI padrão do Kwi para fundos claros e escuros (utilizadas com o esquema de cores automático "Sistema", ou como alternativas em esquemas de cores parciais) foram ajustadas e bastante aprimoradas, tornando a variante para fundos claros, em particular, muito menos berrante</li>
           <li xml:lang="ru">Стандартные цвета ANSI для светлого и тёмного фона (они используются с автоматической цветовой схемой «Системная» и дополняют неполные цветовые схемы) доработаны и заметно улучшены: светлый вариант стал гораздо менее кричащим</li>
           <li xml:lang="sl">Kwi-jeve privzete barve ANSI za svetla in temna ozadja (ki se uporabljajo s samodejno barvno shemo »Sistem« ali kot nadomestne vrednosti v delnih barvnih shemah) so bile prilagojene in znatno izboljšane, zaradi česar je zlasti svetla različica precej manj kričeča</li>
@@ -419,6 +450,7 @@
           <li xml:lang="ca">Els esquemes de color ara permeten canviar els colors del cursor de text i el seu fons (o continua amb el comportament predeterminat automàtic d'adoptar el color de primer pla del text)</li>
           <li xml:lang="cs">Barevná schémata nyní umožňují změnit barvy textového kurzoru a jeho pozadí (nebo ponechat automatické výchozí nastavení, při kterém se použije barva popředí textu)</li>
           <li xml:lang="ka">ფერის სქემები ახლა საშუალებას გაძლევთ შეცვალოთ ტექსტის კურსორისა და მისი ფონის ფერები (ან დარჩეთ ავტომატურ ნაგულისხმევ ქცევაზე — ტექსტის წინა პლანზე ფერის მიღებაზე)</li>
+          <li xml:lang="lv">Krāsu shēmās tagad var mainīt teksta kursora un tā fona krāsu (vai paturēt automātisko noklusējuma uzvedību, kas pārņem teksta priekšplāna krāsu)</li>
           <li xml:lang="pt-BR">Os esquemas de cores agora permitem alterar as cores do cursor de texto e de seu plano de fundo (ou manter o comportamento padrão automático, que adota a cor do primeiro plano do texto)</li>
           <li xml:lang="ru">В цветовых схемах теперь можно изменить цвета текстового курсора и его фона (или оставить автоматический выбор, при котором берётся цвет текста)</li>
           <li xml:lang="sl">Barvne sheme zdaj omogočajo spreminjanje barv besedilnega kazalke in njenega ozadja (lahko pa tudi ohranite samodejno privzeto vedenje, pri katerem kazalka prevzame barvo ospredja besedila)</li>
@@ -432,6 +464,7 @@
           <li xml:lang="ca">S'han afegit dos esquemes nous de color de contrast alt, Forja clara de contrast alt i Forja fosca de contrast alt, derivats dels temes de VS Code de contrast alt de GitHub (sol·licitud de funcionalitat núm. 530172)</li>
           <li xml:lang="cs">Přidány dvě nová barevná schémata s vysokým kontrastem: "Forge Light High Contrast" a "Forge Dark High Contrast", odvozené od motivů VS Code s vysokým kontrastem z GitHubu (žádost o funkci č. 530172)</li>
           <li xml:lang="ka">დაემატა ორი ახალი მაღალი კონტრასტის ფერის სქემა, Forge Light High Contrast და Forge Dark High Contrast, რომლებიც GitHub-ის მაღალი კონტრასტის VS Code თემებიდან არის მიღებული (ფუნქციის მოთხოვნა #530172)</li>
+          <li xml:lang="lv">Pievienotas divas jaunas augsta kontrasta krāsu shēmas – „Forge gaišs, augsta kontrasta“ un „Forge tumšs, augsta kontrasta“, kas veidotas pēc GitHub augsta kontrasta VS Code motīviem (funkcijas pieprasījums #530172)</li>
           <li xml:lang="pt-BR">Foram adicionados dois novos esquemas de cores de alto contraste — Forge Light de alto contraste e Forge Dark de alto contraste — derivados dos temas de alto contraste do GitHub para o VS Code (solicitação de recurso #530172)</li>
           <li xml:lang="ru">Добавлены две новые высококонтрастные цветовые схемы — светлая и тёмная Forge — на основе высококонтрастных оформлений GitHub для VS Code (запрос #530172)</li>
           <li xml:lang="sl">Dodani dve novi visokokontrastni barvni shemi, Forge Light High Contrast in Forge Dark High Contrast, ki izhajata iz visokokontrastnih tem GitHub VS Code (zahteva za funkcijo št. 530172).</li>
@@ -445,6 +478,7 @@
           <li xml:lang="ca">Gràcies a una API nova en la «libghostty-vt» v1.1.0, el Kwi ara complirà les sol·licituds d'aplicació de rebre Maj+esdeveniments de ratolí en lloc de consumir-los per si mateixos</li>
           <li xml:lang="cs">Díky novému API v knihovně libghostty-vt v1.1.0 bude Kwi nyní respektovat požadavky aplikací na přijímání událostí Shift+myš, místo aby je sám zpracovával</li>
           <li xml:lang="ka">libghostty-vt v1.1.0-ში ახალი API-ის წყალობით, Kwi ახლა პატივს სცემს აპლიკაციების მოთხოვნებს Shift+მაუსის მოვლენების მისაღებად, ნაცვლად იმისა, რომ თავად მოიხმაროს ისინი</li>
+          <li xml:lang="lv">Pateicoties jaunai libghostty-vt v1.1.0 API, Kwi tagad ņem vērā lietotņu pieprasījumus saņemt Shift+peles notikumus un vairs neapstrādā tos lietotņu vietā</li>
           <li xml:lang="pt-BR">Graças a uma nova API na libghostty-vt v1.1.0, o Kwi agora respeitará as solicitações de aplicativos para receber eventos de Shift+mouse, em vez de consumi-los ele mesmo</li>
           <li xml:lang="ru">Благодаря новому API в libghostty-vt 1.1.0 Kwi теперь учитывает запросы приложений на получение событий мыши с нажатой клавишей Shift, а не перехватывает их</li>
           <li xml:lang="sl">Zahvaljujoč novemu vmesniku API v knjižnici libghostty-vt različice 1.1.0 bo Kwi zdaj upošteval zahteve aplikacij za prejemanje dogodkov z dvigalko in miško, namesto da bi jih sam obdelal</li>
@@ -458,6 +492,7 @@
           <li xml:lang="ca">El Kwi ara passa el desplaçament horitzontal a les aplicacions de terminal que demanen esdeveniments de ratolí, p. ex. Neovim</li>
           <li xml:lang="cs">Kwi nyní předává horizontální posun aplikacím v terminálu, které vyžadují události myši, např. Neovim</li>
           <li xml:lang="ka">Kwi ახლა გადასცემს ჰორიზონტალურ სკროლინგს ტერმინალურ აპლიკაციებს, რომლებიც ითხოვენ მაუსის მოვლენებს, მაგალითად Neovim</li>
+          <li xml:lang="lv">Kwi tagad nodod horizontālo ritināšanu termināļa lietotnēm, kas pieprasa peles notikumus, piem., Neovim</li>
           <li xml:lang="pt-BR">O Kwi agora repassa a rolagem horizontal para aplicativos de terminal que solicitam eventos de mouse, por exemplo, o Neovim</li>
           <li xml:lang="ru">Kwi теперь передаёт горизонтальную прокрутку приложениям терминала, запрашивающим события мыши, например Neovim</li>
           <li xml:lang="sl">Kwi zdaj posreduje vodoravno pomikanje terminalskim aplikacijam, ki zahtevajo dogodke miške, npr. Neovimu</li>
@@ -494,6 +529,7 @@
           <li xml:lang="ca">S'han fet compatibles els botons de pestanya amb la llei de Fitts per a aquells que amaguen la barra de títol de la finestra (corregeix l'error núm. 528546)</li>
           <li xml:lang="cs">Zajistili jsme, aby tlačítka záložek vyhovovala Fittsovu zákonu pro ty z vás, kteří skrývají záhlaví okna (oprava chyby č. 528546)</li>
           <li xml:lang="ka">ტაბის ღილაკები Fitts' Law-თან თავსებადია მათთვის, ვინც ფანჯრის სათაურის ზოლს მალავს (გამოსწორებს ბაგს #528546)</li>
+          <li xml:lang="lv">Tiem, kas paslēpj loga virsraksta joslu, ciļņu pogas tagad atbilst Fitsa likumam (labo kļūdu #528546)</li>
           <li xml:lang="pt-BR">Os botões de aba se tornaram compatíveis com a Lei de Fitts para aqueles que ocultam a barra de título da janela (corrige o bug #528546)</li>
           <li xml:lang="ru">Кнопки вкладок теперь учитывают закон Фиттса — для тех, кто скрывает заголовок окна (исправлена ошибка #528546)</li>
           <li xml:lang="sl">Gumbi zavihkov so zdaj skladni s Fittsovim zakonom, kar bo prav prišlo tistim, ki skrivate naslovno vrstico okna (odpravlja napako št. 528546)</li>
@@ -507,6 +543,7 @@
           <li xml:lang="ca">El diàleg de confirmació ara deixa clar si tanqueu una pestanya o només una de les seves subfinestres (corregeix l'error núm. 530729)</li>
           <li xml:lang="cs">V potvrzovacím dialogovém okně je nyní jasně uvedeno, zda zavíráte celou kartu, nebo pouze jedno z jejích oken (oprava chyby č. 530729)</li>
           <li xml:lang="ka">დადასტურების დიალოგი ახლა ნათელს ხდის, ხურავთ თუ არა ჩანართს თუ მხოლოდ მის ერთ-ერთ პანელს (გამოსწორებს ბაგს #530729).</li>
+          <li xml:lang="lv">Apstiprinājuma dialoglodziņā tagad skaidri redzams, vai aizverat cilni vai tikai vienu no tās rūtīm (labo kļūdu #530729)</li>
           <li xml:lang="pt-BR">A caixa de diálogo de confirmação agora deixa claro se você está fechando uma aba ou apenas um de seus painéis (corrige o bug #530729)</li>
           <li xml:lang="ru">В диалоге подтверждения теперь ясно указано, закрывается вкладка или только одна из её створок (исправлена ошибка #530729)</li>
           <li xml:lang="sl">Potrditveno pogovorno okno zdaj jasno kaže, ali zapirate zavihek ali le enega od njegovih plošč (odpravlja napako št. 530729)</li>
@@ -521,6 +558,7 @@
         <p xml:lang="ca">Dreceres de teclat:</p>
         <p xml:lang="cs">Klávesové zkratky:</p>
         <p xml:lang="ka">კლავიატურის მალსახმობები:</p>
+        <p xml:lang="lv">Tastatūras saīsnes:</p>
         <p xml:lang="nl">Sneltoetsen:</p>
         <p xml:lang="pt-BR">Atalhos de teclado:</p>
         <p xml:lang="ru">Комбинации клавиш:</p>
@@ -530,12 +568,14 @@
         <p xml:lang="sr-ijekavian">Пречице са тастатуре:</p>
         <p xml:lang="sr-ijekavianlatin">Prečice sa tastature:</p>
         <p xml:lang="tr">Klavye kısayolları:</p>
+        <p xml:lang="uk">Клавіатурні скорочення:</p>
         <ul>
           <li>It's now possible to assign keyboard shortcuts to Presets, opening a new tab with the specific Preset when invoked (feature request #530289)</li>
           <li xml:lang="ar">أصبح من الممكن الآن تعيين اختصارات لوحة المفاتيح للتشكيلات المسبقة، وفتح تبويب جديد بالتشكيلة المسبقة المحددة عند استدعائها (طلب ميزة #530289)</li>
           <li xml:lang="ca">Ara és possible assignar dreceres de teclat als predefinits, obrint una pestanya nova amb el predefinit específic quan s'invoqui (sol·licitud de funcionalitat núm. 530289)</li>
           <li xml:lang="cs">Nyní je možné přiřadit předvolbám klávesové zkratky, které při stisknutí otevřou novou kartu s danou předvolbou (žádost o funkci č. 530289)</li>
           <li xml:lang="ka">ახლა შესაძლებელია კლავიატურის მალსახმობების დანიშვნა პრესეტებისთვის, ახალი ჩანართის გახსნა კონკრეტული პრესეტით გამოძახებისას (ფუნქციის მოთხოვნა #530289)</li>
+          <li xml:lang="lv">Sagatavēm tagad var piešķirt tastatūras saīsnes, kas atver jaunu cilni ar attiecīgo sagatavi (funkcijas pieprasījums #530289)</li>
           <li xml:lang="pt-BR">Agora é possível atribuir atalhos de teclado a predefinições; ao serem acionados, eles abrem uma nova aba com a predefinição específica (solicitação de recurso #530289)</li>
           <li xml:lang="ru">Предустановкам теперь можно назначать комбинации клавиш, открывающие новую вкладку с этой предустановкой (запрос #530289)</li>
           <li xml:lang="sl">Zdaj je mogoče prednastavitvam dodeliti tipkovnične bližnjice; ob njihovi uporabi se odpre nov zavihek z določeno prednastavitvijo (zahteva za novo funkcijonalnost št. 530289)</li>
@@ -549,6 +589,7 @@
           <li xml:lang="ca">S'ha afegit Ctrl+= com a drecera alternativa predeterminada per a <code>Amplia</code>, que coincideix amb el Konsole (sol·licitud de funcionalitat núm. 530263)</li>
           <li xml:lang="cs">Byla přidána klávesová zkratka Ctrl+= jako alternativní výchozí zkratka pro <code>Přiblížit</code>, která odpovídá nastavení v Konsole (žádost o funkci č. 530263)</li>
           <li xml:lang="ka">Ctrl+= დამატებულია როგორც ალტერნატიული ნაგულისხმევი მალსახმობი <code>გადიდება</code>-ისთვის, რომელიც შეესაბამება Konsole-ს (ფუნქციის მოთხოვნა #530263)</li>
+          <li xml:lang="lv">Ctrl+= ir pievienota kā alternatīva darbības <code>Tuvināt</code> noklusējuma saīsne, tāpat kā Konsole (funkcijas pieprasījums #530263)</li>
           <li xml:lang="pt-BR">Ctrl+= foi adicionado como o atalho padrão alternativo para <code>Ampliar</code>, seguindo o padrão do Konsole (solicitação de recurso #530263)</li>
           <li xml:lang="ru">Для действия <code>Увеличить масштаб</code> добавлена вторая стандартная комбинация клавиш Ctrl+=, как в Konsole (запрос #530263)</li>
           <li xml:lang="sl">Kot alternativna privzeta bližnjica za <code>Povečaj</code> je bila dodana kombinacija Ctrl+=, kar je skladno s programom Konsole (zahteva za novo funkcionalnost št. 530263)</li>
@@ -563,6 +604,7 @@
         <p xml:lang="ca">Altres IU:</p>
         <p xml:lang="cs">Ostatní UI:</p>
         <p xml:lang="ka">სხვა ინტერფეისი:</p>
+        <p xml:lang="lv">Pārējā saskarne:</p>
         <p xml:lang="nl">Andere UI:</p>
         <p xml:lang="pt-BR">Outras melhorias na interface:</p>
         <p xml:lang="ru">Другие изменения интерфейса:</p>
@@ -572,12 +614,14 @@
         <p xml:lang="sr-ijekavian">Остало у корисничком сучељу:</p>
         <p xml:lang="sr-ijekavianlatin">Ostalo u korisničkom sučelju:</p>
         <p xml:lang="tr">Diğer arayüz:</p>
+        <p xml:lang="uk">Інше в інтерфейсі користувача:</p>
         <ul>
           <li>Several improvements to address "gaps" that could appear at certain fractional scales and window heights (user-reported on Matrix)</li>
           <li xml:lang="ar">عدة تحسينات لمعالجة "الفجوات" التي قد تظهر عند بعض مقاييس التكبير الكسرية وارتفاعات النوافذ (أبلغ عنها المستخدمون على Matrix)</li>
           <li xml:lang="ca">Diverses millores per solucionar «espais» que podrien aparèixer a certes escales fraccionàries i a les altures de les finestres (informat per un usuari a Matrix)</li>
           <li xml:lang="cs">Několik vylepšení zaměřených na odstranění "mezer", které se mohly objevovat při určitých zlomkových měřítkách a výškách oken (nahlášených uživateli na Matrixu)</li>
           <li xml:lang="ka">რამდენიმე გაუმჯობესება "ხარვეზების" აღმოსაფხვრელად, რომლებიც შეიძლება გამოჩნდეს გარკვეულ ფრაქციულ მასშტაბებსა და ფანჯრის სიმაღლეებზე (მომხმარებლის მიერ Matrix-ზე რეპორტირებული)</li>
+          <li xml:lang="lv">Vairāki uzlabojumi, kas novērš „spraugas“, kuras varēja parādīties noteiktos daļskaitļa mērogos un loga augstumos (lietotāja ziņojums Matrix)</li>
           <li xml:lang="pt-BR">Diversas melhorias para solucionar "lacunas" que podiam surgir em determinadas escalas fracionárias e alturas de janela (relatadas por usuários no Matrix)</li>
           <li xml:lang="ru">Внесено несколько улучшений, устраняющих «зазоры», которые могли появляться при некоторых дробных масштабах и высоте окна (по сообщению пользователя в Matrix)</li>
           <li xml:lang="sl">Več izboljšav za odpravo »vrzeli«, ki so se lahko pojavile pri določenih delnih merilih in višinah oken (uporabniki so o tem poročali na platformi Matrix)</li>
@@ -591,6 +635,7 @@
           <li xml:lang="ca">S'ha corregit la posició incorrecta del botó Predeterminat al diàleg de configuració (corregeix l'error núm. 530365)</li>
           <li xml:lang="cs">Opravena nesprávná poloha výchozího tlačítka v dialogovém okně Nastavení (oprava chyby č. 530365)</li>
           <li xml:lang="ka">გასწორებულია Defaults ღილაკის არასწორი მდებარეობა პარამეტრების დიალოგში (გამოსწორებულია ხარვეზი #530365)</li>
+          <li xml:lang="lv">Izlabots nepareizais pogas „Noklusējumi“ novietojums iestatījumu dialoglodziņā (labo kļūdu #530365)</li>
           <li xml:lang="pt-BR">Corrigida a posição incorreta do botão "Padrões" na janela de configurações (corrige o bug #530365)</li>
           <li xml:lang="ru">Исправлено расположение кнопки «По умолчанию» в диалоге настройки (исправлена ошибка #530365)</li>
           <li xml:lang="sl">Popravljen napačen položaj gumba »Privzete vrednosti« v pogovornem oknu z nastavitvami (odpravlja napako št. 530365)</li>
@@ -604,6 +649,7 @@
           <li xml:lang="ca">Tots els diàlegs emergents ara utilitzen coherentment les animacions predeterminades del Kirigami</li>
           <li xml:lang="cs">Všechna vyskakovací dialogová okna nyní jednotně používají výchozí animace Kirigami</li>
           <li xml:lang="ka">ყველა პოპაპ დიალოგი ახლა თანმიმდევრულად იყენებს კირიგამის ნაგულისხმევ ანიმაციებს</li>
+          <li xml:lang="lv">Visi uznirstošie dialoglodziņi tagad vienoti izmanto Kirigami noklusējuma animācijas</li>
           <li xml:lang="pt-BR">Todas as janelas popup agora utilizam, de forma consistente, as animações padrão do Kirigami</li>
           <li xml:lang="ru">Во всех всплывающих диалогах теперь используется стандартная анимация Kirigami</li>
           <li xml:lang="sl">Vsa pojavna pogovorna okna zdaj dosledno uporabljajo privzete animacije ogrodja Kirigami</li>
@@ -617,6 +663,7 @@
           <li xml:lang="ca">S'ha corregit una fallada en canviar el predefinit predeterminat en determinades situacions</li>
           <li xml:lang="cs">Opravena chyba, která v určitých situacích způsobovala pád aplikace při změně výchozího přednastavení</li>
           <li xml:lang="ka">გასწორებულია კრეში, როდესაც გარკვეულ სიტუაციებში ნაგულისხმევი პრესეტი იცვლება</li>
+          <li xml:lang="lv">Novērsta avārija, noteiktās situācijās mainot noklusējuma sagatavi</li>
           <li xml:lang="pt-BR">Corrigido um travamento que ocorria ao alterar a predefinição padrão em determinadas situações</li>
           <li xml:lang="ru">Исправлен сбой, возникавший в некоторых случаях при смене предустановки по умолчанию</li>
           <li xml:lang="sl">Odpravljeno sesutje pri spreminjanju privzete prednastavitve v določenih situacijah</li>
@@ -630,6 +677,7 @@
           <li xml:lang="ca">El selector de lletra ara mostra la lletra real utilitzada quan el nom de lletra configurat és un àlies</li>
           <li xml:lang="cs">Výběrový panel písem nyní zobrazuje skutečně použité písmo, pokud je nastavený název písma aliasem</li>
           <li xml:lang="ka">ფონტების არჩევა ახლა აჩვენებს რეალურ შრიფტს, რომელიც გამოიყენება მაშინ, როცა კონფიგურირებული შრიფტის სახელი არის ალიასი</li>
+          <li xml:lang="lv">Fonta izvēle tagad rāda faktiski izmantoto fontu, ja konfigurētais fonta nosaukums ir aizstājvārds</li>
           <li xml:lang="pt-BR">O seletor de fontes agora exibe a fonte efetivamente utilizada quando o nome da fonte configurada é um alias</li>
           <li xml:lang="ru">Если указанное в параметрах название шрифта — псевдоним, при выборе шрифта теперь показывается фактически используемый шрифт</li>
           <li xml:lang="sl">Izbirnik pisav zdaj prikazuje dejansko uporabljeno pisavo, kadar je ime nastavljene pisave vzdevek</li>
@@ -644,6 +692,7 @@
         <p xml:lang="ca">Rendiment:</p>
         <p xml:lang="cs">Výkon:</p>
         <p xml:lang="ka">წარმადობა:</p>
+        <p xml:lang="lv">Veiktspēja:</p>
         <p xml:lang="nl">Prestaties:</p>
         <p xml:lang="pt-BR">Desempenho:</p>
         <p xml:lang="ru">Производительность:</p>
@@ -653,12 +702,14 @@
         <p xml:lang="sr-ijekavian">Перформансе:</p>
         <p xml:lang="sr-ijekavianlatin">Performanse:</p>
         <p xml:lang="tr">Başarım:</p>
+        <p xml:lang="uk">Швидкодія:</p>
         <ul>
           <li>Exporting history got around 25% faster</li>
           <li xml:lang="ar">أصبح تصدير السجل أسرع بنحو 25%</li>
           <li xml:lang="ca">L'exportació de l'historial ha esdevingut al voltant d'un 25% més ràpid</li>
           <li xml:lang="cs">Export historie se zrychlil přibližně o 25%</li>
           <li xml:lang="ka">ექსპორტის ისტორია დაახლოებით 25% fასტრს მიაღწია</li>
+          <li xml:lang="lv">Vēsture tiek eksportēta aptuveni par 25 % ātrāk</li>
           <li xml:lang="pt-BR">A exportação do histórico ficou cerca de 25% mais rápida</li>
           <li xml:lang="ru">Экспорт журнала ускорен примерно на 25 %</li>
           <li xml:lang="sl">Izvoz zgodovine je postal približno 25% hitrejši</li>
@@ -672,6 +723,7 @@
           <li xml:lang="ca">Millores menors de la velocitat d'inici evitant alguns treballs innecessaris d'E/S</li>
           <li xml:lang="cs">Mírné zvýšení rychlosti spouštění díky eliminaci některých zbytečných operací I/O</li>
           <li xml:lang="ka">მცირე სტარტაპის სიჩქარის გაუმჯობესება, ზედმეტი I/O სამუშაოს თავიდან აცილებით</li>
+          <li xml:lang="lv">Nedaudz ātrāka palaišana, jo novērstas dažas nevajadzīgas ievadizvades darbības</li>
           <li xml:lang="pt-BR">Pequenas melhorias na velocidade de inicialização ao evitar algumas operações de E/S desnecessárias</li>
           <li xml:lang="ru">Немного ускорен запуск: устранены лишние операции ввода-вывода</li>
           <li xml:lang="sl">Manjše izboljšave hitrosti zagona z izogibanjem nekaterim nepotrebnim vhodno-izhodnim operacijam</li>
@@ -708,6 +760,7 @@
           <li xml:lang="ca">El Kwi ara requereix «libghostty-vt» v1.1.0, inclòs també a les construccions de Flatpak</li>
           <li xml:lang="cs">Kwi nyní vyžaduje knihovnu libghostty-vt v1.1.0, která je rovněž součástí sestavení Flatpak</li>
           <li xml:lang="ka">Kwi-ს ახლა სჭირდება libghostty-vt v1.1.0-ზე. Flatpak-ის აგებისას ის უკვე გამოიყენება</li>
+          <li xml:lang="lv">Kwi tagad nepieciešama libghostty-vt v1.1.0, kas iekļauta arī Flatpak būvējumos</li>
           <li xml:lang="nl">Kwi vereist nu libghostty-vt v1.1.0, ook meegenomen in de Flatpak-bouwsels</li>
           <li xml:lang="pt-BR">O Kwi agora requer a libghostty-vt v1.1.0, que também está incluída nas compilações Flatpak</li>
           <li xml:lang="ru">Для работы Kwi теперь требуется libghostty-vt 1.1.0; эта версия включена и в сборки Flatpak</li>
@@ -717,6 +770,7 @@
           <li xml:lang="sr-ijekavian">Kwi сада захтијева libghostty-vt v1.1.0, који је укључен и у флатпак градње</li>
           <li xml:lang="sr-ijekavianlatin">Kwi sada zahtijeva libghostty-vt v1.1.0, koji je uključen i u Flatpak gradnje</li>
           <li xml:lang="tr">Kwi artık libghostty-vt 1.1.0 gerektiriyor; bu sürüm Flatpak yapılarında da yer alıyor.</li>
+          <li xml:lang="uk">Для нової версії Kwi потрібна libghostty-vt v1.1.0, яку також включено до збірок Flatpak</li>
         </ul>
         <p>Project bits:</p>
         <p xml:lang="ar">أمور المشروع:</p>
@@ -745,6 +799,7 @@
           <li xml:lang="ca">Les construccions Flatpak llisten KDE com a autor del Kwi, fent més fàcil trobar el Kwi entre les altres aplicacions de KDE</li>
           <li xml:lang="cs">V seznamu balíčků Flatpak je nyní jako autor aplikace Kwi uvedeno KDE, což usnadňuje vyhledání aplikace Kwi mezi ostatními aplikacemi KDE</li>
           <li xml:lang="ka">Flatpak ვერსიები ახლა KDE-ს ასახელებენ Kwi-ს ავტორად, რაც ამარტივებს Kwi-ს პოვნას სხვა KDE აპლიკაციებს შორის</li>
+          <li xml:lang="lv">Flatpak būvējumos KDE tagad ir norādīts kā Kwi autors, tāpēc Kwi ir vieglāk atrast starp citām KDE lietotnēm</li>
           <li xml:lang="pt-BR">As compilações em Flatpak agora listam o KDE como autor do Kwi, facilitando a localização do Kwi entre os demais aplicativos do KDE</li>
           <li xml:lang="ru">В сборках Flatpak автором Kwi теперь указано сообщество KDE, поэтому Kwi проще найти среди других приложений KDE</li>
           <li xml:lang="sl">V gradnjah Flatpak je zdaj kot avtor aplikacije Kwi naveden KDE, kar olajša iskanje aplikacije Kwi med drugimi aplikacijami KDE</li>
@@ -758,6 +813,7 @@
           <li xml:lang="ca">El fitxer d'esquema KConfigXT del Kwi ara porta el nom de l'aplicació, ja que s'instal·la en un espai de noms compartit</li>
           <li xml:lang="cs">Soubor schématu KConfigXT pro Kwi nyní nese název podle aplikace, protože se instaluje do sdíleného jmenného prostoru</li>
           <li xml:lang="ka">Kwi-ს KConfigXT სქემის ფაილი ახლა აპლიკაციის სახელით არის ცნობილი, რადგან ის დაინსტალირდება საერთო სახელთა სივრცეში</li>
+          <li xml:lang="lv">Kwi KConfigXT shēmas datne tagad ir nosaukta lietotnes vārdā, jo tā tiek instalēta koplietotā nosaukumvietā</li>
           <li xml:lang="pt-BR">O arquivo de esquema KConfigXT do Kwi agora recebe o nome do aplicativo, uma vez que é instalado em um namespace compartilhado</li>
           <li xml:lang="ru">Файл схемы KConfigXT теперь назван по имени приложения, так как он устанавливается в общее пространство имён</li>
           <li xml:lang="sl">Datoteka sheme KConfigXT za Kwi je zdaj poimenovana po aplikaciji, saj se namesti v deljeni imenski prostor</li>
@@ -771,6 +827,7 @@
           <li xml:lang="ca">Millores al sistema de construcció per a corregir un avís RPATH en l'empaquetament de Fedora</li>
           <li xml:lang="cs">Vylepšení systému sestavování za účelem odstranění varování RPATH v balíčcích Fedory</li>
           <li xml:lang="ka">სისტემის გაუმჯობესებები Fedora-ს შეფუთვაში RPATH გაფრთხილების გამოსასწორებლად</li>
+          <li xml:lang="lv">Būvēšanas sistēmas uzlabojumi, kas novērš RPATH brīdinājumu Fedora pakotņu veidošanā</li>
           <li xml:lang="pt-BR">Melhorias no sistema de compilação para corrigir um aviso de RPATH no empacotamento para Fedora</li>
           <li xml:lang="ru">Улучшена система сборки: устранено предупреждение о RPATH при создании пакета для Fedora</li>
           <li xml:lang="sl">Izboljšave sistema za gradnjo za odpravo opozorila glede RPATH pri pakiranju za Fedoro</li>
@@ -779,11 +836,13 @@
           <li xml:lang="sr-ijekavian">Побољшања система градње која уклањају упозорење о RPATH при паковању за Федору</li>
           <li xml:lang="sr-ijekavianlatin">Poboljšanja sistema gradnje koja uklanjaju upozorenje o RPATH pri pakovanju za Fedoru</li>
           <li xml:lang="tr">Fedora paketlemesindeki bir RPATH uyarısını onarmak için yapı sistemi iyileştirmeleri yapıldı.</li>
+          <li xml:lang="uk">Удосконалення системи збирання для виправлення попередження про RPATH при пакуванні для Fedora</li>
           <li>Cleaned up the licensing of automated tests</li>
           <li xml:lang="ar">نُظّمت ترخيصات الاختبارات الآلية</li>
           <li xml:lang="ca">S'ha netejat la llicència de les proves automatitzades</li>
           <li xml:lang="cs">Uspořádali jsme licenční podmínky automatizovaných testů</li>
           <li xml:lang="ka">ავტომატიზებული ტესტების ლიცენზირების გაწმენდა</li>
+          <li xml:lang="lv">Sakārtota automātisko testu licencēšana</li>
           <li xml:lang="pt-BR">Regularizado o licenciamento de testes automatizados</li>
           <li xml:lang="ru">Приведены в порядок сведения о лицензиях автоматических тестов</li>
           <li xml:lang="sl">Počiščeno licenciranje avtomatiziranih testov</li>
@@ -792,6 +851,7 @@
           <li xml:lang="sr-ijekavian">Сређено лиценцирање аутоматских проба</li>
           <li xml:lang="sr-ijekavianlatin">Sređeno licenciranje automatskih proba</li>
           <li xml:lang="tr">Özdevimli sınamaların lisanslaması derlenip toparlandı.</li>
+          <li xml:lang="uk">Почищено умови ліцензування автоматизованих текстів</li>
         </ul>
       </description>
       <issues>

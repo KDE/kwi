@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:16+0000\n"
+"POT-Creation-Date: 2026-12-26 01:20+0000\n"
 "PO-Revision-Date: 2026-12-23 09:49+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -514,31 +514,31 @@ msgid "File"
 msgstr "Fitxer"
 
 # skip-rule: t-sc-edit
-#: src/declarative/Main.qml:853 src/declarative/Main.qml:1255
+#: src/declarative/Main.qml:853 src/declarative/Main.qml:1267
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
 msgstr "Edició"
 
-#: src/declarative/Main.qml:858 src/declarative/Main.qml:1345
+#: src/declarative/Main.qml:858 src/declarative/Main.qml:1357
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
 msgstr "Visualització"
 
-#: src/declarative/Main.qml:861 src/declarative/Main.qml:1198
+#: src/declarative/Main.qml:861 src/declarative/Main.qml:1210
 #, kde-format
 msgctxt "@title:menu"
 msgid "Tabs"
 msgstr "Pestanyes"
 
-#: src/declarative/Main.qml:866 src/declarative/Main.qml:1297
+#: src/declarative/Main.qml:866 src/declarative/Main.qml:1309
 #, kde-format
 msgctxt "@title:menu"
 msgid "Output"
 msgstr "Sortida"
 
-#: src/declarative/Main.qml:879 src/declarative/Main.qml:1240
+#: src/declarative/Main.qml:879 src/declarative/Main.qml:1252
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
@@ -587,128 +587,128 @@ msgctxt "@title"
 msgid "Keyboard"
 msgstr "Teclat"
 
-#: src/declarative/Main.qml:1102
+#: src/declarative/Main.qml:1114
 #, kde-format
 msgctxt "@action:button"
 msgid "New Tab with Preset"
 msgstr "Pestanya nova amb predefinits"
 
-#: src/declarative/Main.qml:1164
+#: src/declarative/Main.qml:1176
 #, kde-format
 msgctxt "@action:button"
 msgid "Application Menu"
 msgstr "Menú d'aplicacions"
 
-#: src/declarative/Main.qml:1540 src/kpart/Part.cpp:1065
+#: src/declarative/Main.qml:1552 src/kpart/Part.cpp:1065
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link"
 msgstr "Copia l'enllaç"
 
-#: src/declarative/Main.qml:1624
+#: src/declarative/Main.qml:1636
 #, kde-format
 msgctxt "@title:window"
 msgid "Quit Kwi?"
 msgstr "Surto del Kwi?"
 
-#: src/declarative/Main.qml:1624
+#: src/declarative/Main.qml:1636
 #, kde-format
 msgctxt "@title:window"
 msgid "Close All Terminals?"
 msgstr "Tanco tots els terminals?"
 
-#: src/declarative/Main.qml:1624 src/kpart/Part.cpp:1130
+#: src/declarative/Main.qml:1636 src/kpart/Part.cpp:1130
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Tab?"
 msgstr "Tanco la pestanya?"
 
-#: src/declarative/Main.qml:1624
+#: src/declarative/Main.qml:1636
 #, kde-format
 msgctxt "@title:window"
 msgid "Close Pane?"
 msgstr "Tanco la subfinestra?"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1644
 #, kde-format
 msgctxt "@action:button"
 msgid "Quit Kwi"
 msgstr "Surt del Kwi"
 
-#: src/declarative/Main.qml:1632
+#: src/declarative/Main.qml:1644
 #, kde-format
 msgctxt "@action:button"
 msgid "Close All Terminals"
 msgstr "Tanca tots els terminals"
 
-#: src/declarative/Main.qml:1632 src/kpart/Part.cpp:1141
+#: src/declarative/Main.qml:1644 src/kpart/Part.cpp:1141
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Tab"
 msgstr "Tanca la pestanya"
 
-#: src/declarative/Main.qml:1632 src/declarative/PaneHeader.qml:181
+#: src/declarative/Main.qml:1644 src/declarative/PaneHeader.qml:181
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Pane"
 msgstr "Tanca la subfinestra"
 
-#: src/declarative/Main.qml:1640 src/declarative/Main.qml:1715
+#: src/declarative/Main.qml:1652 src/declarative/Main.qml:1727
 #: src/kpart/Part.cpp:343 src/kpart/Part.cpp:1143
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "No ho tornis a preguntar"
 
-#: src/declarative/Main.qml:1653
+#: src/declarative/Main.qml:1665
 #, kde-format
 msgctxt "@info"
 msgid "Quitting will stop commands in all windows."
 msgstr "Si se surt, s'aturaran les ordres a totes les finestres."
 
-#: src/declarative/Main.qml:1653
+#: src/declarative/Main.qml:1665
 #, kde-format
 msgctxt "@info"
 msgid "Closing this window will stop its running commands."
 msgstr "Tancar aquesta finestra aturarà les seves ordres en execució."
 
-#: src/declarative/Main.qml:1653
+#: src/declarative/Main.qml:1665
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running commands."
 msgstr "En tancar «%1» s'aturaran les ordres en execució."
 
-#: src/declarative/Main.qml:1653
+#: src/declarative/Main.qml:1665
 #, kde-format
 msgctxt "@info"
 msgid "Closing “%1” will stop its running command."
 msgstr "En tancar «%1» s'aturarà l'ordre en execució."
 
-#: src/declarative/Main.qml:1700
+#: src/declarative/Main.qml:1712
 #, kde-format
 msgctxt "@title:window"
 msgid "Paste Multiple Lines?"
 msgstr "Enganxo diverses línies?"
 
-#: src/declarative/Main.qml:1707
+#: src/declarative/Main.qml:1719
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste"
 msgstr "Enganxa"
 
-#: src/declarative/Main.qml:1729
+#: src/declarative/Main.qml:1741
 #, kde-format
 msgctxt "@info"
 msgid "Pasting this text may run commands."
 msgstr "L'enganxament d'aquest text pot executar ordres."
 
-#: src/declarative/Main.qml:1746
+#: src/declarative/Main.qml:1758
 #, kde-format
 msgctxt "@info:accessibility"
 msgid "Paste preview"
 msgstr "Enganxa la vista prèvia"
 
-#: src/declarative/Main.qml:1753
+#: src/declarative/Main.qml:1765
 #, kde-format
 msgctxt "@info"
 msgid "Showing the first character."
@@ -716,85 +716,85 @@ msgid_plural "Showing the first %1 characters."
 msgstr[0] "Es mostra el primer caràcter."
 msgstr[1] "Es mostren els %1 primers caràcters."
 
-#: src/declarative/Main.qml:1857
+#: src/declarative/Main.qml:1869
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Tab"
 msgstr "Reanomena la pestanya"
 
-#: src/declarative/Main.qml:1862
+#: src/declarative/Main.qml:1874
 #, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "Reanomena"
 
-#: src/declarative/Main.qml:1878
+#: src/declarative/Main.qml:1890
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Automatic title"
 msgstr "Títol automàtic"
 
-#: src/declarative/Main.qml:1879
+#: src/declarative/Main.qml:1891
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Tab title"
 msgstr "Títol de pestanya"
 
-#: src/declarative/Main.qml:1886
+#: src/declarative/Main.qml:1898
 #, kde-format
 msgctxt "@info"
 msgid "Leave empty to use the automatic title."
 msgstr "Deixeu-ho buit per a utilitzar el títol automàtic."
 
-#: src/declarative/Main.qml:1918
+#: src/declarative/Main.qml:1930
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter links…"
 msgstr "Filtra els enllaços…"
 
-#: src/declarative/Main.qml:1918
+#: src/declarative/Main.qml:1930
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Filter tabs…"
 msgstr "Filtra les pestanyes…"
 
-#: src/declarative/Main.qml:1919
+#: src/declarative/Main.qml:1931
 #, kde-format
 msgctxt "@info"
 msgid "No links in the visible terminal output."
 msgstr "No hi ha enllaços a la sortida visible del terminal."
 
-#: src/declarative/Main.qml:1919
+#: src/declarative/Main.qml:1931
 #, kde-format
 msgctxt "@info"
 msgid "No matching links."
 msgstr "No hi ha enllaços coincidents."
 
-#: src/declarative/Main.qml:1919
+#: src/declarative/Main.qml:1931
 #, kde-format
 msgctxt "@info"
 msgid "No matching tabs."
 msgstr "No hi ha pestanyes coincidents."
 
-#: src/declarative/Main.qml:1928
+#: src/declarative/Main.qml:1940
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Link"
 msgstr "Copia l'enllaç"
 
-#: src/declarative/Main.qml:1977
+#: src/declarative/Main.qml:1989
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Terminal Output"
 msgstr "Desa la sortida del terminal"
 
-#: src/declarative/Main.qml:1980
+#: src/declarative/Main.qml:1992
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text files (*.txt)"
 msgstr "Fitxers de text (*.txt)"
 
-#: src/declarative/Main.qml:1980
+#: src/declarative/Main.qml:1992
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All files (*)"
@@ -2076,7 +2076,7 @@ msgctxt "@action:button"
 msgid "Scroll Tabs Left"
 msgstr "Desplaça les pestanyes a l'esquerra"
 
-#: src/declarative/TerminalTabs.qml:490
+#: src/declarative/TerminalTabs.qml:492
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll Tabs Right"

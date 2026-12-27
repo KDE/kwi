@@ -15,7 +15,11 @@ ecm_add_test(hostprocessprotocoltest.cpp
     LINK_LIBRARIES kwi-terminal Qt6::Test Qt6::DBus)
 target_compile_definitions(hostprocessprotocoltest PRIVATE QT_NO_KEYWORDS)
 ecm_add_test(outputsavejobtest.cpp LINK_LIBRARIES kwi-terminal ghostty-qt Qt6::Test KF6::CoreAddons)
-ecm_add_test(sessiontest.cpp LINK_LIBRARIES kwi-terminal Qt6::Test)
+ecm_add_test(sessiontest.cpp LINK_LIBRARIES kwi-terminal ghostty-qt Qt6::Test)
+if(BUILD_TERMINFO)
+    add_dependencies(sessiontest kwi-terminfo)
+    target_compile_definitions(sessiontest PRIVATE KWI_TEST_TERMINFO_DIR="$<TARGET_PROPERTY:kwi-terminfo,BINARY_DIR>/terminfo")
+endif()
 ecm_add_test(terminalcolorstest.cpp LINK_LIBRARIES kwi-terminal Qt6::Test)
 set_tests_properties(ptyprocesstest hostprocessprotocoltest outputsavejobtest sessiontest terminalcolorstest
     PROPERTIES TIMEOUT 60

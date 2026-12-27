@@ -3,6 +3,7 @@
 
 #include "Session.h"
 #include "ProcessTestSupport.h"
+#include "Terminal.h"
 
 #include <QByteArray>
 #include <QChar>
@@ -11,6 +12,7 @@
 #include <QObject>
 #include <QSignalSpy>
 #include <QString>
+#include <QStringList>
 #include <QStringLiteral>
 #include <QTemporaryDir>
 #include <QTest>
@@ -31,6 +33,8 @@ private Q_SLOTS:
     void outputReceivedReflectsTerminalContents();
     void outputHandlerCanCloseSession();
     void sanitizesApplicationTitles();
+    void terminalName_data();
+    void terminalName();
     void repeatedStartPreservesRunningSession();
     void programStatus();
     void programStatusOnExit();
@@ -140,6 +144,40 @@ void SessionTest::sanitizesApplicationTitles()
     const QString longTitle{QString(255, QLatin1Char('a')) + QStringLiteral("😀")};
     session.feed(QByteArray("\x1b]2;") + longTitle.toUtf8() + QByteArray("\x07"));
     QCOMPARE(session.applicationTitle(), QString(255, QLatin1Char('a')));
+}
+
+void SessionTest::terminalName_data()
+{
+    QTest::addColumn<QStringList>("environment");
+    QTest::addColumn<QString>("name");
+    QTest::newRow("custom") << QStringList{QStringLiteral("TERM=vt100")} << QStringLiteral("vt100");
+
+#ifdef KWI_TEST_TERMINFO_DIR
+    const QString database{QStringLiteral("TERMINFO=" KWI_TEST_TERMINFO_DIR)};
+    QTest::newRow("local") << QStringList{database} << QStringLiteral("xterm-kwi");
+    QTest::newRow("override") << QStringList{database, QStringLiteral("TERM=xterm-256color")} << QStringLiteral("xterm-256color");
+#endif
+}
+
+// XTGETTCAP reports the same terminal name as TERM.
+void SessionTest::terminalName()
+{
+    QFETCH(QStringList, environment);
+    QFETCH(QString, name);
+    QByteArray reply;
+    Session session;
+    connect(session.terminal(), &GhosttyQt::Terminal::writeRequested, this, [&reply](const QByteArray &bytes) {
+        reply += bytes;
+    });
+
+    QVERIFY(session.start(testLaunch(QStringLiteral("/bin/sh"),
+                                     {QStringLiteral("-c"), QStringLiteral("stty -echo; printf '%s\\n\\033P+q544e\\033\\\\' \"$TERM\"; read -r line")},
+                                     QDir::tempPath(),
+                                     environment)));
+    QTRY_COMPARE(reply, "\x1bP1+r544E=" + name.toLatin1().toHex().toUpper() + "\x1b\\");
+    QVERIFY(session.historyText().contains(name));
+    QVERIFY(session.sendInput(QStringLiteral("\n")));
+    QTRY_VERIFY(session.isFinished());
 }
 
 // A second start request leaves the running child and its input channel intact.

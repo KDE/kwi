@@ -40,6 +40,7 @@ public:
     void closeTransport();
 
 Q_SIGNALS:
+    void terminalTypeResolved(const QString &name);
     void started();
     void finished(int exitCode, QProcess::ExitStatus exitStatus);
     void errorOccurred(const QString &message);

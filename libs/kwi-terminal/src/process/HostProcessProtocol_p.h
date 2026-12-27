@@ -39,6 +39,7 @@ struct ResolvedCommand {
     QString program;
     QString executable;
     bool shell{false};
+    bool hasKwiTerminfo{false};
 };
 
 struct Observation {

@@ -315,23 +315,39 @@ void HostProcess::resolve(const TerminalLaunch &launch)
                 m_initialExecutable = resolved->executable;
                 m_program = resolved->program;
                 m_interactiveShell = resolved->shell && interactiveShellArguments(launch.arguments);
-                spawn(launch);
+                spawn(launch, resolved->hasKwiTerminfo);
             });
 
-    query->start({QStringLiteral("/bin/sh"),
-                  QStringLiteral("-c"),
-                  Protocol::resolveCommandScript(),
-                  QStringLiteral("kwi-host-query"),
-                  launch.program,
-                  launch.program.isEmpty() ? QStringLiteral("1") : QStringLiteral("0"),
-                  pathMode},
-                 launch.directory,
-                 environment);
+    QStringList arguments{QStringLiteral("/bin/sh"),
+                          QStringLiteral("-c"),
+                          Protocol::resolveCommandScript(),
+                          QStringLiteral("kwi-host-query"),
+                          launch.program,
+                          launch.program.isEmpty() ? QStringLiteral("1") : QStringLiteral("0"),
+                          pathMode};
+
+    if (!launch.environmentChanges.contains(QStringLiteral("TERM"))) {
+        QMap<QString, std::optional<QString>> overrides;
+
+        for (const auto &name : {QStringLiteral("HOME"), QStringLiteral("TERMINFO"), QStringLiteral("TERMINFO_DIRS")}) {
+            const auto it = launch.environmentChanges.constFind(name);
+
+            if (it != launch.environmentChanges.cend()) {
+                overrides.insert(name, it.value());
+            }
+        }
+
+        const auto lookup = hostEnvironment(overrides);
+        arguments += lookup.commandPrefix;
+        arguments += lookup.values.toStringList();
+    }
+
+    query->start(arguments, launch.directory, environment);
 }
 
-void HostProcess::spawn(const TerminalLaunch &launch)
+void HostProcess::spawn(const TerminalLaunch &launch, bool hasKwiTerminfo)
 {
-    const auto environment = hostEnvironment(launch.resolvedEnvironmentChanges());
+    const auto environment = hostEnvironment(launch.resolvedEnvironmentChanges(hasKwiTerminfo));
     QStringList arguments{environment.commandPrefix + QStringList{m_program} + launch.arguments};
 
     if (m_useScopes) {
@@ -341,6 +357,7 @@ void HostProcess::spawn(const TerminalLaunch &launch)
         arguments = scopedCommand;
     }
 
+    Q_EMIT terminalTypeResolved(environment.values.value(QStringLiteral("TERM")));
     m_phase = Phase::Starting;
     m_spawn = m_bus.asyncCall(Protocol::command(launch.directory, arguments, environment.values, m_device->slaveFd(), Protocol::CommandFlags::WatchBus),
                               Protocol::CallTimeoutMs);

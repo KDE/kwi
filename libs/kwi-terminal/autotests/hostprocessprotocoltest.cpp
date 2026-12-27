@@ -52,22 +52,25 @@ private Q_SLOTS:
     void sshArgumentsAreBounded();
 };
 
-// Command replies decode executable and shell fields and reject missing fields, invalid flags, truncation and excessive output.
+// Host command lookups reject malformed replies.
 void HostProcessProtocolTest::resolvedCommandBoundaries()
 {
-    const auto resolved = decodeCommand(fields({"./user command", "/tmp/user command", "0"}));
+    const auto resolved = decodeCommand(fields({"./user command", "/tmp/user command", "0", "1"}));
     QVERIFY(resolved);
     QCOMPARE(resolved->program, QStringLiteral("./user command"));
     QCOMPARE(resolved->executable, QStringLiteral("/tmp/user command"));
     QVERIFY(!resolved->shell);
-    const auto shell = decodeCommand(fields({"/bin/sh", "/usr/bin/dash", "1"}));
+    QVERIFY(resolved->hasKwiTerminfo);
+    const auto shell = decodeCommand(fields({"/bin/sh", "/usr/bin/dash", "1", "0"}));
     QVERIFY(shell);
     QVERIFY(shell->shell);
-    QVERIFY(!decodeCommand(fields({"", "/bin/sh", "1"})));
-    QVERIFY(!decodeCommand(fields({"/bin/sh", "", "1"})));
-    QVERIFY(!decodeCommand(fields({"/bin/sh", "/bin/sh", "true"})));
+    QVERIFY(!shell->hasKwiTerminfo);
+    QVERIFY(!decodeCommand(fields({"", "/bin/sh", "1", "0"})));
+    QVERIFY(!decodeCommand(fields({"/bin/sh", "", "1", "0"})));
+    QVERIFY(!decodeCommand(fields({"/bin/sh", "/bin/sh", "true", "0"})));
     QVERIFY(!decodeCommand(fields({"/bin/sh", "/bin/sh", "1", "extra"})));
-    QByteArray missingTerminator = fields({"/bin/sh", "/bin/sh", "1"});
+    QVERIFY(!decodeCommand(fields({"/bin/sh", "/bin/sh", "1"})));
+    QByteArray missingTerminator = fields({"/bin/sh", "/bin/sh", "1", "0"});
     missingTerminator.chop(1);
     QVERIFY(!decodeCommand(missingTerminator));
     QVERIFY(!decodeCommand(QByteArray(Kwi::ProcessQueryLimits::MaximumOutputBytes + 1, 'x')));

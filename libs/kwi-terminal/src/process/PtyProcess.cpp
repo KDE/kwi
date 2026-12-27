@@ -111,6 +111,7 @@ bool PtyProcess::initialize(std::unique_ptr<ProcessController> controller, int m
         m_inputOffset = 0;
     });
 
+    connect(m_process.get(), &ProcessController::terminalTypeResolved, this, &PtyProcess::terminalTypeResolved);
     connect(m_process.get(), &ProcessController::started, this, [this] {
         const QPointer<PtyProcess> guard{this};
         // QPointer construction cannot invalidate this context-bound callback's receiver.

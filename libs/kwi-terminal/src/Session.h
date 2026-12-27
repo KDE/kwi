@@ -85,6 +85,9 @@ class KWI_TERMINAL_EXPORT Session : public QObject
      *
      * Assign a new object to change this property. These changes apply when the
      * process starts and do not modify the embedding application's environment.
+     *
+     * By default, Kwi sets \c TERM to \c xterm-kwi if it finds the terminfo
+     * entry on the host. Otherwise it uses \c xterm-256color.
      */
     Q_PROPERTY(QVariantMap environmentChanges READ environmentChanges WRITE setEnvironmentChanges NOTIFY launchChanged)
     /*!

@@ -123,7 +123,8 @@ void LaunchSettingsTest::terminalDefaultsKeepTheRequestedRecipe()
 
     launch.inheritedEnvironment.insert(QStringLiteral("UNCHANGED"), QStringLiteral("captured"));
     const auto defaults = launch.environment();
-    QCOMPARE(defaults.value(QStringLiteral("TERM")), QStringLiteral("xterm-256color"));
+    QCOMPARE(launch.resolvedEnvironmentChanges(false).value(QStringLiteral("TERM")).value_or(QString{}), QStringLiteral("xterm-256color"));
+    QCOMPARE(launch.resolvedEnvironmentChanges(true).value(QStringLiteral("TERM")).value_or(QString{}), QStringLiteral("xterm-kwi"));
     QCOMPARE(defaults.value(QStringLiteral("COLORTERM")), QStringLiteral("truecolor"));
     QCOMPARE(defaults.value(QStringLiteral("TERM_PROGRAM")), QStringLiteral("kwi"));
 
@@ -135,7 +136,7 @@ void LaunchSettingsTest::terminalDefaultsKeepTheRequestedRecipe()
                                  {QStringLiteral("COLORTERM"), std::nullopt},
                                  {QStringLiteral("COLUMNS"), QStringLiteral("42")},
                                  {QStringLiteral("EXPLICIT"), QStringLiteral("literal=$HOME")}};
-    const auto changes = launch.resolvedEnvironmentChanges();
+    const auto changes = launch.resolvedEnvironmentChanges(true);
     QCOMPARE(changes.value(QStringLiteral("TERM")).value_or(QString{}), QStringLiteral("vt100"));
     QVERIFY(changes.contains(QStringLiteral("COLORTERM")));
     QVERIFY(!changes.value(QStringLiteral("COLORTERM")));

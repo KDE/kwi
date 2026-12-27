@@ -76,11 +76,15 @@ std::optional<ResolvedCommand> decodeCommand(const QByteArray &reply)
 
     const auto fields = reply.split('\0');
 
-    if (fields.size() != 4 || !fields.last().isEmpty() || fields[0].isEmpty() || fields[1].isEmpty() || (fields[2] != "0" && fields[2] != "1")) {
+    const auto isFlag = [](const QByteArray &field) {
+        return field == "0" || field == "1";
+    };
+
+    if (fields.size() != 5 || !fields.last().isEmpty() || fields[0].isEmpty() || fields[1].isEmpty() || !isFlag(fields[2]) || !isFlag(fields[3])) {
         return std::nullopt;
     }
 
-    return ResolvedCommand{QString::fromLocal8Bit(fields[0]), QString::fromLocal8Bit(fields[1]), fields[2] == "1"};
+    return ResolvedCommand{QString::fromLocal8Bit(fields[0]), QString::fromLocal8Bit(fields[1]), fields[2] == "1", fields[3] == "1"};
 }
 
 std::optional<Observation> decodeObservation(const QByteArray &reply, uint pid, quint64 expectedStart)

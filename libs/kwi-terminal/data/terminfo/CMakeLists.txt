@@ -29,3 +29,4 @@ endif()
 
 # tic determines the directory layout for xterm-kwi and its alias.
 install(DIRECTORY "${terminfo_dir}/" DESTINATION "${KDE_INSTALL_DATADIR}/${terminfo_subdir}")
+target_compile_definitions(kwi-terminal PRIVATE KWI_TERMINFO_DIR="${KDE_INSTALL_FULL_DATADIR}/${terminfo_subdir}")

@@ -201,6 +201,7 @@ bool NativeProcess::start(const TerminalLaunch &launch)
         }
     });
 
+    Q_EMIT terminalTypeResolved(environment.value(QStringLiteral("TERM")));
     const QPointer<NativeProcess> guard{this};
     ProcessScope::startNative(*m_process);
 

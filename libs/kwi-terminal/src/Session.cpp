@@ -78,6 +78,10 @@ Session::Session(QObject *parent)
             return true;
         });
 
+        connect(&m_process, &PtyProcess::terminalTypeResolved, this, [this](const QString &name) {
+            m_terminal->setTerminfoName(name.toUtf8());
+        });
+
         // Read-only mode still allows terminal protocol replies.
         connect(m_terminal.get(), &GhosttyQt::Terminal::writeRequested, &m_process, &PtyProcess::write);
         connect(m_terminal.get(), &GhosttyQt::Terminal::titleChanged, this, [this](const QString &value) {
@@ -307,7 +311,6 @@ bool Session::start(const TerminalLaunch &launch, int masterFd)
         return false;
     }
 
-    m_terminal->setTerminfoName(launch.environment().value(QStringLiteral("TERM")).toUtf8());
     TerminalLaunch resolved{launch};
     resolved.directory = directory;
     const bool accepted{m_process.start(resolved, m_columns, m_rows, masterFd)};

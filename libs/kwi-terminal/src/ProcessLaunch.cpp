@@ -6,8 +6,65 @@
 #include <KLocalizedString>
 #include <KUser>
 #include <QDir>
+#include <QFileInfo>
 #include <QStringView>
 #include <algorithm>
+
+namespace
+{
+bool hasKwiTerminfo(const QString &directory)
+{
+    if (!directory.startsWith(QLatin1Char('/'))) {
+        return false;
+    }
+
+    const QFileInfo entry{directory + QStringLiteral("/x/xterm-kwi")};
+
+    return entry.isFile() && entry.isReadable() && entry.size() > 0;
+}
+
+bool prepareTerminfo(QProcessEnvironment &environment, const QMap<QString, std::optional<QString>> &overrides)
+{
+    const auto term = overrides.constFind(QStringLiteral("TERM"));
+
+    if (term != overrides.cend() && term.value() != QStringLiteral("xterm-kwi") && term.value() != QStringLiteral("kwi")) {
+        return false;
+    }
+
+    const auto value = [&environment, &overrides](const QString &name) {
+        const auto it = overrides.constFind(name);
+
+        return it == overrides.cend() ? environment.value(name) : it.value().value_or(QString{});
+    };
+
+    const auto home = value(QStringLiteral("HOME"));
+    auto paths = value(QStringLiteral("TERMINFO_DIRS")).split(QLatin1Char(':'), Qt::SkipEmptyParts);
+    paths.prepend(value(QStringLiteral("TERMINFO")));
+
+    if (!home.isEmpty()) {
+        paths.append(home + QStringLiteral("/.terminfo"));
+    }
+
+    paths.append({QStringLiteral("/etc/terminfo"), QStringLiteral("/lib/terminfo"), QStringLiteral("/usr/share/terminfo")});
+
+    if (std::ranges::any_of(paths, hasKwiTerminfo)) {
+        return true;
+    }
+
+#ifdef KWI_TERMINFO_DIR
+    // ncurses doesn't use XDG_DATA_DIRS.
+    const QString installed{QStringLiteral(KWI_TERMINFO_DIR)};
+
+    if (!overrides.contains(QStringLiteral("TERMINFO_DIRS")) && hasKwiTerminfo(installed)) {
+        environment.insert(QStringLiteral("TERMINFO_DIRS"), installed + QLatin1Char(':') + environment.value(QStringLiteral("TERMINFO_DIRS")));
+
+        return true;
+    }
+#endif
+
+    return false;
+}
+}
 
 namespace Kwi
 {
@@ -22,9 +79,9 @@ QString systemShell(const QProcessEnvironment &environment)
     return shell.isEmpty() ? QStringLiteral("/bin/sh") : shell;
 }
 
-QMap<QString, std::optional<QString>> TerminalLaunch::resolvedEnvironmentChanges() const
+QMap<QString, std::optional<QString>> TerminalLaunch::resolvedEnvironmentChanges(bool hasKwiTerminfo) const
 {
-    QMap<QString, std::optional<QString>> result{{QStringLiteral("TERM"), QStringLiteral("xterm-256color")},
+    QMap<QString, std::optional<QString>> result{{QStringLiteral("TERM"), hasKwiTerminfo ? QStringLiteral("xterm-kwi") : QStringLiteral("xterm-256color")},
                                                  {QStringLiteral("COLORTERM"), QStringLiteral("truecolor")},
                                                  {QStringLiteral("TERM_PROGRAM"), QStringLiteral("kwi")},
                                                  {QStringLiteral("COLUMNS"), std::nullopt},
@@ -71,7 +128,8 @@ QString TerminalLaunch::validationError() const
 QProcessEnvironment TerminalLaunch::environment() const
 {
     auto result = inheritedEnvironment;
-    const auto changes{resolvedEnvironmentChanges()};
+    const bool available = prepareTerminfo(result, environmentChanges);
+    const auto changes{resolvedEnvironmentChanges(available)};
 
     for (auto it = changes.cbegin(); it != changes.cend(); ++it) {
         if (it.value()) {

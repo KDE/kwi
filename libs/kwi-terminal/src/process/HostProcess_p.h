@@ -60,7 +60,7 @@ private:
     void cancelQueries();
     void checkScopeManager(const TerminalLaunch &launch);
     void resolve(const TerminalLaunch &launch);
-    void spawn(const TerminalLaunch &launch);
+    void spawn(const TerminalLaunch &launch, bool hasKwiTerminfo);
     void probe();
     void finishProbe(const std::optional<HostProcessProtocol::Observation> &observation, quint64 inputGeneration);
     void completeRefresh(bool changed = false);

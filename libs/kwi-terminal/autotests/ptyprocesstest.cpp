@@ -82,6 +82,7 @@ void PtyProcessTest::outputEnvironmentAndExit()
     QSignalSpy exited{&process, &PtyProcess::exited};
     QSignalSpy errors{&process, &PtyProcess::errorOccurred};
     QSignalSpy started{&process, &PtyProcess::started};
+    QSignalSpy type{&process, &PtyProcess::terminalTypeResolved};
     QVERIFY(process.start(testLaunch(QStringLiteral("/bin/sh"),
                                      {QStringLiteral("-c"),
                                       QStringLiteral("stty -echo; printf '%s|%s|%s\\n' \"$TERM\" "
@@ -90,13 +91,17 @@ void PtyProcessTest::outputEnvironmentAndExit()
                           80,
                           24));
     // Wait for output before allowing the child to revoke its FreeBSD controlling TTY.
-    QTRY_VERIFY(output.contains("xterm-256color|truecolor|kwi"));
+    QTRY_COMPARE(type.size(), 1);
+    const QByteArray term = type.constFirst().constFirst().toByteArray();
+    QVERIFY(term == "xterm-kwi" || term == "xterm-256color");
+    const QByteArray expected = term + "|truecolor|kwi";
+    QTRY_VERIFY(output.contains(expected));
     const pid_t pid = pid_t(process.processId());
     QVERIFY(pid > 0);
     QVERIFY(process.write(QByteArray(1, '\x04')));
     QTRY_COMPARE_WITH_TIMEOUT(exited.size(), 1, 5000);
     QCOMPARE(started.size(), 1);
-    QVERIFY(output.contains("xterm-256color|truecolor|kwi"));
+    QVERIFY(output.contains(expected));
     QCOMPARE(exited.at(0).at(0).toInt(), 7);
     QVERIFY(errors.isEmpty());
     QVERIFY(!process.isRunning());

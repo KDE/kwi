@@ -26,7 +26,7 @@ struct KWI_TERMINAL_EXPORT TerminalLaunch {
 
     /** Check syntax without resolving paths. An empty result means valid. */
     [[nodiscard]] QString validationError() const;
-    [[nodiscard]] QMap<QString, std::optional<QString>> resolvedEnvironmentChanges() const;
+    [[nodiscard]] QMap<QString, std::optional<QString>> resolvedEnvironmentChanges(bool hasKwiTerminfo) const;
     [[nodiscard]] QProcessEnvironment environment() const;
 };
 

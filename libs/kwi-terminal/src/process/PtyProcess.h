@@ -56,6 +56,7 @@ public:
     void refreshProcessInfo(std::function<void()> callback = {});
 
 Q_SIGNALS:
+    void terminalTypeResolved(const QString &name);
     void started();
     void dataReceived(const QByteArray &data);
     void exited(int exitCode, QProcess::ExitStatus exitStatus);

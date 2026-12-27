@@ -67,4 +67,11 @@ is_shell()
 
 if is_shell; then shell=1; else shell=0; fi
 
-printf '%s\000' "$resolved" "$canonical" "$shell"
+# Use the child's terminfo search path unless TERM was set explicitly.
+shift 3
+terminfo=0
+if [ "$#" -gt 0 ] && "$@" infocmp xterm-kwi >/dev/null 2>&1; then
+    terminfo=1
+fi
+
+printf '%s\000' "$resolved" "$canonical" "$shell" "$terminfo"

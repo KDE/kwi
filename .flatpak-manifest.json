@@ -203,6 +203,7 @@
             ],
             "config-opts": [
                 "-DBUILD_KPART=OFF",
+                "-DBUILD_TERMINFO=OFF",
                 "-DBUILD_TESTING=OFF"
             ],
             "post-install": [

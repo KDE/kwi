@@ -32,6 +32,7 @@ Join [#kwi:kde.org](https://matrix.to/#/#kwi:kde.org) on Matrix for user and dev
 - Kirigami Addons 1.11+ (application or KPart)
 - Kirigami App Components 1.1+ (application only)
 - libghostty-vt 1.1.0+ (either CMake or PkgConfig)
+- ncurses `tic` on the build host (when `BUILD_TERMINFO` is enabled)
 
 
 ## Latest Release

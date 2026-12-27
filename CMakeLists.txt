@@ -30,6 +30,7 @@ include(FeatureSummary)
 
 option(BUILD_APP "Build the Kwi application" ON)
 option(BUILD_KPART "Build the Kwi terminal KPart" ON)
+option(BUILD_TERMINFO "Build and install Kwi's terminfo entry" ${BUILD_APP})
 
 if(BUILD_TESTING)
     find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS Test QuickTest)
@@ -60,6 +61,10 @@ if(BUILD_KPART)
 endif()
 
 find_package(Ghostty 1.1.0 REQUIRED)
+
+if(BUILD_TERMINFO)
+    find_package(Tic REQUIRED)
+endif()
 
 qt_policy(SET QTP0004 NEW)
 qt_policy(SET QTP0005 NEW)

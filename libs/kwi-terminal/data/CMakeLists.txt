@@ -28,3 +28,7 @@ qt_add_resources(kwi-terminal kwi_host_process_scripts
         process/resolve-command.sh
         process/inspect-process.sh
         process/cleanup-process.sh)
+
+if(BUILD_TERMINFO)
+    add_subdirectory(terminfo)
+endif()

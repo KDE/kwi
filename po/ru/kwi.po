@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:11+0000\n"
-"PO-Revision-Date: 2026-12-23 07:49+0200\n"
+"PO-Revision-Date: 2026-12-28 07:53+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -1187,13 +1187,13 @@ msgstr "Открывать ссылки только при нажатой кл�
 #, kde-format
 msgctxt "@title:group"
 msgid "Bell"
-msgstr ""
+msgstr "Сигнал"
 
 #: src/declarative/settings/BehaviorSettings.qml:183
 #, kde-format
 msgctxt "@option:check"
 msgid "Flash the terminal border when the bell rings"
-msgstr ""
+msgstr "Мигать рамкой терминала при сигнале"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:34
 #, kde-format
@@ -1340,12 +1340,10 @@ msgid "Faint White"
 msgstr "Белый (бледный)"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:47
-#, fuzzy, kde-format
-#| msgctxt "@info:accessibility"
-#| msgid "Uses the normal color, %1. Opens a color chooser."
+#, kde-format
 msgctxt "@info:accessibility"
 msgid "Uses the default color, %1. Opens a color chooser."
-msgstr "Используется обычный цвет, %1. Открывает диалог выбора цвета."
+msgstr "Используется цвет по умолчанию, %1. Открывает диалог выбора цвета."
 
 #: src/declarative/settings/ColorSchemeEditor.qml:48
 #, kde-format
@@ -1354,20 +1352,16 @@ msgid "Current color: %1. Opens a color chooser."
 msgstr "Текущий цвет: %1. Открывает диалог выбора цвета."
 
 #: src/declarative/settings/ColorSchemeEditor.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Uses the normal color"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Uses the default color"
-msgstr "Используется обычный цвет"
+msgstr "Используется цвет по умолчанию"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@action:button %1 is a color name"
-#| msgid "Use normal color for %1"
+#, kde-format
 msgctxt "@action:button %1 is a color name"
 msgid "Use default color for %1"
-msgstr "Использовать обычный цвет для «%1»"
+msgstr "Использовать цвет по умолчанию для «%1»"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:132
 #, kde-format
@@ -1412,12 +1406,10 @@ msgid "Bold text"
 msgstr "Жирный текст"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:314
-#, fuzzy, kde-format
-#| msgctxt "@info color scheme preview"
-#| msgid "Bold text"
+#, kde-format
 msgctxt "@info color scheme preview"
 msgid "Selected text"
-msgstr "Жирный текст"
+msgstr "Выделенный текст"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:337
 #, kde-format
@@ -1505,35 +1497,28 @@ msgid "Faint Background"
 msgstr "Бледный фон"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:419
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Faint text:"
+#, kde-format
 msgctxt "@label:color"
 msgid "Selection text:"
-msgstr "Бледный текст:"
+msgstr "Текст выделения:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:421
-#, fuzzy, kde-format
-#| msgid "Paste Selection"
+#, kde-format
 msgctxt "@label:color"
 msgid "Selection Text"
-msgstr "Вставить выделенное"
+msgstr "Текст выделения"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:431
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Faint background:"
+#, kde-format
 msgctxt "@label:color"
 msgid "Selection background:"
-msgstr "Бледный фон:"
+msgstr "Фон выделения:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:433
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Faint Background"
+#, kde-format
 msgctxt "@label:color"
 msgid "Selection Background"
-msgstr "Бледный фон"
+msgstr "Фон выделения"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:441
 #, kde-format
@@ -2725,37 +2710,37 @@ msgstr "Оболочка"
 #, kde-format
 msgctxt "@info:status"
 msgid "Waiting for approval"
-msgstr ""
+msgstr "Ожидание подтверждения"
 
 #: src/TerminalSession.cpp:275
 #, kde-format
 msgctxt "@info:status"
 msgid "Waiting for an answer"
-msgstr ""
+msgstr "Ожидание ответа"
 
 #: src/TerminalSession.cpp:277
 #, kde-format
 msgctxt "@info:status"
 msgid "Authentication required"
-msgstr ""
+msgstr "Требуется аутентификация"
 
 #: src/TerminalSession.cpp:279
 #, kde-format
 msgctxt "@info:status"
 msgid "Waiting for input"
-msgstr ""
+msgstr "Ожидание ввода"
 
 #: src/TerminalSession.cpp:283
 #, kde-format
 msgctxt "@info:status"
 msgid "Finished"
-msgstr ""
+msgstr "Завершено"
 
 #: src/TerminalSession.cpp:286
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed"
-msgstr ""
+msgstr "Сбой"
 
 #: src/TerminalSession.cpp:301
 #, kde-format
@@ -2797,27 +2782,25 @@ msgstr "Приостановлено"
 #, kde-format
 msgctxt "@info:tooltip %1 is the program status and %2 the percentage"
 msgid "%1 (%2%)"
-msgstr ""
+msgstr "%1 (%2 %)"
 
 #: src/TerminalSession.cpp:330
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Paused: %1%"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Task: %1"
-msgstr "Приостановлено: %1 %"
+msgstr "Задача: %1"
 
 #: src/TerminalSession.cpp:331
 #, kde-format
 msgctxt "@info:tooltip %1 is the task name and %2 its message"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: src/TerminalTab.cpp:157
 #, kde-format
 msgctxt "@info:tooltip %1 is the pane number and %2 the program status"
 msgid "Pane %1: %2"
-msgstr ""
+msgstr "Створка %1: %2"
 
 #: src/ui/LinkActions.cpp:67
 #, kde-format

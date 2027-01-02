@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kwi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:11+0000\n"
-"PO-Revision-Date: 2026-12-17 09:34+0200\n"
+"PO-Revision-Date: 2027-01-01 11:05+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: schemas.cpp:1
 #, kde-format
@@ -216,9 +216,7 @@ msgid "Switch to Tab %1"
 msgstr "מעבר ללשונית %1"
 
 #: src/declarative/ActionDefinitions.qml:53
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Presets"
+#, kde-format
 msgctxt "@title:group"
 msgid "Presets"
 msgstr "ערכות"
@@ -228,54 +226,49 @@ msgstr "ערכות"
 #, kde-format
 msgctxt "@title:group"
 msgid "Panes"
-msgstr ""
+msgstr "לוחות"
 
 #: src/declarative/ActionDefinitions.qml:62
-#, fuzzy, kde-format
-#| msgid "Solarized Light"
+#, kde-format
 msgctxt "@action"
 msgid "Split Right"
-msgstr "זורח בהיר"
+msgstr "פיצול ימינה"
 
 #: src/declarative/ActionDefinitions.qml:63
 #, kde-format
 msgctxt "@action"
 msgid "Split Below"
-msgstr ""
+msgstr "פיצול למטה"
 
 #: src/declarative/ActionDefinitions.qml:64
 #, kde-format
 msgctxt "@action"
 msgid "Split Automatically"
-msgstr ""
+msgstr "פיצול אוטומטי"
 
 #: src/declarative/ActionDefinitions.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Close Pane"
-msgstr "סגירת לשונית"
+msgstr "סגירת לוח"
 
 #: src/declarative/ActionDefinitions.qml:66
 #, kde-format
 msgctxt "@action"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "הגדלת לוח לגודל המרבי"
 
 #: src/declarative/ActionDefinitions.qml:67
 #, kde-format
 msgctxt "@action"
 msgid "Equalize Panes"
-msgstr ""
+msgstr "איזון לוחות"
 
 #: src/declarative/ActionDefinitions.qml:68
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Detach Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Detach Pane"
-msgstr "ניתוק לשונית"
+msgstr "ניתוק לוח"
 
 #: src/declarative/ActionDefinitions.qml:69
 #, kde-format
@@ -284,20 +277,16 @@ msgid "Move Pane to New Tab"
 msgstr ""
 
 #: src/declarative/ActionDefinitions.qml:70
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Next Pane"
-msgstr "הלשונית הבאה"
+msgstr "הלוח הבא"
 
 #: src/declarative/ActionDefinitions.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Previous Tab"
+#, kde-format
 msgctxt "@action"
 msgid "Previous Pane"
-msgstr "הלשונית הקודמת"
+msgstr "הלוח הקודם"
 
 #: src/declarative/ActionDefinitions.qml:72
 #, kde-format
@@ -512,12 +501,10 @@ msgid "Close Tab?"
 msgstr "לסגור את הלשונית?"
 
 #: src/declarative/dialogs/CloseDialog.qml:52
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Close Tab"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Pane?"
-msgstr "סגירת לשונית"
+msgstr "לסגור לוח?"
 
 #: src/declarative/dialogs/CloseDialog.qml:64
 #, kde-format
@@ -752,7 +739,7 @@ msgstr "פלט"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Panes"
-msgstr ""
+msgstr "לוחות"
 
 #: src/declarative/Main.qml:868
 #, kde-format
@@ -831,19 +818,19 @@ msgstr "התהליך הסתיים."
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Panes"
-msgstr ""
+msgstr "שחזור לוחות"
 
 #: src/declarative/PaneHeader.qml:138
 #, kde-format
 msgctxt "@action:button"
 msgid "Maximize Pane"
-msgstr ""
+msgstr "הגדלת לוח"
 
 #: src/declarative/PaneHeader.qml:167
 #, kde-format
 msgctxt "@action:button"
 msgid "Pane Options"
-msgstr ""
+msgstr "אפשרויות לוח"
 
 #: src/declarative/settings/AppearanceSettings.qml:24
 #, kde-format
@@ -879,19 +866,19 @@ msgstr "פעולות גופנים נוספות"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify font options…"
-msgstr ""
+msgstr "בחירת אפשרויות גופן…"
 
 #: src/declarative/settings/AppearanceSettings.qml:110
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Bold text:"
-msgstr ""
+msgstr "טקסט מודגש:"
 
 #: src/declarative/settings/AppearanceSettings.qml:115
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font"
-msgstr ""
+msgstr "גופן מודגש"
 
 #: src/declarative/settings/AppearanceSettings.qml:116
 #, kde-format
@@ -903,7 +890,7 @@ msgstr "צבעים בהירים"
 #, kde-format
 msgctxt "@item:inlistbox bold text style"
 msgid "Bold font and bright colors"
-msgstr ""
+msgstr "גופן מודגש וצבעים בהירים"
 
 #: src/declarative/settings/AppearanceSettings.qml:128
 #, kde-format
@@ -1061,25 +1048,25 @@ msgstr "הצגת סמלי מצב"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show pane headers"
-msgstr ""
+msgstr "הצגת כותרות לוחות"
 
 #: src/declarative/settings/AppearanceSettings.qml:430
 #, kde-format
 msgctxt "@title:window"
 msgid "Specify Font Options"
-msgstr ""
+msgstr "בחירת אפשרויות גופן"
 
 #: src/declarative/settings/AppearanceSettings.qml:440
 #, kde-format
 msgctxt "@info:placeholder %1 is a list of OpenType font features"
 msgid "e.g. %1"
-msgstr ""
+msgstr "למשל: %1"
 
 #: src/declarative/settings/AppearanceSettings.qml:441
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Font options"
-msgstr ""
+msgstr "אפשרויות גופן"
 
 #: src/declarative/settings/AppearanceSettings.qml:452
 #: src/declarative/settings/ColorSchemeEditor.qml:235
@@ -1202,7 +1189,7 @@ msgstr "לדרוש החזקה של Ctrl בלחיצה על קישורים"
 #, kde-format
 msgctxt "@title:group"
 msgid "Bell"
-msgstr ""
+msgstr "פעמון"
 
 #: src/declarative/settings/BehaviorSettings.qml:183
 #, kde-format
@@ -1420,15 +1407,13 @@ msgstr "user@host:~/מסמכים $ echo \"שלום, עולם\""
 #, kde-format
 msgctxt "@info color scheme preview"
 msgid "Bold text"
-msgstr ""
+msgstr "טקסט מודגש"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:314
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Select All"
+#, kde-format
 msgctxt "@info color scheme preview"
 msgid "Selected text"
-msgstr "בחירה בהכול"
+msgstr "טקסט נבחר"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:337
 #, kde-format
@@ -1465,7 +1450,7 @@ msgstr "טקסט"
 #, kde-format
 msgctxt "@label:color"
 msgid "Bold text:"
-msgstr ""
+msgstr "טקסט מודגש:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:384
 #, kde-format
@@ -1477,13 +1462,13 @@ msgstr "טקסט מודגש"
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint text:"
-msgstr ""
+msgstr "טקסט חיוור:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:394
 #, kde-format
 msgctxt "@label:color"
 msgid "Faint Text"
-msgstr ""
+msgstr "טקסט חיוור"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:400
 #, kde-format
@@ -1516,47 +1501,37 @@ msgid "Faint Background"
 msgstr "רקע חיוור"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:419
-#, fuzzy, kde-format
-#| msgid "Paste Selection"
+#, kde-format
 msgctxt "@label:color"
 msgid "Selection text:"
-msgstr "הדבקת בחירה"
+msgstr "טקסט בחירה:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:421
-#, fuzzy, kde-format
-#| msgid "Paste Selection"
+#, kde-format
 msgctxt "@label:color"
 msgid "Selection Text"
-msgstr "הדבקת בחירה"
+msgstr "טקסט בחירה"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:431
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Faint background:"
+#, kde-format
 msgctxt "@label:color"
 msgid "Selection background:"
-msgstr "רקע חיוור:"
+msgstr "רקע בחירה:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:433
-#, fuzzy, kde-format
-#| msgctxt "@label:color"
-#| msgid "Faint Background"
+#, kde-format
 msgctxt "@label:color"
 msgid "Selection Background"
-msgstr "רקע חיוור"
+msgstr "רקע בחירה"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:441
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Cursor"
+#, kde-format
 msgctxt "@label:color"
 msgid "Cursor:"
-msgstr "סמן"
+msgstr "סמן:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:443
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Cursor"
+#, kde-format
 msgctxt "@label:color"
 msgid "Cursor"
 msgstr "סמן"
@@ -1565,13 +1540,13 @@ msgstr "סמן"
 #, kde-format
 msgctxt "@label:color"
 msgid "Text under cursor:"
-msgstr ""
+msgstr "טקסט תחת הסמן:"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:453
 #, kde-format
 msgctxt "@label:color"
 msgid "Text Under Cursor"
-msgstr ""
+msgstr "טקסט תחת הסמן"
 
 #: src/declarative/settings/ColorSchemeEditor.qml:461
 #, kde-format
@@ -1595,7 +1570,7 @@ msgstr "בוהק"
 #, kde-format
 msgctxt "@label:column"
 msgid "Faint"
-msgstr ""
+msgstr "חיוור"
 
 #: src/declarative/settings/PresetsSettings.qml:23
 #, kde-format
@@ -2320,13 +2295,12 @@ msgstr "‏‎--target דורש ‎--split."
 #: src/main.cpp:77
 #, kde-format
 msgid "Unknown split direction: %1."
-msgstr ""
+msgstr "כיוון הפיצול לא ידוע: %1"
 
 #: src/main.cpp:81
-#, fuzzy, kde-format
-#| msgid "--preset requires a preset name."
+#, kde-format
 msgid "--target requires a valid session ID."
-msgstr "‏‎--preset דורש שם של ערכה."
+msgstr "‏‎--target דורש מזהה של הפעלה תקפה."
 
 #: src/main.cpp:85
 #, kde-format
@@ -2406,7 +2380,7 @@ msgstr "פתיחת החלון במסך מלא."
 #: src/main.cpp:157
 #, kde-format
 msgid "Split the target pane (%1)."
-msgstr ""
+msgstr "פיצול לוח היעד (%1)."
 
 #: src/main.cpp:158
 #, kde-format
@@ -2423,7 +2397,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:shell command-line argument"
 msgid "id"
-msgstr ""
+msgstr "מזהה"
 
 #: src/main.cpp:163
 #, kde-format
@@ -2630,12 +2604,10 @@ msgid "%1 (Modified)"
 msgstr "%1 (נערכה)"
 
 #: src/settings/TerminalPaletteModel.cpp:357
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Choose an opaque foreground, background, and all 16 terminal colors."
+#, kde-format
 msgctxt "@info"
 msgid "Choose opaque text, background, and terminal colors."
-msgstr "נא לבחור חזית ורקע אטומים ואת כל 16 צבעי המסוף."
+msgstr "נא לבחור טקסט אטום, רקע וצבעי מסוף."
 
 #: src/settings/TerminalPaletteModel.cpp:373
 #, kde-format
@@ -2724,37 +2696,37 @@ msgstr "מעטפת"
 #, kde-format
 msgctxt "@info:status"
 msgid "Waiting for approval"
-msgstr ""
+msgstr "בהמתנה לאישור"
 
 #: src/TerminalSession.cpp:275
 #, kde-format
 msgctxt "@info:status"
 msgid "Waiting for an answer"
-msgstr ""
+msgstr "בהמתנה למענה"
 
 #: src/TerminalSession.cpp:277
 #, kde-format
 msgctxt "@info:status"
 msgid "Authentication required"
-msgstr ""
+msgstr "נדרש אימות"
 
 #: src/TerminalSession.cpp:279
 #, kde-format
 msgctxt "@info:status"
 msgid "Waiting for input"
-msgstr ""
+msgstr "בהמתנה לקלט"
 
 #: src/TerminalSession.cpp:283
 #, kde-format
 msgctxt "@info:status"
 msgid "Finished"
-msgstr ""
+msgstr "הסתיים"
 
 #: src/TerminalSession.cpp:286
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed"
-msgstr ""
+msgstr "נכשל"
 
 #: src/TerminalSession.cpp:301
 #, kde-format
@@ -2796,27 +2768,25 @@ msgstr "מושהה"
 #, kde-format
 msgctxt "@info:tooltip %1 is the program status and %2 the percentage"
 msgid "%1 (%2%)"
-msgstr ""
+msgstr "%1 (%2%)"
 
 #: src/TerminalSession.cpp:330
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Paused: %1%"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Task: %1"
-msgstr "מושהה: %1%"
+msgstr "משימה: %1"
 
 #: src/TerminalSession.cpp:331
 #, kde-format
 msgctxt "@info:tooltip %1 is the task name and %2 its message"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: src/TerminalTab.cpp:157
 #, kde-format
 msgctxt "@info:tooltip %1 is the pane number and %2 the program status"
 msgid "Pane %1: %2"
-msgstr ""
+msgstr "לוח %1: %2"
 
 #: src/ui/LinkActions.cpp:67
 #, kde-format
@@ -2828,13 +2798,13 @@ msgstr "פתיחת קישור"
 #, kde-format
 msgctxt "@action:inmenu %1 is the application name"
 msgid "Open with %1"
-msgstr ""
+msgstr "פתיחה עם %1"
 
 #: src/ui/LinkActions.cpp:129
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Folder With…"
-msgstr ""
+msgstr "פתיחת תיקייה עם…"
 
 #: src/ui/LinkActions.cpp:129
 #, kde-format
@@ -2846,7 +2816,7 @@ msgstr "פתיחה עם…"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Open Folder With"
-msgstr ""
+msgstr "פתיחת תיקייה עם"
 
 #: src/ui/LinkActions.cpp:131
 #, kde-format
@@ -2904,11 +2874,9 @@ msgid "The terminal preset %1 is not available."
 msgstr "ערכת המסוף %1 לא זמינה."
 
 #: src/WindowManager.cpp:742
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The terminal preset is no longer available."
+#, kde-format
 msgid "The target terminal pane is no longer available."
-msgstr "ערכת המסוף לא זמינה יותר."
+msgstr "מסוף היעד לא זמין יותר."
 
 #~ msgctxt "@title:window"
 #~ msgid "Close Terminal?"

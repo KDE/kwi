@@ -38,3 +38,4 @@ Options:
     # Q_MOC_INCLUDE is moc-only. Ghostty's emit member is not a Qt keyword.
     - '-DQ_MOC_INCLUDE(x)='
     - -Uemit
+  enable-ubsan: true
